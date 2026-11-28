@@ -1,0 +1,3610 @@
+{
+  "slug": "rubik-kupu",
+  "category": "tuhaf-olay",
+  "hook": "ters-sonuc",
+  "subject": "Ernő Rubik ve Rubik Küpü'nün doğuşu, Budapeşte, 1974",
+  "voice": "karma",
+  "key": "Am",
+  "visual": "image",
+  "image_style": {
+    "seed": 19744,
+    "subject": "a young man with short dark wavy hair in a plain grey wool sweater and dark trousers, face not visible",
+    "setting": "1970s Budapest, plain design studio, warm lamp light, no modern objects"
+  },
+  "youtube_title": "Küpü icat eden adam onu karıştırdı… sonra ne oldu? 🧩",
+  "description": "Budapeşteli genç bir hoca, öğrencilerine hareketi göstermek için tahtadan bir küp yaptı. Sonra onu çevirdi... ve işler beklediği gibi gitmedi.\n\nSen bir Rubik küpünü hiç çözebildin mi?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.smithsonianmag.com/innovation/brief-history-rubiks-cube-180975911/\n- https://www.smithsonianmag.com/arts-culture/behind-unceasing-allure-rubiks-cube-180951866/\n- https://lemelson.mit.edu/resources/erno-rubik\n- https://www.britannica.com/topic/Rubiks-Cube\n- https://en.wikipedia.org/wiki/Ern%C5%91_Rubik\n\n#shorts #gerçekhikaye #rubikküpü #zekaoyunu #icatlar",
+  "tags": [
+    "Rubik küpü",
+    "Ernő Rubik",
+    "Sihirli Küp",
+    "Budapeşte",
+    "1974",
+    "zeka oyunu",
+    "oyuncak tarihi",
+    "icatlar",
+    "tuhaf olay",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Ernő": "Ernö"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.2,
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#0c0a10"
+          ],
+          [
+            700,
+            "#2a2230"
+          ],
+          [
+            1150,
+            "#6a5048"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          540,
+          "#ffc890",
+          0.5,
+          0.8
+        ],
+        "far": {
+          "color": "#1e1820"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#16121a"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1240,
+          "h": 150,
+          "w": 520,
+          "color": "#1e1610",
+          "rim": "#ffc890"
+        },
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1090,
+          "h": 90,
+          "w": 90,
+          "color": "#d8452e",
+          "rim": "#ffffff"
+        },
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1240,
+          "h": 380,
+          "arm": "hold",
+          "color": "#16121a",
+          "rim": "#ffc890",
+          "d": 1
+        }
+      ],
+      "fx": [
+        "motes"
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "ÇEVİR, KARIŞTIR",
+          "y": 380,
+          "size": 95,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "MUCİDİ BİLE?",
+          "y": 550,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.5",
+          "dur": 0.3,
+          "amp": 6
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Küpü birkaç kez çeviriyorsun, renkler karışıyor.",
+          "cap": "Küpü birkaç kez *çeviriyorsun*, renkler *karışıyor.*"
+        },
+        {
+          "tts": "Ama mucidi bile... onu çözemedi.",
+          "cap": "Ama mucidi bile... *onu çözemedi.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up of two hands holding a colorful three by three puzzle cube with red, yellow, blue, green, white and orange squares, the top layer half turned, plain dark wooden table, soft warm lamp light, simple dark background, close shot, no text"
+      }
+    },
+    {
+      "id": "hoca",
+      "mood": "calm",
+      "wind": 0.2,
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#0a0a14"
+          ],
+          [
+            700,
+            "#262238"
+          ],
+          [
+            1150,
+            "#5a4a5a"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          520,
+          "#ffd0a0",
+          0.45,
+          0.8
+        ],
+        "moon": [
+          820,
+          560,
+          60
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#14121a"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pany": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1240,
+          "h": 300,
+          "coat": true,
+          "color": "#16121a",
+          "rim": "#ffd8c0",
+          "d": 1
+        },
+        {
+          "type": "lamp",
+          "x": 820,
+          "y": 1240,
+          "h": 380
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "BUDAPEŞTE · 1974 · MİMARLIK HOCASI",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "3 BOYUT",
+          "y": 520,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.6"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.6"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Adın Ernő Rubik; öğrencilerine hareketi göstermek istiyorsun.",
+          "cap": "Adın *Ernő* *Rubik*; öğrencilerine *hareketi* göstermek istiyorsun."
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, seen from behind, standing at a long wooden worktable covered with small plain wooden blocks and simple geometric models, tall studio window with blue evening light, {setting}, medium wide shot, no papers, no text"
+      }
+    },
+    {
+      "id": "tahta",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 0.82
+        },
+        "camera": {
+          "pos": [
+            1.25,
+            2.45,
+            2.9
+          ],
+          "look": [
+            0.6,
+            1.2,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              1.1,
+              2.3,
+              2.55
+            ],
+            "look": [
+              0.6,
+              1.2,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "rubik",
+            "x": -0.7,
+            "z": -1.35,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  0.15,
+                  -1.35
+                ],
+                "dur": 1.1
+              },
+              {
+                "at": 1.05,
+                "anim": "turn",
+                "to": 25,
+                "dur": 0.4
+              },
+              {
+                "at": "line:1:0.2",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "taban",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.02,
+              0.5
+            ],
+            "color": "#3a2a1c",
+            "pos": [
+              0.75,
+              0,
+              -0.42
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "t000",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#c99a62",
+            "pos": [
+              0.628,
+              0.02,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "t001",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#b8895a",
+            "pos": [
+              0.628,
+              0.02,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "t002",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d4a872",
+            "pos": [
+              0.628,
+              0.02,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "t100",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#b8895a",
+            "pos": [
+              0.72,
+              0.02,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "t101",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d4a872",
+            "pos": [
+              0.72,
+              0.02,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "t102",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#c99a62",
+            "pos": [
+              0.72,
+              0.02,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "t200",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d4a872",
+            "pos": [
+              0.812,
+              0.02,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "t201",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#c99a62",
+            "pos": [
+              0.812,
+              0.02,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "t202",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#b8895a",
+            "pos": [
+              0.812,
+              0.02,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "t010",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#b8895a",
+            "pos": [
+              0.628,
+              0.112,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "t011",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d4a872",
+            "pos": [
+              0.628,
+              0.112,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "t012",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#c99a62",
+            "pos": [
+              0.628,
+              0.112,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "t110",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d4a872",
+            "pos": [
+              0.72,
+              0.112,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "t111",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#c99a62",
+            "pos": [
+              0.72,
+              0.112,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "t112",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#b8895a",
+            "pos": [
+              0.72,
+              0.112,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "t210",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#c99a62",
+            "pos": [
+              0.812,
+              0.112,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "t211",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#b8895a",
+            "pos": [
+              0.812,
+              0.112,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "t212",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d4a872",
+            "pos": [
+              0.812,
+              0.112,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "t020",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d4a872",
+            "pos": [
+              0.628,
+              0.204,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "t021",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#c99a62",
+            "pos": [
+              0.628,
+              0.204,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "t022",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#b8895a",
+            "pos": [
+              0.628,
+              0.204,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "t120",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#c99a62",
+            "pos": [
+              0.72,
+              0.204,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "t121",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#b8895a",
+            "pos": [
+              0.72,
+              0.204,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "t122",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d4a872",
+            "pos": [
+              0.72,
+              0.204,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "t220",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#b8895a",
+            "pos": [
+              0.812,
+              0.204,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "t221",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d4a872",
+            "pos": [
+              0.812,
+              0.204,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "t222",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#c99a62",
+            "pos": [
+              0.812,
+              0.204,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "lastik1",
+            "shape": "torus",
+            "size": [
+              0.31,
+              0.014,
+              0.31
+            ],
+            "color": "#a8362e",
+            "pos": [
+              0.72,
+              0.0975,
+              -0.42
+            ],
+            "attach": "bench",
+            "seg": 24,
+            "at": "line:1:0.15",
+            "pop": 0.3
+          },
+          {
+            "id": "lastik2",
+            "shape": "torus",
+            "size": [
+              0.31,
+              0.014,
+              0.31
+            ],
+            "color": "#a8362e",
+            "pos": [
+              0.72,
+              0.1975,
+              -0.42
+            ],
+            "attach": "bench",
+            "seg": 24,
+            "at": "line:1:0.3",
+            "pop": 0.3
+          },
+          {
+            "id": "lastik3",
+            "shape": "torus",
+            "size": [
+              0.31,
+              0.014,
+              0.31
+            ],
+            "color": "#a8362e",
+            "pos": [
+              0.72,
+              0.1545,
+              -0.42
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "attach": "bench",
+            "seg": 24,
+            "at": "line:1:0.45",
+            "pop": 0.3
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "27 TAHTA KÜP",
+          "y": 380,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:1:0.2"
+        },
+        {
+          "type": "big",
+          "text": "LASTİK + ATAÇ",
+          "y": 380,
+          "size": 100,
+          "color": "gold",
+          "at": "line:1:0.2"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.25"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.45"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.65"
+        },
+        {
+          "type": "swish",
+          "at": "line:1:0.2"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Tahtadan yirmi yedi küp kesiyorsun.",
+          "cap": "Tahtadan *27 küçük küp* kesiyorsun."
+        },
+        {
+          "tts": "Lastikle, ataçla bağlıyorsun.",
+          "cap": "*Lastikle, ataçla* bağlıyorsun."
+        }
+      ]
+    },
+    {
+      "id": "gobek",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#07080c"
+          ],
+          [
+            1920,
+            "#171a24"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          560,
+          "#4a4060",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffd8a0",
+          "fog": "#16141c",
+          "exposure": 1.0
+        },
+        "camera": {
+          "pos": [
+            0.25,
+            2.55,
+            3.1
+          ],
+          "look": [
+            0.9,
+            1.2,
+            -0.7
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.4,
+              2.4,
+              2.75
+            ],
+            "look": [
+              0.9,
+              1.2,
+              -0.7
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "rubik",
+            "x": 1.6,
+            "z": -1.7,
+            "yaw": -30,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.3",
+                "anim": "turn",
+                "to": -15,
+                "dur": 0.5
+              },
+              {
+                "at": "line:1:0.3",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "taban",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.02,
+              0.5
+            ],
+            "color": "#2a2c34",
+            "pos": [
+              0.75,
+              0,
+              -0.42
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "gobek",
+            "shape": "sphere",
+            "size": [
+              0.075,
+              0.075,
+              0.075
+            ],
+            "color": "#ffd27a",
+            "glow": true,
+            "pos": [
+              0.72,
+              0.117,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.15",
+            "pop": 0.35
+          },
+          {
+            "id": "eksen_y",
+            "shape": "cylinder",
+            "size": [
+              0.022,
+              0.27,
+              0.022
+            ],
+            "color": "#b8bcc4",
+            "pos": [
+              0.72,
+              0.0195,
+              -0.42
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.35",
+            "pop": 0.3
+          },
+          {
+            "id": "eksen_x",
+            "shape": "cylinder",
+            "size": [
+              0.022,
+              0.27,
+              0.022
+            ],
+            "color": "#b8bcc4",
+            "pos": [
+              0.855,
+              0.1545,
+              -0.42
+            ],
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.5",
+            "pop": 0.3
+          },
+          {
+            "id": "eksen_z",
+            "shape": "cylinder",
+            "size": [
+              0.022,
+              0.27,
+              0.022
+            ],
+            "color": "#b8bcc4",
+            "pos": [
+              0.72,
+              0.1545,
+              -0.555
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.65",
+            "pop": 0.3
+          },
+          {
+            "id": "g000",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#e8c898",
+            "pos": [
+              0.628,
+              0.02,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:1:0.62",
+            "pop": 0.3
+          },
+          {
+            "id": "g001",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#dcb884",
+            "pos": [
+              0.628,
+              0.02,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g002",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f0d4a8",
+            "pos": [
+              0.628,
+              0.02,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:1:0.62",
+            "pop": 0.3
+          },
+          {
+            "id": "g100",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#dcb884",
+            "pos": [
+              0.72,
+              0.02,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g101",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f0d4a8",
+            "pos": [
+              0.72,
+              0.02,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "g102",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#e8c898",
+            "pos": [
+              0.72,
+              0.02,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g200",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f0d4a8",
+            "pos": [
+              0.812,
+              0.02,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:1:0.62",
+            "pop": 0.3
+          },
+          {
+            "id": "g201",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#e8c898",
+            "pos": [
+              0.812,
+              0.02,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g202",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#dcb884",
+            "pos": [
+              0.812,
+              0.02,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:1:0.62",
+            "pop": 0.3
+          },
+          {
+            "id": "g010",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#dcb884",
+            "pos": [
+              0.628,
+              0.112,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g011",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f0d4a8",
+            "pos": [
+              0.628,
+              0.112,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "g012",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#e8c898",
+            "pos": [
+              0.628,
+              0.112,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g110",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f0d4a8",
+            "pos": [
+              0.72,
+              0.112,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:1:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "g112",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#dcb884",
+            "pos": [
+              0.72,
+              0.112,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:1:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "g210",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#e8c898",
+            "pos": [
+              0.812,
+              0.112,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g211",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#dcb884",
+            "pos": [
+              0.812,
+              0.112,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "g212",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f0d4a8",
+            "pos": [
+              0.812,
+              0.112,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g020",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f0d4a8",
+            "pos": [
+              0.628,
+              0.204,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:1:0.62",
+            "pop": 0.3
+          },
+          {
+            "id": "g021",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#e8c898",
+            "pos": [
+              0.628,
+              0.204,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g022",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#dcb884",
+            "pos": [
+              0.628,
+              0.204,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:1:0.62",
+            "pop": 0.3
+          },
+          {
+            "id": "g120",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#e8c898",
+            "pos": [
+              0.72,
+              0.204,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g121",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#dcb884",
+            "pos": [
+              0.72,
+              0.204,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.25",
+            "pop": 0.3
+          },
+          {
+            "id": "g122",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f0d4a8",
+            "pos": [
+              0.72,
+              0.204,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g220",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#dcb884",
+            "pos": [
+              0.812,
+              0.204,
+              -0.512
+            ],
+            "attach": "bench",
+            "at": "line:1:0.62",
+            "pop": 0.3
+          },
+          {
+            "id": "g221",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f0d4a8",
+            "pos": [
+              0.812,
+              0.204,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "g222",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#e8c898",
+            "pos": [
+              0.812,
+              0.204,
+              -0.328
+            ],
+            "attach": "bench",
+            "at": "line:1:0.62",
+            "pop": 0.3
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "DAĞILMASIN!",
+          "y": 380,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.4",
+          "until": "line:1:0.25"
+        },
+        {
+          "type": "big",
+          "text": "GÖBEĞE TUTUN",
+          "y": 380,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1:0.25"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.62",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.4"
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.25"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.62",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Parçalar dönsün, dağılmasın.",
+          "cap": "Parçalar *dönsün*, ama *dağılmasın.*"
+        },
+        {
+          "tts": "Aylar sonra hepsi bir göbeğe tutunuyor.",
+          "cap": "Aylar sonra hepsi bir *göbeğe tutunuyor.*"
+        }
+      ]
+    },
+    {
+      "id": "renk",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffd890",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff4e8",
+          "fog": "#1e1812",
+          "exposure": 0.62
+        },
+        "camera": {
+          "pos": [
+            0.95,
+            2.3,
+            2.45
+          ],
+          "look": [
+            0.8,
+            1.3,
+            -0.6
+          ],
+          "fov": 42,
+          "to": {
+            "pos": [
+              0.75,
+              2.2,
+              2.2
+            ],
+            "look": [
+              0.8,
+              1.3,
+              -0.6
+            ],
+            "fov": 42,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "rubik",
+            "x": 1.3,
+            "z": -1.45,
+            "yaw": -30,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.4",
+                "anim": "wave",
+                "dur": 0.9
+              },
+              {
+                "at": "line:1:0.05",
+                "anim": "wave",
+                "dur": 0.9
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "taban",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.02,
+              0.5
+            ],
+            "color": "#3a2a1c",
+            "pos": [
+              0.75,
+              0,
+              -0.42
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c000",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d8452e",
+            "pos": [
+              0.628,
+              0.02,
+              -0.512
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c001",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d8452e",
+            "pos": [
+              0.628,
+              0.02,
+              -0.42
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c002",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d8452e",
+            "pos": [
+              0.628,
+              0.02,
+              -0.328
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c100",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f2c230",
+            "pos": [
+              0.72,
+              0.02,
+              -0.512
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c101",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f2c230",
+            "pos": [
+              0.72,
+              0.02,
+              -0.42
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c102",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f2c230",
+            "pos": [
+              0.72,
+              0.02,
+              -0.328
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c200",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#1f5fe0",
+            "pos": [
+              0.812,
+              0.02,
+              -0.512
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c201",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#1f5fe0",
+            "pos": [
+              0.812,
+              0.02,
+              -0.42
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c202",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#1f5fe0",
+            "pos": [
+              0.812,
+              0.02,
+              -0.328
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c010",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#2f9a52",
+            "pos": [
+              0.628,
+              0.112,
+              -0.512
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.6863,
+                  1.032,
+                  -0.5457
+                ],
+                "rot": [
+                  0,
+                  -30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.25",
+                "pos": [
+                  0.7537,
+                  1.032,
+                  -0.5457
+                ],
+                "rot": [
+                  0,
+                  -60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.35",
+                "pos": [
+                  0.812,
+                  1.032,
+                  -0.512
+                ],
+                "rot": [
+                  0,
+                  -90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c011",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#2f9a52",
+            "pos": [
+              0.628,
+              0.112,
+              -0.42
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.6403,
+                  1.032,
+                  -0.466
+                ],
+                "rot": [
+                  0,
+                  -30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.25",
+                "pos": [
+                  0.674,
+                  1.032,
+                  -0.4997
+                ],
+                "rot": [
+                  0,
+                  -60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.35",
+                "pos": [
+                  0.72,
+                  1.032,
+                  -0.512
+                ],
+                "rot": [
+                  0,
+                  -90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c012",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#2f9a52",
+            "pos": [
+              0.628,
+              0.112,
+              -0.328
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.5943,
+                  1.032,
+                  -0.3863
+                ],
+                "rot": [
+                  0,
+                  -30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.25",
+                "pos": [
+                  0.5943,
+                  1.032,
+                  -0.4537
+                ],
+                "rot": [
+                  0,
+                  -60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.35",
+                "pos": [
+                  0.628,
+                  1.032,
+                  -0.512
+                ],
+                "rot": [
+                  0,
+                  -90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c110",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f2efe6",
+            "pos": [
+              0.72,
+              0.112,
+              -0.512
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.766,
+                  1.032,
+                  -0.4997
+                ],
+                "rot": [
+                  0,
+                  -30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.25",
+                "pos": [
+                  0.7997,
+                  1.032,
+                  -0.466
+                ],
+                "rot": [
+                  0,
+                  -60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.35",
+                "pos": [
+                  0.812,
+                  1.032,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  -90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c111",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f2efe6",
+            "pos": [
+              0.72,
+              0.112,
+              -0.42
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.72,
+                  1.032,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  -30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.25",
+                "pos": [
+                  0.72,
+                  1.032,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  -60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.35",
+                "pos": [
+                  0.72,
+                  1.032,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  -90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c112",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f2efe6",
+            "pos": [
+              0.72,
+              0.112,
+              -0.328
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.674,
+                  1.032,
+                  -0.3403
+                ],
+                "rot": [
+                  0,
+                  -30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.25",
+                "pos": [
+                  0.6403,
+                  1.032,
+                  -0.374
+                ],
+                "rot": [
+                  0,
+                  -60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.35",
+                "pos": [
+                  0.628,
+                  1.032,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  -90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c210",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#ef7d22",
+            "pos": [
+              0.812,
+              0.112,
+              -0.512
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.8457,
+                  1.032,
+                  -0.4537
+                ],
+                "rot": [
+                  0,
+                  -30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.25",
+                "pos": [
+                  0.8457,
+                  1.032,
+                  -0.3863
+                ],
+                "rot": [
+                  0,
+                  -60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.35",
+                "pos": [
+                  0.812,
+                  1.032,
+                  -0.328
+                ],
+                "rot": [
+                  0,
+                  -90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c211",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#ef7d22",
+            "pos": [
+              0.812,
+              0.112,
+              -0.42
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.7997,
+                  1.032,
+                  -0.374
+                ],
+                "rot": [
+                  0,
+                  -30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.25",
+                "pos": [
+                  0.766,
+                  1.032,
+                  -0.3403
+                ],
+                "rot": [
+                  0,
+                  -60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.35",
+                "pos": [
+                  0.72,
+                  1.032,
+                  -0.328
+                ],
+                "rot": [
+                  0,
+                  -90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c212",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#ef7d22",
+            "pos": [
+              0.812,
+              0.112,
+              -0.328
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.7537,
+                  1.032,
+                  -0.2943
+                ],
+                "rot": [
+                  0,
+                  -30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.25",
+                "pos": [
+                  0.6863,
+                  1.032,
+                  -0.2943
+                ],
+                "rot": [
+                  0,
+                  -60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:1:0.35",
+                "pos": [
+                  0.628,
+                  1.032,
+                  -0.328
+                ],
+                "rot": [
+                  0,
+                  -90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c020",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d8452e",
+            "pos": [
+              0.628,
+              0.204,
+              -0.512
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.5943,
+                  1.124,
+                  -0.4537
+                ],
+                "rot": [
+                  0,
+                  30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.65",
+                "pos": [
+                  0.5943,
+                  1.124,
+                  -0.3863
+                ],
+                "rot": [
+                  0,
+                  60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.75",
+                "pos": [
+                  0.628,
+                  1.124,
+                  -0.328
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c021",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d8452e",
+            "pos": [
+              0.628,
+              0.204,
+              -0.42
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.6403,
+                  1.124,
+                  -0.374
+                ],
+                "rot": [
+                  0,
+                  30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.65",
+                "pos": [
+                  0.674,
+                  1.124,
+                  -0.3403
+                ],
+                "rot": [
+                  0,
+                  60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.75",
+                "pos": [
+                  0.72,
+                  1.124,
+                  -0.328
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c022",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#d8452e",
+            "pos": [
+              0.628,
+              0.204,
+              -0.328
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.6863,
+                  1.124,
+                  -0.2943
+                ],
+                "rot": [
+                  0,
+                  30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.65",
+                "pos": [
+                  0.7537,
+                  1.124,
+                  -0.2943
+                ],
+                "rot": [
+                  0,
+                  60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.75",
+                "pos": [
+                  0.812,
+                  1.124,
+                  -0.328
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c120",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f2c230",
+            "pos": [
+              0.72,
+              0.204,
+              -0.512
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.674,
+                  1.124,
+                  -0.4997
+                ],
+                "rot": [
+                  0,
+                  30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.65",
+                "pos": [
+                  0.6403,
+                  1.124,
+                  -0.466
+                ],
+                "rot": [
+                  0,
+                  60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.75",
+                "pos": [
+                  0.628,
+                  1.124,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c121",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f2c230",
+            "pos": [
+              0.72,
+              0.204,
+              -0.42
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.72,
+                  1.124,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.65",
+                "pos": [
+                  0.72,
+                  1.124,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.75",
+                "pos": [
+                  0.72,
+                  1.124,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c122",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#f2c230",
+            "pos": [
+              0.72,
+              0.204,
+              -0.328
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.766,
+                  1.124,
+                  -0.3403
+                ],
+                "rot": [
+                  0,
+                  30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.65",
+                "pos": [
+                  0.7997,
+                  1.124,
+                  -0.374
+                ],
+                "rot": [
+                  0,
+                  60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.75",
+                "pos": [
+                  0.812,
+                  1.124,
+                  -0.42
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c220",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#1f5fe0",
+            "pos": [
+              0.812,
+              0.204,
+              -0.512
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.7537,
+                  1.124,
+                  -0.5457
+                ],
+                "rot": [
+                  0,
+                  30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.65",
+                "pos": [
+                  0.6863,
+                  1.124,
+                  -0.5457
+                ],
+                "rot": [
+                  0,
+                  60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.75",
+                "pos": [
+                  0.628,
+                  1.124,
+                  -0.512
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c221",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#1f5fe0",
+            "pos": [
+              0.812,
+              0.204,
+              -0.42
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.7997,
+                  1.124,
+                  -0.466
+                ],
+                "rot": [
+                  0,
+                  30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.65",
+                "pos": [
+                  0.766,
+                  1.124,
+                  -0.4997
+                ],
+                "rot": [
+                  0,
+                  60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.75",
+                "pos": [
+                  0.72,
+                  1.124,
+                  -0.512
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "c222",
+            "shape": "box",
+            "size": [
+              0.085,
+              0.085,
+              0.085
+            ],
+            "color": "#1f5fe0",
+            "pos": [
+              0.812,
+              0.204,
+              -0.328
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.8457,
+                  1.124,
+                  -0.3863
+                ],
+                "rot": [
+                  0,
+                  30,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.65",
+                "pos": [
+                  0.8457,
+                  1.124,
+                  -0.4537
+                ],
+                "rot": [
+                  0,
+                  60,
+                  0
+                ],
+                "dur": 0.16
+              },
+              {
+                "at": "line:0:0.75",
+                "pos": [
+                  0.812,
+                  1.124,
+                  -0.512
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.16
+              }
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "BİR TUR...",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.55",
+          "until": "line:1:0.15"
+        },
+        {
+          "type": "big",
+          "text": "BİR TUR DAHA",
+          "y": 380,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1:0.15"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.55"
+        },
+        {
+          "type": "swish",
+          "at": "line:1:0.15"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Yüzlere renk verip çeviriyorsun.",
+          "cap": "Yüzlere *renk* verip *çeviriyorsun.*"
+        },
+        {
+          "tts": "Bir tur... bir tur daha.",
+          "cap": "Bir tur... *bir tur daha.*"
+        }
+      ]
+    },
+    {
+      "id": "kilit",
+      "mood": "tension",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#05060c"
+          ],
+          [
+            700,
+            "#141a2c"
+          ],
+          [
+            1150,
+            "#3a3a50"
+          ]
+        ],
+        "glow": [
+          540,
+          1000,
+          500,
+          "#8a90c0",
+          0.4,
+          0.6
+        ],
+        "stars": 160,
+        "far": {
+          "color": "#10121c"
+        },
+        "mid": {
+          "color": "#0c0e16"
+        },
+        "ground": {
+          "color": "#0a0b12"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 400,
+          "y": 1235,
+          "h": 320,
+          "coat": true,
+          "arm": "hold",
+          "color": "#10121a",
+          "rim": "#b8c4ff",
+          "d": 1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KİLİTLENDİN",
+          "y": 440,
+          "size": 120,
+          "color": "red",
+          "at": "line:1:0.45"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1:0.45",
+          "dur": 0.4,
+          "amp": 10
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1:0.45",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.45",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Şimdi geri toplamak istiyorsun.",
+          "cap": "Şimdi *geri toplamak* istiyorsun."
+        },
+        {
+          "tts": "Ama kendi icadın... seni kilitliyor.",
+          "cap": "Ama kendi icadın... *seni kilitliyor.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up of two hands holding a scrambled colorful puzzle cube with mixed red, yellow, blue, green, white and orange squares on every side, under a single warm desk lamp at night, dark wooden table, {setting}, close shot, no text"
+      }
+    },
+    {
+      "id": "olasilik",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06080c"
+          ],
+          [
+            1920,
+            "#141a22"
+          ]
+        ],
+        "glow": [
+          540,
+          640,
+          560,
+          "#3a4a60",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "counter",
+          "to": 43,
+          "unit": "",
+          "label": "KENTİLYONDAN FAZLA DİZİLİŞ",
+          "y": 560,
+          "size": 150,
+          "color": "white",
+          "dur": 1.6,
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "big",
+          "text": "DOĞRUSU: 1",
+          "y": 900,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1:0.3"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.3",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.3",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bu küpün kırk üç kentilyondan fazla dizilişi var.",
+          "cap": "Bu küpün *43 kentilyondan* fazla dizilişi var."
+        },
+        {
+          "tts": "Doğrusu yalnızca bir.",
+          "cap": "Doğrusu *yalnızca bir.*"
+        }
+      ]
+    },
+    {
+      "id": "cozum",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "desert_sunset",
+        "sky": [
+          [
+            -200,
+            "#1a1420"
+          ],
+          [
+            700,
+            "#5a4050"
+          ],
+          [
+            1150,
+            "#d0a080"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          520,
+          "#ffe0b0",
+          0.5,
+          0.8
+        ],
+        "sun": [
+          700,
+          960,
+          90,
+          "#ffe8c0"
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          10,
+          -10
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1235,
+          "h": 320,
+          "arm": "wave",
+          "color": "#1a141c",
+          "rim": "#ffe0b0",
+          "d": 1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 480,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "line:2"
+        },
+        {
+          "type": "big",
+          "text": "≈ 1 AY",
+          "y": 480,
+          "size": 150,
+          "color": "gold",
+          "at": "line:2:0.3"
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:2:0.6",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "swish",
+          "at": "line:1"
+        },
+        {
+          "type": "impact",
+          "at": "line:2:0.3",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Günler, haftalar geçiyor.",
+          "cap": "Günler, *haftalar* geçiyor."
+        },
+        {
+          "tts": "Böyle hikâyeler her gün burada. Takip et.",
+          "cap": "Böyle hikâyeler her gün burada. *Takip et.*"
+        },
+        {
+          "tts": "Yaklaşık bir ay sonra... son renk yerine oturuyor.",
+          "cap": "Yaklaşık *bir ay* sonra... son renk *yerine oturuyor.*"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up of two hands holding up a solved puzzle cube, every side a single solid color, red front, white top, blue right side, warm early morning window light, {setting}, close shot, no text"
+      }
+    },
+    {
+      "id": "dukkan",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#100c0a"
+          ],
+          [
+            700,
+            "#3a2e22"
+          ],
+          [
+            1150,
+            "#8a6a4a"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          540,
+          "#ffd8a0",
+          0.5,
+          0.8
+        ],
+        "far": {
+          "color": "#22180f"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#1a1410"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 600,
+          "y": 1240,
+          "h": 140,
+          "w": 480,
+          "color": "#22180f",
+          "rim": "#ffd8a0"
+        },
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1240,
+          "h": 330,
+          "coat": true,
+          "hat": "hat",
+          "color": "#16100a",
+          "rim": "#ffd8a0",
+          "d": 1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1977 · MACARİSTAN",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "SİHİRLİ KÜP",
+          "y": 580,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.4",
+          "until": "line:1:0.5"
+        },
+        {
+          "type": "chip",
+          "text": "1980 · DÜNYA",
+          "y": 380,
+          "at": "line:1:0.2",
+          "dot": "mint"
+        },
+        {
+          "type": "big",
+          "text": "RUBİK KÜPÜ",
+          "y": 580,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1:0.6"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.4"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.6",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "İlk adı Sihirli Küp.",
+          "cap": "İlk adı *Sihirli Küp.*"
+        },
+        {
+          "tts": "Dünyaya açılınca yeni adı: Rubik Küpü.",
+          "cap": "Dünyaya açılınca yeni adı: *Rubik Küpü.*"
+        }
+      ],
+      "image": {
+        "prompt": "a neat pyramid of colorful puzzle cubes with red, yellow, blue, green, white and orange squares on a polished wooden shop counter, warm shop light, softly blurred empty shop behind, {setting}, no boxes, no signs, no text"
+      }
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "wind": 0.2,
+      "backdrop": {
+        "preset": "ocean_dusk",
+        "sky": [
+          [
+            -200,
+            "#0c0a14"
+          ],
+          [
+            700,
+            "#2a2438"
+          ],
+          [
+            1130,
+            "#7a6070"
+          ]
+        ],
+        "glow": [
+          540,
+          1080,
+          520,
+          "#ffc8a0",
+          0.45,
+          0.6
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "RUBİK KÜPÜ",
+          "sub": "BUDAPEŞTE · 1974",
+          "y": 520,
+          "size": 120,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1",
+          "y": 780,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sen onu saniyelerde karıştırıyorsun. Mucidi bir ay uğraştı.",
+          "cap": "Sen onu *saniyelerde* karıştırıyorsun. Mucidi *bir ay* uğraştı.",
+          "style": "big"
+        },
+        {
+          "tts": "Yarın yeni bir hikâye, takip et.",
+          "cap": "Yarın yeni bir hikâye, *takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "a single colorful puzzle cube resting on a wooden windowsill at golden hour, scrambled squares of red, yellow, blue, green, white and orange, soft warm light, calm empty room, {setting}, close still life shot, no text"
+      }
+    }
+  ]
+}

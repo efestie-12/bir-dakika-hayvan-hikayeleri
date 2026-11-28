@@ -3443,6 +3443,75 @@
     "images": 5
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "rubik-kupu",
+   "date": "2026-11-29",
+   "slot": "manual",
+   "title": "Küpü icat eden adam onu karıştırdı… sonra ne oldu? 🧩",
+   "category": "tuhaf-olay",
+   "hook": "ters-sonuc",
+   "subject": "Ernő Rubik ve Rubik Küpü'nün doğuşu, Budapeşte, 1974",
+   "hook_text": "\"Küpü birkaç kez çeviriyorsun, renkler karışıyor.\" / \"Ama mucidi bile... onu çözemedi.\"",
+   "topic": "1974'te Budapeşte'de genç mimarlık hocası Ernő Rubik'in öğrencilerine üç boyutlu hareketi göstermek için 27 tahta küpü lastik, ataç ve tutkalla birleştirmeye çalışması; aylar süren denemeden sonra parçaların merkez göbek/eksen etrafında dağılmadan dönmesi; renkli küpü karıştırınca eski hâline döndürememesi ve yaklaşık bir ayda çözmesi; 43 kentilyonu aşkın diziliş; 1975 patent başvurusu, 1977'de Macaristan'da Sihirli Küp, 1980'de dünyada Rubik Küpü adı. Satış rakamları ve Nürnberg fuarı yılı (1978/1979 çelişkili) kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman): ters-sonuc soğuk açılış (küpü çevirip karıştırma eylemi / mucidi bile çözemedi, görsel) → Budapeşte 1974 mimarlık hocası chip (görsel) → 3D-1 workshop: 27 tahta küp katman katman + lastik bantlar → 3D-2 dungeon: ışıyan göbek + üç eksen, parçalar yüz-kenar-köşe sırasıyla tutunuyor → 3D-3 workshop: renkli küpte üst ve orta katman dönüyor → ikinci kanca 'kendi icadın seni kilitliyor' (görsel) → imza veri: counter 43 kentilyon + DOĞRUSU: 1 → günler/haftalar + takip çağrısı + ≈1 AY çözüm (görsel) → 1977 Sihirli Küp / 1980 Rubik Küpü chip (görsel) → kancaya dönüş: sen saniyelerde karıştırıyorsun, mucidi bir ay uğraştı (görsel)",
+   "sources": [
+    "https://www.smithsonianmag.com/innovation/brief-history-rubiks-cube-180975911/",
+    "https://www.smithsonianmag.com/arts-culture/behind-unceasing-allure-rubiks-cube-180951866/",
+    "https://lemelson.mit.edu/resources/erno-rubik",
+    "https://www.britannica.com/topic/Rubiks-Cube",
+    "https://en.wikipedia.org/wiki/Ern%C5%91_Rubik"
+   ],
+   "style": {
+    "backdrops": [
+     "station_dusk",
+     "night_city",
+     "plain_warm",
+     "plain_dark",
+     "mountain_dawn",
+     "desert_sunset",
+     "ocean_dusk"
+    ],
+    "actors": [
+     "rock",
+     "person",
+     "lamp"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "counter",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "motes",
+     "dust"
+    ],
+    "moods": [
+     "tension",
+     "calm",
+     "build",
+     "build",
+     "drive",
+     "tension",
+     "data",
+     "warm",
+     "drive",
+     "resolve"
+    ],
+    "key": "Am",
+    "voice": "ahmet",
+    "scenes": 10,
+    "opening_backdrop": "station_dusk",
+    "hook_overlay": [
+     "ÇEVİR, KARIŞTIR",
+     "MUCİDİ BİLE?"
+    ],
+    "visual": "image",
+    "images": 6
+   },
+   "status": "hazırlandı"
   }
  ]
 }
