@@ -1,0 +1,4457 @@
+{
+  "slug": "fermuar-judson",
+  "category": "tarih",
+  "hook": "yanlis-kahraman",
+  "subject": "Fermuarın doğuşu: Whitcomb Judson'ın kopça kilidi ve Gideon Sundback, ABD, 1893-1923",
+  "voice": "karma",
+  "key": "Dm",
+  "visual": "image",
+  "image_style": {
+    "seed": 18931,
+    "subject": "a man in a dark wool three-piece suit and white shirt with rolled-up sleeves, short grey hair, face not visible",
+    "setting": "1890s America, plain wooden interiors, warm lamp light, no modern objects"
+  },
+  "youtube_title": "Fermuarı bir saniyede çekiyorsun… peki onu kim düzeltti? 🤐",
+  "description": "Bir mucit, botları bağcıksız kapatmanın yolunu aradı. Fikri doğruydu; ama onu gerçekten çalıştırmak bambaşka bir hikâyeydi.\n\nSence fermuarın mucidi kim?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://lemelson.mit.edu/resources/whitcomb-judson\n- https://www.britannica.com/art/zipper\n- https://blog.library.si.edu/?p=588\n- https://www.scientificamerican.com/blog/observations/google-pays-homage-to-zipper-engineer-gideon-sundback/\n- https://en.wikipedia.org/wiki/Whitcomb_L._Judson\n\n#shorts #gerçekhikaye #fermuar #icatlar #tarih",
+  "tags": [
+    "fermuar",
+    "fermuarın icadı",
+    "Whitcomb Judson",
+    "Gideon Sundback",
+    "zipper",
+    "1893",
+    "1913",
+    "icatlar",
+    "giyim tarihi",
+    "tarih",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Judson": "Cadsın",
+    "Sundback": "Sandbek",
+    "Gideon": "Gidiın",
+    "zipper": "zipır"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.2,
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#05060c"
+          ],
+          [
+            800,
+            "#141a2c"
+          ],
+          [
+            1200,
+            "#2a3048"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          520,
+          "#6a7ab0",
+          0.45,
+          0.8
+        ],
+        "stars": 120
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 520,
+          "y": 1230,
+          "h": 420,
+          "arm": "hold",
+          "coat": true,
+          "color": "#10141c",
+          "rim": "#a8c0ff",
+          "d": 1
+        }
+      ],
+      "fx": [
+        "motes"
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "BİR SANİYE",
+          "y": 380,
+          "size": 120,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "ASIL USTA KİM?",
+          "y": 550,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "swish",
+          "at": 0.6
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Montunun fermuarını çekiyorsun; bir saniye bile sürmüyor.",
+          "cap": "Montunun *fermuarını* çekiyorsun; *bir saniye* bile sürmüyor."
+        },
+        {
+          "tts": "Ama onu güvenilir yapan... mucidi değildi.",
+          "cap": "Ama onu güvenilir yapan... *mucidi değildi.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up of two hands pulling up the metal zipper of a plain dark navy wool jacket, the slider halfway up, soft warm lamp light, simple dark plain background, close shot, no text"
+      }
+    },
+    {
+      "id": "bot",
+      "mood": "calm",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "snow_village",
+        "sky": [
+          [
+            -200,
+            "#0e1018"
+          ],
+          [
+            700,
+            "#2c3044"
+          ],
+          [
+            1150,
+            "#6a6878"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          480,
+          "#ffd8a8",
+          0.4,
+          0.8
+        ]
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pany": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 400,
+          "y": 1240,
+          "h": 320,
+          "hat": "hat",
+          "coat": true,
+          "color": "#14121a",
+          "rim": "#ffd8c0",
+          "d": 1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "CHICAGO · 1890'LAR · MUCİT",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "BAĞCIKSIZ!",
+          "y": 520,
+          "size": 120,
+          "color": "gold",
+          "at": "line:0:0.55"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.55"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Adın Judson; botları bağcıksız kapatmak istiyorsun.",
+          "cap": "Adın *Judson*; botları *bağcıksız* kapatmak istiyorsun."
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up of two hands pulling long leather laces through many eyelets of one tall black leather lace-up boot, the boot standing on a wooden floor, warm lamp light, {setting}, close shot, no text"
+      }
+    },
+    {
+      "id": "kanca",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 0.82
+        },
+        "camera": {
+          "pos": [
+            1.0,
+            2.75,
+            3.2
+          ],
+          "look": [
+            0.7,
+            1.2,
+            -0.5
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.9,
+              2.6,
+              2.9
+            ],
+            "look": [
+              0.7,
+              1.2,
+              -0.5
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "judson",
+            "x": -0.7,
+            "z": -1.35,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  0.05,
+                  -1.5
+                ],
+                "dur": 1.1
+              },
+              {
+                "at": 1.05,
+                "anim": "turn",
+                "to": 20,
+                "dur": 0.4
+              },
+              {
+                "at": "line:1:0.2",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "ab0",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.4,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.1656",
+                "pos": [
+                  0.4,
+                  0.92,
+                  -0.525
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "k0",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.4,
+              0.014,
+              -0.488
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.25",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.1656",
+                "pos": [
+                  0.4,
+                  0.934,
+                  -0.463
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "on0",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.4,
+              0,
+              -0.29
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.1656",
+                "pos": [
+                  0.4,
+                  0.92,
+                  -0.315
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "h0",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.4,
+              0.014,
+              -0.36
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.1656",
+                "pos": [
+                  0.4,
+                  0.934,
+                  -0.4545
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "ab1",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.49,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.2569",
+                "pos": [
+                  0.49,
+                  0.92,
+                  -0.525
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "k1",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.49,
+              0.014,
+              -0.488
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.25",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.2569",
+                "pos": [
+                  0.49,
+                  0.934,
+                  -0.463
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "on1",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.49,
+              0,
+              -0.29
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.2569",
+                "pos": [
+                  0.49,
+                  0.92,
+                  -0.315
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "h1",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.49,
+              0.014,
+              -0.36
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.2569",
+                "pos": [
+                  0.49,
+                  0.934,
+                  -0.4545
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "ab2",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.58,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.3481",
+                "pos": [
+                  0.58,
+                  0.92,
+                  -0.525
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.58,
+              0.014,
+              -0.488
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.25",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.3481",
+                "pos": [
+                  0.58,
+                  0.934,
+                  -0.463
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "on2",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.58,
+              0,
+              -0.29
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.3481",
+                "pos": [
+                  0.58,
+                  0.92,
+                  -0.315
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "h2",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.58,
+              0.014,
+              -0.36
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.3481",
+                "pos": [
+                  0.58,
+                  0.934,
+                  -0.4545
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "ab3",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.67,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.4394",
+                "pos": [
+                  0.67,
+                  0.92,
+                  -0.525
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.67,
+              0.014,
+              -0.488
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.25",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.4394",
+                "pos": [
+                  0.67,
+                  0.934,
+                  -0.463
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "on3",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.67,
+              0,
+              -0.29
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.4394",
+                "pos": [
+                  0.67,
+                  0.92,
+                  -0.315
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "h3",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.67,
+              0.014,
+              -0.36
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.4394",
+                "pos": [
+                  0.67,
+                  0.934,
+                  -0.4545
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "ab4",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.76,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.5306",
+                "pos": [
+                  0.76,
+                  0.92,
+                  -0.525
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "k4",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.76,
+              0.014,
+              -0.488
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.25",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.5306",
+                "pos": [
+                  0.76,
+                  0.934,
+                  -0.463
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "on4",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.76,
+              0,
+              -0.29
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.5306",
+                "pos": [
+                  0.76,
+                  0.92,
+                  -0.315
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "h4",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.76,
+              0.014,
+              -0.36
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.5306",
+                "pos": [
+                  0.76,
+                  0.934,
+                  -0.4545
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "ab5",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.85,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.6219",
+                "pos": [
+                  0.85,
+                  0.92,
+                  -0.525
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "k5",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.85,
+              0.014,
+              -0.488
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.25",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.6219",
+                "pos": [
+                  0.85,
+                  0.934,
+                  -0.463
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "on5",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.85,
+              0,
+              -0.29
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.6219",
+                "pos": [
+                  0.85,
+                  0.92,
+                  -0.315
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "h5",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.85,
+              0.014,
+              -0.36
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.6219",
+                "pos": [
+                  0.85,
+                  0.934,
+                  -0.4545
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "ab6",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.94,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.7131",
+                "pos": [
+                  0.94,
+                  0.92,
+                  -0.525
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "k6",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.94,
+              0.014,
+              -0.488
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.25",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.7131",
+                "pos": [
+                  0.94,
+                  0.934,
+                  -0.463
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "on6",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.94,
+              0,
+              -0.29
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.7131",
+                "pos": [
+                  0.94,
+                  0.92,
+                  -0.315
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "h6",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.94,
+              0.014,
+              -0.36
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.7131",
+                "pos": [
+                  0.94,
+                  0.934,
+                  -0.4545
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "ab7",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              1.03,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.8044",
+                "pos": [
+                  1.03,
+                  0.92,
+                  -0.525
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "k7",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              1.03,
+              0.014,
+              -0.488
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "at": "line:0:0.25",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.8044",
+                "pos": [
+                  1.03,
+                  0.934,
+                  -0.463
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "on7",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              1.03,
+              0,
+              -0.29
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.8044",
+                "pos": [
+                  1.03,
+                  0.92,
+                  -0.315
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "h7",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              1.03,
+              0.014,
+              -0.36
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.8044",
+                "pos": [
+                  1.03,
+                  0.934,
+                  -0.4545
+                ],
+                "dur": 0.18
+              }
+            ]
+          },
+          {
+            "id": "surgu",
+            "shape": "box",
+            "size": [
+              0.07,
+              0.05,
+              0.22
+            ],
+            "color": "#d9dce2",
+            "pos": [
+              0.33,
+              0,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.02",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.1656",
+                "pos": [
+                  0.445,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0912
+              },
+              {
+                "at": "line:1:0.2569",
+                "pos": [
+                  0.535,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0912
+              },
+              {
+                "at": "line:1:0.3481",
+                "pos": [
+                  0.625,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0912
+              },
+              {
+                "at": "line:1:0.4394",
+                "pos": [
+                  0.715,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0912
+              },
+              {
+                "at": "line:1:0.5306",
+                "pos": [
+                  0.805,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0912
+              },
+              {
+                "at": "line:1:0.6219",
+                "pos": [
+                  0.895,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0912
+              },
+              {
+                "at": "line:1:0.7131",
+                "pos": [
+                  0.985,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0912
+              },
+              {
+                "at": "line:1:0.8044",
+                "pos": [
+                  1.075,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0912
+              }
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KANCA",
+          "x": 770,
+          "y": 520,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:1:0.15"
+        },
+        {
+          "type": "big",
+          "text": "+ HALKA",
+          "x": 770,
+          "y": 650,
+          "size": 100,
+          "color": "white",
+          "at": "line:0:0.5",
+          "until": "line:1:0.15"
+        },
+        {
+          "type": "big",
+          "text": "SÜRGÜ!",
+          "x": 770,
+          "y": 580,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1:0.15"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.25"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "swish",
+          "at": "line:1:0.15"
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.85"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bağcık yerine kanca ve halka diziyorsun.",
+          "cap": "Bağcık yerine *kanca ve halka* diziyorsun."
+        },
+        {
+          "tts": "Bir sürgü hepsini kilitliyor.",
+          "cap": "Bir *sürgü* hepsini *kilitliyor.*"
+        }
+      ]
+    },
+    {
+      "id": "fuar",
+      "mood": "wonder",
+      "wind": 0.2,
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#120e0c"
+          ],
+          [
+            700,
+            "#3e3226"
+          ],
+          [
+            1150,
+            "#9a8060"
+          ]
+        ],
+        "glow": [
+          540,
+          880,
+          540,
+          "#ffd8a0",
+          0.45,
+          0.8
+        ],
+        "far": {
+          "color": "#2a2018"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#1c140e"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1240,
+          "h": 120,
+          "w": 300,
+          "color": "#22180f",
+          "rim": "#ffd8a0"
+        },
+        {
+          "type": "person",
+          "x": 400,
+          "y": 1240,
+          "h": 320,
+          "hat": "hat",
+          "coat": true,
+          "arm": "point",
+          "color": "#16100a",
+          "rim": "#ffd8a0",
+          "d": 1
+        },
+        {
+          "type": "person",
+          "x": 880,
+          "y": 1240,
+          "h": 280,
+          "hat": "hat",
+          "color": "#16100a",
+          "rim": "#ffd8a0",
+          "d": 1,
+          "motion": "walk",
+          "speed": 40
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1893 · CHICAGO DÜNYA FUARI",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "İLGİ YOK",
+          "y": 520,
+          "size": 150,
+          "color": "white",
+          "at": "line:1:0.3"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.3"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Chicago'daki dünya fuarında sergiliyorsun.",
+          "cap": "*Chicago'daki dünya fuarında* sergiliyorsun."
+        },
+        {
+          "tts": "Kimse pek ilgilenmiyor.",
+          "cap": "Kimse pek *ilgilenmiyor.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, seen from behind, standing alone beside a small wooden display table in a vast exhibition hall with tall iron arches, a few distant figures walking past, warm hazy light, {setting}, wide shot, no signs, no text"
+      }
+    },
+    {
+      "id": "acilma",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#07080c"
+          ],
+          [
+            1920,
+            "#171a24"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          560,
+          "#4a4060",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffc08a",
+          "fog": "#16141c",
+          "exposure": 0.95
+        },
+        "camera": {
+          "pos": [
+            0.45,
+            2.7,
+            3.1
+          ],
+          "look": [
+            0.85,
+            1.15,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.55,
+              2.55,
+              2.8
+            ],
+            "look": [
+              0.85,
+              1.15,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "judson",
+            "x": 1.45,
+            "z": -1.75,
+            "yaw": -30,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.62",
+                "anim": "wave",
+                "dur": 1.0
+              },
+              {
+                "at": "line:1:0.3",
+                "anim": "turn",
+                "to": -10,
+                "dur": 0.5
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "ab0",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.4,
+              0,
+              -0.525
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.4,
+                  0.85,
+                  -0.56
+                ],
+                "rot": [
+                  0,
+                  -4,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "k0",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.4,
+              0.014,
+              -0.463
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.4,
+                  0.864,
+                  -0.498
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "on0",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.4,
+              0,
+              -0.315
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.4,
+                  0.85,
+                  -0.24
+                ],
+                "rot": [
+                  0,
+                  5,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "h0",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.4,
+              0.014,
+              -0.4545
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.4,
+                  0.864,
+                  -0.31
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "ab1",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.49,
+              0,
+              -0.525
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.49,
+                  0.85,
+                  -0.548
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "k1",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.49,
+              0.014,
+              -0.463
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.49,
+                  0.864,
+                  -0.486
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "on1",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.49,
+              0,
+              -0.315
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.49,
+                  0.85,
+                  -0.252
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "h1",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.49,
+              0.014,
+              -0.4545
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.49,
+                  0.864,
+                  -0.322
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "ab2",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.58,
+              0,
+              -0.525
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.58,
+                  0.85,
+                  -0.568
+                ],
+                "rot": [
+                  0,
+                  4,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.58,
+              0.014,
+              -0.463
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.58,
+                  0.864,
+                  -0.506
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "on2",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.58,
+              0,
+              -0.315
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.58,
+                  0.85,
+                  -0.232
+                ],
+                "rot": [
+                  0,
+                  -5,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "h2",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.58,
+              0.014,
+              -0.4545
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.58,
+                  0.864,
+                  -0.302
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "ab3",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.67,
+              0,
+              -0.525
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.67,
+                  0.85,
+                  -0.545
+                ],
+                "rot": [
+                  0,
+                  -4,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.67,
+              0.014,
+              -0.463
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.67,
+                  0.864,
+                  -0.483
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "on3",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.67,
+              0,
+              -0.315
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.67,
+                  0.85,
+                  -0.255
+                ],
+                "rot": [
+                  0,
+                  5,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "h3",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.67,
+              0.014,
+              -0.4545
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.67,
+                  0.864,
+                  -0.325
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "ab4",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.76,
+              0,
+              -0.525
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.76,
+                  0.85,
+                  -0.556
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "k4",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.76,
+              0.014,
+              -0.463
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.76,
+                  0.864,
+                  -0.494
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "on4",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.76,
+              0,
+              -0.315
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.76,
+                  0.85,
+                  -0.244
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "h4",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.76,
+              0.014,
+              -0.4545
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.76,
+                  0.864,
+                  -0.314
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "ab5",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.85,
+              0,
+              -0.525
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.85,
+                  0.85,
+                  -0.57
+                ],
+                "rot": [
+                  0,
+                  4,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "k5",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.85,
+              0.014,
+              -0.463
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.85,
+                  0.864,
+                  -0.508
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "on5",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.85,
+              0,
+              -0.315
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.85,
+                  0.85,
+                  -0.23
+                ],
+                "rot": [
+                  0,
+                  -5,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "h5",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.85,
+              0.014,
+              -0.4545
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.85,
+                  0.864,
+                  -0.3
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "ab6",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              0.94,
+              0,
+              -0.525
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.94,
+                  0.85,
+                  -0.55
+                ],
+                "rot": [
+                  0,
+                  -4,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "k6",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              0.94,
+              0.014,
+              -0.463
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.94,
+                  0.864,
+                  -0.488
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "on6",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              0.94,
+              0,
+              -0.315
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.94,
+                  0.85,
+                  -0.25
+                ],
+                "rot": [
+                  0,
+                  5,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "h6",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              0.94,
+              0.014,
+              -0.4545
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  0.94,
+                  0.864,
+                  -0.32
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "ab7",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#5a3a24",
+            "pos": [
+              1.03,
+              0,
+              -0.525
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  1.03,
+                  0.85,
+                  -0.564
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "k7",
+            "shape": "cylinder",
+            "size": [
+              0.024,
+              0.045,
+              0.024
+            ],
+            "color": "#e0b860",
+            "pos": [
+              1.03,
+              0.014,
+              -0.463
+            ],
+            "attach": "bench",
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  1.03,
+                  0.864,
+                  -0.502
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "on7",
+            "shape": "box",
+            "size": [
+              0.088,
+              0.014,
+              0.11
+            ],
+            "color": "#6a4830",
+            "pos": [
+              1.03,
+              0,
+              -0.315
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  1.03,
+                  0.85,
+                  -0.236
+                ],
+                "rot": [
+                  0,
+                  0,
+                  0
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "h7",
+            "shape": "torus",
+            "size": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "color": "#c9ccd2",
+            "pos": [
+              1.03,
+              0.014,
+              -0.4545
+            ],
+            "attach": "bench",
+            "seg": 16,
+            "track": [
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  1.03,
+                  0.864,
+                  -0.306
+                ],
+                "dur": 0.15
+              }
+            ]
+          },
+          {
+            "id": "surgu",
+            "shape": "box",
+            "size": [
+              0.07,
+              0.05,
+              0.22
+            ],
+            "color": "#d9dce2",
+            "pos": [
+              1.12,
+              0,
+              -0.42
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:0:0.12",
+                "pos": [
+                  1.04,
+                  0.85,
+                  -0.42
+                ],
+                "dur": 0.15
+              },
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  1.09,
+                  0.85,
+                  -0.42
+                ],
+                "dur": 0.12
+              },
+              {
+                "at": "line:0:0.36",
+                "pos": [
+                  1.02,
+                  0.85,
+                  -0.42
+                ],
+                "dur": 0.15
+              },
+              {
+                "at": "line:0:0.62",
+                "pos": [
+                  1.2,
+                  0.85,
+                  -0.4
+                ],
+                "rot": [
+                  0,
+                  25,
+                  0
+                ],
+                "dur": 0.2
+              }
+            ]
+          },
+          {
+            "id": "kumas",
+            "shape": "box",
+            "size": [
+              0.5,
+              0.01,
+              0.16
+            ],
+            "color": "#d8c8a8",
+            "pos": [
+              0.72,
+              0,
+              -0.74
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "yirtik",
+            "shape": "box",
+            "size": [
+              0.2,
+              0.012,
+              0.014
+            ],
+            "color": "#1a1210",
+            "pos": [
+              0.72,
+              0.0,
+              -0.74
+            ],
+            "rot": [
+              0,
+              18,
+              0
+            ],
+            "attach": "bench",
+            "at": "line:1:0.4",
+            "pop": 0.25
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SIKIŞIK",
+          "x": 290,
+          "y": 600,
+          "size": 100,
+          "color": "white",
+          "at": "line:0:0.1",
+          "until": "line:0:0.62"
+        },
+        {
+          "type": "big",
+          "text": "AÇILDI!",
+          "x": 290,
+          "y": 600,
+          "size": 100,
+          "color": "gold",
+          "at": "line:0:0.62"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.62",
+          "dur": 0.35,
+          "amp": 12
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.62",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.12"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.36"
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.62"
+        },
+        {
+          "type": "crack",
+          "at": "line:1:0.4"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ama sıkışıyor, zorlanınca açılıveriyor.",
+          "cap": "Ama *sıkışıyor*, zorlanınca *açılıveriyor.*"
+        },
+        {
+          "tts": "Kancalar kumaşı yırtıyor.",
+          "cap": "Kancalar kumaşı *yırtıyor.*"
+        }
+      ]
+    },
+    {
+      "id": "sundback",
+      "mood": "build",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#0c1016"
+          ],
+          [
+            700,
+            "#2a3a44"
+          ],
+          [
+            1150,
+            "#8a9a98"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          500,
+          "#ffe0b0",
+          0.4,
+          0.8
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 460,
+          "y": 1240,
+          "h": 330,
+          "hat": "cap",
+          "arm": "pocket",
+          "color": "#121618",
+          "rim": "#ffe0b0",
+          "d": 1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "BİRİ LAZIM",
+          "y": 470,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.4",
+          "until": "line:1"
+        },
+        {
+          "type": "chip",
+          "text": "1906 · İSVEÇLİ MÜHENDİS",
+          "y": 300,
+          "at": "line:1",
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "SUNDBACK",
+          "y": 470,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1:0.45"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:0:0.6",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 0.6
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.45"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Fikir doğru, ama düzeltecek biri lazım.",
+          "cap": "Fikir doğru, ama *düzeltecek biri* lazım."
+        },
+        {
+          "tts": "Şirkete Gideon Sundback katılıyor.",
+          "cap": "Şirkete *Gideon Sundback* katılıyor."
+        }
+      ],
+      "image": {
+        "prompt": "a young engineer in a grey work coat, seen from behind, bending over a wooden workbench scattered with small brass parts and simple hand tools, tall factory window with soft warm morning light, early twentieth century America, medium shot, no papers, no text"
+      }
+    },
+    {
+      "id": "dis",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff0dc",
+          "fog": "#1e1812",
+          "exposure": 0.7
+        },
+        "camera": {
+          "pos": [
+            0.3,
+            2.6,
+            2.75
+          ],
+          "look": [
+            0.75,
+            1.15,
+            -0.55
+          ],
+          "fov": 42,
+          "to": {
+            "pos": [
+              0.45,
+              2.45,
+              2.45
+            ],
+            "look": [
+              0.75,
+              1.15,
+              -0.55
+            ],
+            "fov": 42,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "sundback",
+            "x": 1.4,
+            "z": -1.7,
+            "yaw": -25,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.2",
+                "anim": "wave",
+                "dur": 0.9
+              },
+              {
+                "at": "line:1:0.85",
+                "anim": "wave",
+                "dur": 0.9
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "ab0",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#2c3a5a",
+            "pos": [
+              0.38,
+              0,
+              -0.56
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.1417",
+                "pos": [
+                  0.38,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ad0",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.36,
+              0.0,
+              -0.48
+            ],
+            "attach": "bench",
+            "at": "line:0:0.3",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.1417",
+                "pos": [
+                  0.36,
+                  0.92,
+                  -0.435
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "on0",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#34446a",
+            "pos": [
+              0.38,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.1417",
+                "pos": [
+                  0.38,
+                  0.92,
+                  -0.325
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "od0",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.4,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:0:0.32",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.1417",
+                "pos": [
+                  0.4,
+                  0.92,
+                  -0.405
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ab1",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#2c3a5a",
+            "pos": [
+              0.46,
+              0,
+              -0.56
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.225",
+                "pos": [
+                  0.46,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ad1",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.44,
+              0.0,
+              -0.48
+            ],
+            "attach": "bench",
+            "at": "line:0:0.345",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.225",
+                "pos": [
+                  0.44,
+                  0.92,
+                  -0.435
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "on1",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#34446a",
+            "pos": [
+              0.46,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.225",
+                "pos": [
+                  0.46,
+                  0.92,
+                  -0.325
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "od1",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.48,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:0:0.365",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.225",
+                "pos": [
+                  0.48,
+                  0.92,
+                  -0.405
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ab2",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#2c3a5a",
+            "pos": [
+              0.54,
+              0,
+              -0.56
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.3083",
+                "pos": [
+                  0.54,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ad2",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.52,
+              0.0,
+              -0.48
+            ],
+            "attach": "bench",
+            "at": "line:0:0.39",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.3083",
+                "pos": [
+                  0.52,
+                  0.92,
+                  -0.435
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "on2",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#34446a",
+            "pos": [
+              0.54,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.3083",
+                "pos": [
+                  0.54,
+                  0.92,
+                  -0.325
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "od2",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.56,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:0:0.41",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.3083",
+                "pos": [
+                  0.56,
+                  0.92,
+                  -0.405
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ab3",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#2c3a5a",
+            "pos": [
+              0.62,
+              0,
+              -0.56
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.3917",
+                "pos": [
+                  0.62,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ad3",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.6,
+              0.0,
+              -0.48
+            ],
+            "attach": "bench",
+            "at": "line:0:0.435",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.3917",
+                "pos": [
+                  0.6,
+                  0.92,
+                  -0.435
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "on3",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#34446a",
+            "pos": [
+              0.62,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.3917",
+                "pos": [
+                  0.62,
+                  0.92,
+                  -0.325
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "od3",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.64,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:0:0.455",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.3917",
+                "pos": [
+                  0.64,
+                  0.92,
+                  -0.405
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ab4",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#2c3a5a",
+            "pos": [
+              0.7,
+              0,
+              -0.56
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.475",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ad4",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.68,
+              0.0,
+              -0.48
+            ],
+            "attach": "bench",
+            "at": "line:0:0.48",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.475",
+                "pos": [
+                  0.68,
+                  0.92,
+                  -0.435
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "on4",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#34446a",
+            "pos": [
+              0.7,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.475",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.325
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "od4",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.72,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:0:0.5",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.475",
+                "pos": [
+                  0.72,
+                  0.92,
+                  -0.405
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ab5",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#2c3a5a",
+            "pos": [
+              0.78,
+              0,
+              -0.56
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.5583",
+                "pos": [
+                  0.78,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ad5",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.76,
+              0.0,
+              -0.48
+            ],
+            "attach": "bench",
+            "at": "line:0:0.525",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.5583",
+                "pos": [
+                  0.76,
+                  0.92,
+                  -0.435
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "on5",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#34446a",
+            "pos": [
+              0.78,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.5583",
+                "pos": [
+                  0.78,
+                  0.92,
+                  -0.325
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "od5",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.8,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:0:0.545",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.5583",
+                "pos": [
+                  0.8,
+                  0.92,
+                  -0.405
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ab6",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#2c3a5a",
+            "pos": [
+              0.86,
+              0,
+              -0.56
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.6417",
+                "pos": [
+                  0.86,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ad6",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.84,
+              0.0,
+              -0.48
+            ],
+            "attach": "bench",
+            "at": "line:0:0.57",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.6417",
+                "pos": [
+                  0.84,
+                  0.92,
+                  -0.435
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "on6",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#34446a",
+            "pos": [
+              0.86,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.6417",
+                "pos": [
+                  0.86,
+                  0.92,
+                  -0.325
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "od6",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.88,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:0:0.59",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.6417",
+                "pos": [
+                  0.88,
+                  0.92,
+                  -0.405
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ab7",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#2c3a5a",
+            "pos": [
+              0.94,
+              0,
+              -0.56
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.725",
+                "pos": [
+                  0.94,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ad7",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.92,
+              0.0,
+              -0.48
+            ],
+            "attach": "bench",
+            "at": "line:0:0.615",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.725",
+                "pos": [
+                  0.92,
+                  0.92,
+                  -0.435
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "on7",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#34446a",
+            "pos": [
+              0.94,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.725",
+                "pos": [
+                  0.94,
+                  0.92,
+                  -0.325
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "od7",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              0.96,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:0:0.635",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.725",
+                "pos": [
+                  0.96,
+                  0.92,
+                  -0.405
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ab8",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#2c3a5a",
+            "pos": [
+              1.02,
+              0,
+              -0.56
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.8083",
+                "pos": [
+                  1.02,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "ad8",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              1.0,
+              0.0,
+              -0.48
+            ],
+            "attach": "bench",
+            "at": "line:0:0.66",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.8083",
+                "pos": [
+                  1.0,
+                  0.92,
+                  -0.435
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "on8",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.012,
+              0.12
+            ],
+            "color": "#34446a",
+            "pos": [
+              1.02,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "track": [
+              {
+                "at": "line:1:0.8083",
+                "pos": [
+                  1.02,
+                  0.92,
+                  -0.325
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "od8",
+            "shape": "box",
+            "size": [
+              0.036,
+              0.022,
+              0.06
+            ],
+            "color": "#e3be66",
+            "pos": [
+              1.04,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:0:0.68",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.8083",
+                "pos": [
+                  1.04,
+                  0.92,
+                  -0.405
+                ],
+                "dur": 0.16
+              }
+            ]
+          },
+          {
+            "id": "surgu",
+            "shape": "box",
+            "size": [
+              0.07,
+              0.045,
+              0.2
+            ],
+            "color": "#f0f2f6",
+            "pos": [
+              0.3,
+              0,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:1:0.0",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:1:0.1417",
+                "pos": [
+                  0.42,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0833
+              },
+              {
+                "at": "line:1:0.225",
+                "pos": [
+                  0.5,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0833
+              },
+              {
+                "at": "line:1:0.3083",
+                "pos": [
+                  0.58,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0833
+              },
+              {
+                "at": "line:1:0.3917",
+                "pos": [
+                  0.66,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0833
+              },
+              {
+                "at": "line:1:0.475",
+                "pos": [
+                  0.74,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0833
+              },
+              {
+                "at": "line:1:0.5583",
+                "pos": [
+                  0.82,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0833
+              },
+              {
+                "at": "line:1:0.6417",
+                "pos": [
+                  0.9,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0833
+              },
+              {
+                "at": "line:1:0.725",
+                "pos": [
+                  0.98,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0833
+              },
+              {
+                "at": "line:1:0.8083",
+                "pos": [
+                  1.06,
+                  0.92,
+                  -0.42
+                ],
+                "dur": 0.0833
+              }
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1913 · YENİ TASARIM",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "DİŞLER",
+          "x": 300,
+          "y": 580,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:1:0.1"
+        },
+        {
+          "type": "big",
+          "text": "KENETLİ",
+          "x": 300,
+          "y": 580,
+          "size": 100,
+          "color": "gold",
+          "at": "line:1:0.85"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.85",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "whoosh",
+          "at": "line:1:0.1"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.85",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kancaları atıyor, küçük dişler koyuyor.",
+          "cap": "Kancaları atıyor, *küçük dişler* koyuyor."
+        },
+        {
+          "tts": "Sürgü geçince dişler kenetleniyor.",
+          "cap": "Sürgü geçince dişler *kenetleniyor.*"
+        }
+      ]
+    },
+    {
+      "id": "zaman",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06080c"
+          ],
+          [
+            1920,
+            "#141a22"
+          ]
+        ],
+        "glow": [
+          540,
+          640,
+          560,
+          "#3a4a60",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "route",
+          "points": [
+            [
+              140,
+              640,
+              "1893"
+            ],
+            [
+              420,
+              640,
+              "1913"
+            ],
+            [
+              700,
+              640,
+              "1917"
+            ],
+            [
+              940,
+              640,
+              "1923"
+            ]
+          ],
+          "at": 0.2,
+          "dur": 1.6
+        },
+        {
+          "type": "chip",
+          "text": "1893 · KANCA + HALKA",
+          "y": 820,
+          "at": 0.4,
+          "dot": "grey"
+        },
+        {
+          "type": "chip",
+          "text": "1913 · DİŞLİ TASARIM",
+          "y": 900,
+          "at": 0.9,
+          "dot": "gold"
+        },
+        {
+          "type": "chip",
+          "text": "1917 · PATENT + UÇUŞ GİYSİSİ",
+          "y": 980,
+          "at": 1.4,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "ADI YOK?",
+          "y": 430,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.4",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 430,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "end:-0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": 0.4
+        },
+        {
+          "type": "tom",
+          "at": 0.9
+        },
+        {
+          "type": "swish",
+          "at": "line:1"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.4",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ama bugünkü adı henüz yok.",
+          "cap": "Ama bugünkü *adı henüz yok.*"
+        },
+        {
+          "tts": "Böyle hikâyeler her gün burada. Takip et.",
+          "cap": "Böyle hikâyeler her gün burada. *Takip et.*"
+        }
+      ]
+    },
+    {
+      "id": "kalos",
+      "mood": "warm",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#141018"
+          ],
+          [
+            700,
+            "#4a3a46"
+          ],
+          [
+            1150,
+            "#c09070"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          520,
+          "#ffd0a0",
+          0.45,
+          0.8
+        ]
+      },
+      "fx": [
+        "rain"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 520,
+          "y": 1240,
+          "h": 330,
+          "hat": "hat",
+          "coat": true,
+          "color": "#14101a",
+          "rim": "#ffd0a0",
+          "d": -1,
+          "motion": "walk",
+          "speed": -25
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1923 · LASTİK KALOŞ",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "\"ZİP!\"",
+          "y": 500,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1:0.5"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.5",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "swish",
+          "at": "line:1:0.5"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.5",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bir lastik şirketi onu kaloşlarına takıyor.",
+          "cap": "Bir lastik şirketi onu *kaloşlarına* takıyor."
+        },
+        {
+          "tts": "Sesinden bir ad koyuyor: zipper.",
+          "cap": "Sesinden bir ad koyuyor: *zipper.*"
+        }
+      ],
+      "image": {
+        "prompt": "one pair of black rubber overshoes with a closed metal slide fastener running up the front, standing on wet wooden floorboards by a doorway, warm lamp light, 1920s America, close still life shot, no text"
+      }
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "wind": 0.2,
+      "backdrop": {
+        "preset": "desert_sunset",
+        "sky": [
+          [
+            -200,
+            "#100c14"
+          ],
+          [
+            700,
+            "#3a2a3a"
+          ],
+          [
+            1150,
+            "#b07860"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          520,
+          "#ffc8a0",
+          0.45,
+          0.6
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "FERMUAR",
+          "sub": "JUDSON 1893 · SUNDBACK 1913",
+          "y": 520,
+          "size": 150,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1",
+          "y": 780,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Judson bu adı hiç duymadı; çoktan hayatını kaybetmişti.",
+          "cap": "Judson bu adı *hiç duymadı*; 1909'da hayatını kaybetmişti."
+        },
+        {
+          "tts": "Fikri Judson buldu, Sundback sağlamlaştırdı. Takip et.",
+          "cap": "Fikri *Judson* buldu, *Sundback* sağlamlaştırdı. *Takip et.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "a single metal zipper on a folded dark blue wool jacket, half open, lying on a wooden table, soft golden hour window light, calm empty room, close still life shot, no text"
+      }
+    }
+  ]
+}

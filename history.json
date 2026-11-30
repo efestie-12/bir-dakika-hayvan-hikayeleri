@@ -3512,6 +3512,77 @@
     "images": 6
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "fermuar-judson",
+   "date": "2026-11-30",
+   "slot": "manual",
+   "title": "Fermuarı bir saniyede çekiyorsun… peki onu kim düzeltti? 🤐",
+   "category": "tarih",
+   "hook": "yanlis-kahraman",
+   "subject": "Fermuarın doğuşu: Whitcomb Judson'ın kopça kilidi ve Gideon Sundback, ABD, 1893-1923",
+   "hook_text": "\"Montunun fermuarını çekiyorsun; bir saniye bile sürmüyor.\" / \"Ama onu güvenilir yapan... mucidi değildi.\"",
+   "topic": "Fermuarın gelişimi: Whitcomb Judson'ın bot bağcığına alternatif olarak tasarladığı kanca-halka ve sürgülü 'kopça kilidi' (1893 patent, Chicago Dünya Fuarı'nda ilgisizlik); sıkışma, zorlanınca açılma ve kumaşı yırtma sorunları; Universal Fastener'a 1906'da katılan Gideon Sundback'in kancaları karşılıklı dişlerle değiştirip 1913'te güvenilir tasarımı yapması; 1917 patent ve askerî uçuş giysileri; 1923'te B.F. Goodrich'in lastik kaloşlarda sesinden 'zipper' adını koyması; Judson'ın 1909'da adı duymadan hayatını kaybetmesi. Diş sayıları, 'Talon' adı ve sırt ağrısı/ayakkabı anekdotları tek kaynaklı olduğu için kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman): yanlis-kahraman soğuk açılış (fermuar çekme eylemi / onu güvenilir yapan mucidi değildi, görsel) → bot bağcığı + Chicago chip (görsel) → 3D-1 workshop: kanca+halka şeritleri, sürgü geçince kapanıyor → 1893 fuar, ilgi yok (görsel) → 3D-2 dungeon: sürgü sıkışıyor, şeritler açılıveriyor, kumaş yırtılıyor → ikinci kanca 'düzeltecek biri lazım' + Sundback chip (görsel) → 3D-3 workshop: karşılıklı dişler, sürgü geçince kenetleniyor → imza veri: route zaman çizelgesi 1893-1913-1917-1923 + 'adı yok?' + takip çağrısı → 1923 lastik kaloş 'zipper' adı (görsel) → kancaya dönüş: Judson adı hiç duymadı, fikri Judson buldu Sundback sağlamlaştırdı (görsel)",
+   "sources": [
+    "https://lemelson.mit.edu/resources/whitcomb-judson",
+    "https://www.britannica.com/art/zipper",
+    "https://blog.library.si.edu/?p=588",
+    "https://www.scientificamerican.com/blog/observations/google-pays-homage-to-zipper-engineer-gideon-sundback/",
+    "https://en.wikipedia.org/wiki/Whitcomb_L._Judson"
+   ],
+   "style": {
+    "backdrops": [
+     "night_city",
+     "snow_village",
+     "plain_warm",
+     "station_dusk",
+     "plain_dark",
+     "forest_dawn",
+     "mountain_dawn",
+     "desert_sunset"
+    ],
+    "actors": [
+     "person",
+     "rock"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "route",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "motes",
+     "snow",
+     "dust",
+     "rain"
+    ],
+    "moods": [
+     "tension",
+     "calm",
+     "build",
+     "wonder",
+     "tension",
+     "build",
+     "drive",
+     "data",
+     "warm",
+     "resolve"
+    ],
+    "key": "Dm",
+    "voice": "emel",
+    "scenes": 10,
+    "opening_backdrop": "night_city",
+    "hook_overlay": [
+     "BİR SANİYE",
+     "ASIL USTA KİM?"
+    ],
+    "visual": "image",
+    "images": 6
+   },
+   "status": "hazırlandı"
   }
  ]
 }
