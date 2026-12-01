@@ -3583,6 +3583,75 @@
     "images": 6
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "bisiklet-header",
+   "date": "2026-12-01",
+   "slot": "manual",
+   "title": "Bisikletin bugünkü şekli… bir korkudan doğdu 🚲",
+   "category": "bilim",
+   "hook": "gizli-kimlik",
+   "subject": "Bisikletin evrimi: Drais'in koşu makinesi (1817), pedallı velosiped, dev tekerlekli bisiklet ve 'header' düşüşleri, güvenli bisiklet (Rover, 1885)",
+   "hook_text": "\"Bisikletine atlıyorsun, pedala basıyorsun.\" / \"Ama bu şekil... bir korkudan doğdu.\"",
+   "topic": "Bisikletin evrimi: 1817'de Mannheim'da Karl Drais'in ayakla itilen pedalsız tahta koşu makinesi; 1860'larda Fransa'da pedalın doğrudan ön tekere takılması; hız için ön tekerin büyümesi (bir pedal turu = bir teker turu), yüksek oturan sürücünün taşa çarpınca baş üstü uçtuğu 'header' düşüşleri; 1885'te Starley'nin Rover'ı: iki eşit küçük teker, ortada pedal ve zincirle arka teker, 'safety' (güvenli) bisiklet adı. Drais'in Tambora/at kıtlığı motivasyonu, pedal mucidi (Michaux/Lallement) ve Dunlop lastiği tartışmalı/çelişkili olduğu için kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman): gizli-kimlik soğuk açılış (pedala basma eylemi / bu şekil bir korkudan doğdu, görsel) → Drais 1817 Mannheim chip (görsel) → 3D-1 workshop: tahta iki teker + kiriş, pedalsız model ileri yuvarlanıyor → 3D-2 dungeon: pedallı velosiped, ardından dev tekerli bisiklet beliriyor → veri: big '1 PEDAL = 1 TUR' + tag → taşa çarpıp baş üstü (görsel, shake) → imza veri: big 'HEADER' + tag 'BAŞ ÜSTÜ DÜŞÜŞ' + takip çağrısı → 3D-3 workshop: eşit tekerler, zincir, dönen krank ve arka teker → 'SAFETY' big + tag 'GÜVENLİ BİSİKLET' (görsel) → kancaya dönüş: bugünkü şekil o düşüşlerin cevabı (görsel)",
+   "sources": [
+    "https://www.britannica.com/technology/bicycle/From-boneshakers-to-bicycles",
+    "https://si.edu/es/spotlight/si-bikes/si-bikes-ordinary",
+    "https://dashboard.si.edu/spotlight/si-bikes/si-bikes-velocipede",
+    "https://insider.si.edu/2012/05/draisine-ca-1818",
+    "https://www.si.edu/stories/19th-century-bicycle-craze",
+    "https://artsandculture.google.com/story/xgVhIoWklpvSLQ"
+   ],
+   "style": {
+    "backdrops": [
+     "forest_dawn",
+     "mountain_dawn",
+     "plain_warm",
+     "plain_dark",
+     "desert_sunset",
+     "savanna_sunset",
+     "ocean_dusk"
+    ],
+    "actors": [
+     "person",
+     "rock"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "tag",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "motes",
+     "dust"
+    ],
+    "moods": [
+     "tension",
+     "calm",
+     "build",
+     "drive",
+     "data",
+     "tension",
+     "build",
+     "drive",
+     "warm",
+     "resolve"
+    ],
+    "key": "Em",
+    "voice": "ahmet",
+    "scenes": 10,
+    "opening_backdrop": "forest_dawn",
+    "hook_overlay": [
+     "PEDALA BAS",
+     "KORKUDAN DOĞDU"
+    ],
+    "visual": "image",
+    "images": 5
+   },
+   "status": "hazırlandı"
   }
  ]
 }
