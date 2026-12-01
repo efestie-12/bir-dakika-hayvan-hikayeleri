@@ -3652,6 +3652,77 @@
     "images": 5
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "barkod-kumsal",
+   "date": "2026-12-01",
+   "slot": "manual",
+   "title": "Kasadaki o çizgiler… bir kumsalda parmakla çizildi 🏖️",
+   "category": "tuhaf-olay",
+   "hook": "kucuk-neden",
+   "subject": "Barkodun doğuşu: Joe Woodland'ın kumdaki Mors çizgileri, Miami Beach 1948-49 → ilk UPC okutması, Troy (Ohio) 1974",
+   "hook_text": "\"Kasada ürünü okutuyorsun; bip sesi geliyor.\" / \"Ama bu çizgiler... bir kumsalda doğdu.\"",
+   "topic": "Barkodun doğuşu: 1948'de Philadelphia'da bir market yöneticisinin kasada ürün bilgisini otomatik okuma isteğini Bernard Silver'ın duyup Joe Woodland'a anlatması; Woodland'ın Miami Beach'te izcilikten bildiği Mors alfabesini parmaklarıyla kuma çekip ince-kalın çizgilere çevirmesi; her yönden okunsun diye iç içe halkalar (bull's-eye), 1952 patenti, masa boyu okuyucu ve kızgın 500 vatlık ampul; lazer ve bilgisayar olmadığı için patentin 15.000 dolara satılması; lazerle IBM'de düz çizgili UPC'ye dönüş ve 26 Haziran 1974'te Troy, Ohio'da bir paket sakızın ilk okutulması. Halka fikrini kimin bulduğu (Woodland/Silver), kumsal yılı (1948 kışı/Ocak 1949), patent günü (7/11 Ekim) ve Silver'ın vefat yılı (1962/1963) çelişkili olduğu için kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman): kucuk-neden soğuk açılış (kasada okutma eylemi 'BİP!' / bu çizgiler bir kumsalda doğdu, görsel) → Philadelphia 1948 kasa kuyruğu, Silver haberi getiriyor (görsel) → Miami Beach kumsal, Mors (görsel) → 3D-1 workshop: kum tablası üstünde Mors nokta-çizgileri ince-kalın şeritlere dönüşüyor → 3D-2 dungeon: düz çizgili kart + iç içe halka kartı 'HER YÖNDEN' → 1952 patent, masa boyu okuyucu, kızgın ampul + ikinci kanca 'asıl engel başka' (görsel) → imza veri: sade chip dizisi (LAZER YOK / BİLGİSAYAR YOK / PATENT 15.000 $) + takip çağrısı → 3D-3 workshop: çizgili ürün kırmızı lazer penceresinden kayıyor → 1974 Troy Ohio ilk okutma, sakız 'BİP!' (görsel) → kancaya dönüş: her bipte kumdaki parmak izleri (görsel)",
+   "sources": [
+    "https://www.smithsonianmag.com/innovation/history-bar-code-180956704/",
+    "https://drexel.edu/news/archive/2012/December/Woodland-obit",
+    "https://www.ibm.com/mx-es/history/upc",
+    "https://www.npr.org/transcripts/167198019",
+    "https://newsfeed.time.com/?p=186702",
+    "https://cdn.technologyreview.com/s/401883/behind-bars"
+   ],
+   "style": {
+    "backdrops": [
+     "station_dusk",
+     "snow_village",
+     "ocean_dusk",
+     "plain_warm",
+     "plain_dark",
+     "desert_sunset"
+    ],
+    "actors": [
+     "rock",
+     "person",
+     "ship",
+     "lamp"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "motes",
+     "snow",
+     "dust",
+     "embers"
+    ],
+    "moods": [
+     "tension",
+     "calm",
+     "wonder",
+     "build",
+     "build",
+     "tension",
+     "data",
+     "drive",
+     "warm",
+     "resolve"
+    ],
+    "key": "Bm",
+    "voice": "emel",
+    "scenes": 10,
+    "opening_backdrop": "station_dusk",
+    "hook_overlay": [
+     "BİP!",
+     "KUMSALDA DOĞDU"
+    ],
+    "visual": "image",
+    "images": 6
+   },
+   "status": "hazırlandı"
   }
  ]
 }

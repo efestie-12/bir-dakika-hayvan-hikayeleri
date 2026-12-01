@@ -1,0 +1,2047 @@
+{
+ "slug": "barkod-kumsal",
+ "category": "tuhaf-olay",
+ "hook": "kucuk-neden",
+ "subject": "Barkodun doğuşu: Joe Woodland'ın kumdaki Mors çizgileri, Miami Beach 1948-49 → ilk UPC okutması, Troy (Ohio) 1974",
+ "voice": "karma",
+ "key": "Bm",
+ "visual": "image",
+ "image_style": {
+  "seed": 19490,
+  "subject": "a young man in a plain white short-sleeved cotton shirt and light tan trousers, short dark hair, seen from behind, face not visible",
+  "setting": "late 1940s Florida, quiet winter day, soft hazy daylight, no modern objects"
+ },
+ "youtube_title": "Kasadaki o çizgiler… bir kumsalda parmakla çizildi 🏖️",
+ "description": "Markette her gün okutulan çizgilerin hikâyesi bir kasa kuyruğuyla ve bir kumsalda başlıyor. Ama fikirle kasa arasında uzun bir yol var.\n\nSence o çizgiler kasaya kaç yılda ulaştı?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.smithsonianmag.com/innovation/history-bar-code-180956704/\n- https://drexel.edu/news/archive/2012/December/Woodland-obit\n- https://www.ibm.com/mx-es/history/upc\n- https://www.npr.org/transcripts/167198019\n- https://newsfeed.time.com/?p=186702\n- https://cdn.technologyreview.com/s/401883/behind-bars\n\n#shorts #gerçekhikaye #barkod #icatlar #teknoloji",
+ "tags": [
+  "barkod",
+  "barkodun icadı",
+  "Joe Woodland",
+  "Bernard Silver",
+  "Mors alfabesi",
+  "Miami Beach",
+  "1949",
+  "1974",
+  "market kasası",
+  "icatlar",
+  "teknoloji tarihi",
+  "gerçek hikaye",
+  "inanılmaz ama gerçek",
+  "Bir Dakika",
+  "shorts"
+ ],
+ "pron": {
+  "Woodland": "Vudlınd",
+  "Silver": "Silvır",
+  "Bob": "Bab",
+  "Miami": "Mayami",
+  "Ohio": "Ohayo"
+ },
+ "scenes": [
+  {
+   "id": "acilis",
+   "mood": "tension",
+   "wind": 0.2,
+   "backdrop": {
+    "preset": "station_dusk",
+    "sky": [
+     [
+      -200,
+      "#0c0a10"
+     ],
+     [
+      700,
+      "#2a2430"
+     ],
+     [
+      1150,
+      "#6a5a5a"
+     ]
+    ],
+    "glow": [
+     540,
+     900,
+     520,
+     "#ff8a7a",
+     0.5,
+     0.8
+    ],
+    "ground": {
+     "type": "flat",
+     "color": "#16121a"
+    }
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.14
+    ],
+    "pan": [
+     -20,
+     20
+    ]
+   },
+   "actors": [
+    {
+     "type": "rock",
+     "x": 640,
+     "y": 1240,
+     "h": 150,
+     "w": 520,
+     "color": "#1e1820",
+     "rim": "#ff8a7a"
+    },
+    {
+     "type": "rock",
+     "x": 640,
+     "y": 1092,
+     "h": 12,
+     "w": 120,
+     "color": "#ff4a3a",
+     "rim": "#ffb0a0"
+    },
+    {
+     "type": "person",
+     "x": 290,
+     "y": 1240,
+     "h": 420,
+     "arm": "hold",
+     "color": "#141018",
+     "rim": "#ffb0a0",
+     "d": 1
+    }
+   ],
+   "fx": [
+    "motes"
+   ],
+   "overlays": [
+    {
+     "type": "big",
+     "text": "BİP!",
+     "y": 380,
+     "size": 150,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "type": "big",
+     "text": "KUMSALDA DOĞDU",
+     "y": 550,
+     "size": 95,
+     "color": "gold",
+     "at": "line:1"
+    }
+   ],
+   "punch": [
+    {
+     "at": "line:1",
+     "amount": 0.08
+    }
+   ],
+   "flash": [
+    {
+     "at": "line:1",
+     "dur": 0.12
+    }
+   ],
+   "sfx": [
+    {
+     "type": "impact",
+     "at": 0.05,
+     "gain": 0.5
+    },
+    {
+     "type": "swish",
+     "at": 0.5
+    },
+    {
+     "type": "riser",
+     "at": "line:1",
+     "length": 1.2
+    },
+    {
+     "type": "impact",
+     "at": "line:1",
+     "gain": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Kasada ürünü okutuyorsun; bip sesi geliyor.",
+     "cap": "Kasada ürünü *okutuyorsun*; *bip* sesi geliyor."
+    },
+    {
+     "tts": "Ama bu çizgiler... bir kumsalda doğdu.",
+     "cap": "Ama bu çizgiler... *bir kumsalda doğdu.*",
+     "style": "big"
+    }
+   ],
+   "image": {
+    "prompt": "hands only close-up of a cashier's hand sliding a small plain unlabeled white cardboard box over the glowing red glass window of a supermarket checkout scanner, simple uncluttered counter, soft warm light, close shot from the side, no text, no labels, no numbers"
+   }
+  },
+  {
+   "id": "kuyruk",
+   "mood": "calm",
+   "wind": 0.2,
+   "backdrop": {
+    "preset": "snow_village",
+    "sky": [
+     [
+      -200,
+      "#100e16"
+     ],
+     [
+      700,
+      "#2c2836"
+     ],
+     [
+      1150,
+      "#70625c"
+     ]
+    ],
+    "glow": [
+     540,
+     900,
+     520,
+     "#ffd8a0",
+     0.45,
+     0.8
+    ],
+    "stars": 40,
+    "ground": {
+     "color": "#3a3844"
+    }
+   },
+   "camera": {
+    "zoom": [
+     1.1,
+     1.0
+    ],
+    "pan": [
+     20,
+     -20
+    ]
+   },
+   "actors": [
+    {
+     "type": "person",
+     "x": 260,
+     "y": 1240,
+     "h": 300,
+     "hat": "hat",
+     "coat": true,
+     "color": "#16121a",
+     "rim": "#ffd8a0",
+     "d": 1
+    },
+    {
+     "type": "person",
+     "x": 400,
+     "y": 1240,
+     "h": 320,
+     "coat": true,
+     "color": "#16121a",
+     "rim": "#ffd8a0",
+     "d": 1
+    },
+    {
+     "type": "person",
+     "x": 540,
+     "y": 1240,
+     "h": 290,
+     "hat": "cap",
+     "coat": true,
+     "color": "#16121a",
+     "rim": "#ffd8a0",
+     "d": 1
+    }
+   ],
+   "fx": [
+    "snow"
+   ],
+   "overlays": [
+    {
+     "type": "chip",
+     "text": "PHILADELPHIA · 1948",
+     "y": 300,
+     "at": 0.1,
+     "dot": "gold"
+    },
+    {
+     "type": "big",
+     "text": "KUYRUK",
+     "y": 520,
+     "size": 150,
+     "color": "gold",
+     "at": "line:0:0.5"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.1
+    },
+    {
+     "type": "tom",
+     "at": "line:0:0.5"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Bir market, kasadaki kuyruğa çare arıyor.",
+     "cap": "Bir market, kasadaki *kuyruğa* çare arıyor."
+    },
+    {
+     "tts": "Bob Silver bunu sana anlatıyor.",
+     "cap": "*Bob Silver* bunu sana anlatıyor."
+    }
+   ],
+   "image": {
+    "prompt": "a queue of shoppers in winter coats and hats seen from behind, waiting at a single wooden checkout counter in a small grocery shop, shelves of plain unlabeled tins and paper bags, warm lamp light, late 1940s Philadelphia, wide shot from behind, no text, no labels, no modern objects"
+   }
+  },
+  {
+   "id": "kumsal",
+   "mood": "wonder",
+   "wind": 0.5,
+   "backdrop": {
+    "preset": "ocean_dusk",
+    "sky": [
+     [
+      -200,
+      "#1a2a40"
+     ],
+     [
+      700,
+      "#5a7a96"
+     ],
+     [
+      1130,
+      "#d8c8a8"
+     ]
+    ],
+    "glow": [
+     540,
+     1000,
+     520,
+     "#fff0d0",
+     0.5,
+     0.6
+    ],
+    "ground": {
+     "color": "#2a4a5a",
+     "color2": "#c8d8e0"
+    }
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "pan": [
+     -15,
+     15
+    ]
+   },
+   "actors": [
+    {
+     "type": "ship",
+     "x": 820,
+     "y": 1140,
+     "h": 90,
+     "rim": "#fff0d0",
+     "speed": 6
+    }
+   ],
+   "overlays": [
+    {
+     "type": "chip",
+     "text": "MIAMI BEACH · KIŞ",
+     "y": 300,
+     "at": 0.1,
+     "dot": "gold"
+    },
+    {
+     "type": "big",
+     "text": "MORS KODU",
+     "y": 520,
+     "size": 150,
+     "color": "gold",
+     "at": "line:1:0.55"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.1
+    },
+    {
+     "type": "tom",
+     "at": "line:1:0.55"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Sen Joe Woodland'sın; kumsaldasın.",
+     "cap": "Sen *Joe Woodland*'sın; *kumsaldasın*."
+    },
+    {
+     "tts": "Bildiğin tek kod, Mors alfabesi.",
+     "cap": "Bildiğin tek kod, *Mors alfabesi*."
+    }
+   ],
+   "image": {
+    "prompt": "{subject} sitting alone in a simple wooden beach chair on an empty sandy beach, calm turquoise sea, pale winter sky, a few palm trees far away, {setting}, wide shot from behind"
+   }
+  },
+  {
+   "id": "parmak",
+   "mood": "build",
+   "backdrop": {
+    "preset": "plain_warm",
+    "sky": [
+     [
+      -200,
+      "#0d0a07"
+     ],
+     [
+      900,
+      "#2a1d10"
+     ],
+     [
+      1210,
+      "#3a2a18"
+     ],
+     [
+      1215,
+      "#120c07"
+     ],
+     [
+      1920,
+      "#0a0705"
+     ]
+    ],
+    "glow": [
+     540,
+     760,
+     520,
+     "#ffc46a",
+     0.55,
+     1.0
+    ]
+   },
+   "fx": [
+    "motes"
+   ],
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ]
+   },
+   "scene3d": {
+    "stage": {
+     "preset": "workshop",
+     "light": "#ffd8a8",
+     "fog": "#1e1812",
+     "exposure": 0.82
+    },
+    "camera": {
+     "pos": [
+      0.8,
+      3.8,
+      7.0
+     ],
+     "look": [
+      0.8,
+      1.1,
+      -0.6
+     ],
+     "fov": 44,
+     "to": {
+      "pos": [
+       0.8,
+       3.75,
+       6.8
+      ],
+      "look": [
+       0.8,
+       1.1,
+       -0.6
+      ],
+      "fov": 44,
+      "at": 0.0,
+      "until": "end:0"
+     }
+    },
+    "figures": [
+     {
+      "id": "woodland",
+      "x": -0.5,
+      "z": -2.3,
+      "yaw": 90,
+      "outfit": "none",
+      "do": [
+       {
+        "at": 0,
+        "anim": "walk",
+        "to": [
+         0.35,
+         -2.3
+        ],
+        "dur": 1.0
+       },
+       {
+        "at": 1.0,
+        "anim": "turn",
+        "to": 10,
+        "dur": 0.4
+       },
+       {
+        "at": "line:1:0.2",
+        "anim": "wave",
+        "dur": 1.0
+       }
+      ]
+     }
+    ],
+    "props": [
+     {
+      "id": "kum",
+      "shape": "box",
+      "size": [
+       1.3,
+       0.04,
+       0.52
+      ],
+      "color": "#b89a66",
+      "pos": [
+       0.95,
+       0,
+       -0.42
+      ],
+      "attach": "bench"
+     },
+     {
+      "id": "m0",
+      "shape": "box",
+      "size": [
+       0.04,
+       0.012,
+       0.04
+      ],
+      "color": "#5a4428",
+      "pos": [
+       0.44,
+       0.04,
+       -0.6
+      ],
+      "attach": "bench",
+      "at": "line:0:0.12",
+      "pop": 0.2
+     },
+     {
+      "id": "c0",
+      "shape": "box",
+      "size": [
+       0.04,
+       0.016,
+       0.42
+      ],
+      "color": "#2e2216",
+      "pos": [
+       0.44,
+       0.04,
+       -0.41
+      ],
+      "attach": "bench",
+      "at": "line:1:0.08",
+      "pop": 0.25
+     },
+     {
+      "id": "m1",
+      "shape": "box",
+      "size": [
+       0.13,
+       0.012,
+       0.04
+      ],
+      "color": "#5a4428",
+      "pos": [
+       0.595,
+       0.04,
+       -0.6
+      ],
+      "attach": "bench",
+      "at": "line:0:0.22",
+      "pop": 0.2
+     },
+     {
+      "id": "c1",
+      "shape": "box",
+      "size": [
+       0.13,
+       0.016,
+       0.42
+      ],
+      "color": "#2e2216",
+      "pos": [
+       0.595,
+       0.04,
+       -0.41
+      ],
+      "attach": "bench",
+      "at": "line:1:0.17",
+      "pop": 0.25
+     },
+     {
+      "id": "m2",
+      "shape": "box",
+      "size": [
+       0.04,
+       0.012,
+       0.04
+      ],
+      "color": "#5a4428",
+      "pos": [
+       0.75,
+       0.04,
+       -0.6
+      ],
+      "attach": "bench",
+      "at": "line:0:0.32",
+      "pop": 0.2
+     },
+     {
+      "id": "c2",
+      "shape": "box",
+      "size": [
+       0.04,
+       0.016,
+       0.42
+      ],
+      "color": "#2e2216",
+      "pos": [
+       0.75,
+       0.04,
+       -0.41
+      ],
+      "attach": "bench",
+      "at": "line:1:0.26",
+      "pop": 0.25
+     },
+     {
+      "id": "m3",
+      "shape": "box",
+      "size": [
+       0.04,
+       0.012,
+       0.04
+      ],
+      "color": "#5a4428",
+      "pos": [
+       0.86,
+       0.04,
+       -0.6
+      ],
+      "attach": "bench",
+      "at": "line:0:0.42",
+      "pop": 0.2
+     },
+     {
+      "id": "c3",
+      "shape": "box",
+      "size": [
+       0.04,
+       0.016,
+       0.42
+      ],
+      "color": "#2e2216",
+      "pos": [
+       0.86,
+       0.04,
+       -0.41
+      ],
+      "attach": "bench",
+      "at": "line:1:0.35",
+      "pop": 0.25
+     },
+     {
+      "id": "m4",
+      "shape": "box",
+      "size": [
+       0.13,
+       0.012,
+       0.04
+      ],
+      "color": "#5a4428",
+      "pos": [
+       1.015,
+       0.04,
+       -0.6
+      ],
+      "attach": "bench",
+      "at": "line:0:0.52",
+      "pop": 0.2
+     },
+     {
+      "id": "c4",
+      "shape": "box",
+      "size": [
+       0.13,
+       0.016,
+       0.42
+      ],
+      "color": "#2e2216",
+      "pos": [
+       1.015,
+       0.04,
+       -0.41
+      ],
+      "attach": "bench",
+      "at": "line:1:0.44",
+      "pop": 0.25
+     },
+     {
+      "id": "m5",
+      "shape": "box",
+      "size": [
+       0.04,
+       0.012,
+       0.04
+      ],
+      "color": "#5a4428",
+      "pos": [
+       1.17,
+       0.04,
+       -0.6
+      ],
+      "attach": "bench",
+      "at": "line:0:0.62",
+      "pop": 0.2
+     },
+     {
+      "id": "c5",
+      "shape": "box",
+      "size": [
+       0.04,
+       0.016,
+       0.42
+      ],
+      "color": "#2e2216",
+      "pos": [
+       1.17,
+       0.04,
+       -0.41
+      ],
+      "attach": "bench",
+      "at": "line:1:0.53",
+      "pop": 0.25
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "big",
+     "text": "NOKTA · ÇİZGİ",
+     "x": 560,
+     "y": 400,
+     "size": 100,
+     "color": "white",
+     "at": "line:0:0.2",
+     "until": "line:1:0.1"
+    },
+    {
+     "type": "big",
+     "text": "İNCE · KALIN",
+     "x": 560,
+     "y": 400,
+     "size": 100,
+     "color": "gold",
+     "at": "line:1:0.1"
+    }
+   ],
+   "punch": [
+    {
+     "at": "line:1:0.1",
+     "amount": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "type": "swish",
+     "at": "line:0:0.15"
+    },
+    {
+     "type": "tom",
+     "at": "line:0:0.5"
+    },
+    {
+     "type": "impact",
+     "at": "line:1:0.1",
+     "gain": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Parmaklarını kuma bastırıp çekiyorsun.",
+     "cap": "Parmaklarını kuma bastırıp *çekiyorsun*."
+    },
+    {
+     "tts": "Noktalar ince, çizgiler kalın şerit oluyor.",
+     "cap": "Noktalar *ince*, çizgiler *kalın* şerit oluyor."
+    }
+   ]
+  },
+  {
+   "id": "halka",
+   "mood": "build",
+   "backdrop": {
+    "preset": "plain_dark",
+    "sky": [
+     [
+      -200,
+      "#05080e"
+     ],
+     [
+      1920,
+      "#10182a"
+     ]
+    ],
+    "glow": [
+     540,
+     700,
+     560,
+     "#2a3a6a",
+     0.55,
+     1.0
+    ]
+   },
+   "fx": [
+    "dust"
+   ],
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ]
+   },
+   "scene3d": {
+    "stage": {
+     "preset": "dungeon",
+     "light": "#ffd8a0",
+     "fog": "#16141c",
+     "exposure": 0.95
+    },
+    "camera": {
+     "pos": [
+      0.8,
+      3.8,
+      7.0
+     ],
+     "look": [
+      0.8,
+      1.1,
+      -0.6
+     ],
+     "fov": 44,
+     "to": {
+      "pos": [
+       0.8,
+       3.75,
+       6.8
+      ],
+      "look": [
+       0.8,
+       1.1,
+       -0.6
+      ],
+      "fov": 44,
+      "at": 0.0,
+      "until": "end:0"
+     }
+    },
+    "figures": [
+     {
+      "id": "woodland",
+      "x": 0.9,
+      "z": -2.3,
+      "yaw": 0,
+      "outfit": "none",
+      "do": [
+       {
+        "at": "line:0:0.3",
+        "anim": "turn",
+        "to": -20,
+        "dur": 0.5
+       },
+       {
+        "at": "line:1:0.3",
+        "anim": "wave",
+        "dur": 1.0
+       }
+      ]
+     }
+    ],
+    "props": [
+     {
+      "id": "kartA",
+      "shape": "box",
+      "size": [
+       0.62,
+       0.62,
+       0.03
+      ],
+      "color": "#e6e0d2",
+      "pos": [
+       0.5,
+       0,
+       -0.55
+      ],
+      "attach": "bench"
+     },
+     {
+      "id": "b0",
+      "shape": "box",
+      "size": [
+       0.03,
+       0.46,
+       0.01
+      ],
+      "color": "#22201e",
+      "pos": [
+       0.285,
+       0.08,
+       -0.53
+      ],
+      "attach": "bench",
+      "at": "line:0:0.10",
+      "pop": 0.2
+     },
+     {
+      "id": "b1",
+      "shape": "box",
+      "size": [
+       0.075,
+       0.46,
+       0.01
+      ],
+      "color": "#22201e",
+      "pos": [
+       0.381,
+       0.08,
+       -0.53
+      ],
+      "attach": "bench",
+      "at": "line:0:0.15",
+      "pop": 0.2
+     },
+     {
+      "id": "b2",
+      "shape": "box",
+      "size": [
+       0.03,
+       0.46,
+       0.01
+      ],
+      "color": "#22201e",
+      "pos": [
+       0.476,
+       0.08,
+       -0.53
+      ],
+      "attach": "bench",
+      "at": "line:0:0.20",
+      "pop": 0.2
+     },
+     {
+      "id": "b3",
+      "shape": "box",
+      "size": [
+       0.03,
+       0.46,
+       0.01
+      ],
+      "color": "#22201e",
+      "pos": [
+       0.549,
+       0.08,
+       -0.53
+      ],
+      "attach": "bench",
+      "at": "line:0:0.25",
+      "pop": 0.2
+     },
+     {
+      "id": "b4",
+      "shape": "box",
+      "size": [
+       0.075,
+       0.46,
+       0.01
+      ],
+      "color": "#22201e",
+      "pos": [
+       0.645,
+       0.08,
+       -0.53
+      ],
+      "attach": "bench",
+      "at": "line:0:0.30",
+      "pop": 0.2
+     },
+     {
+      "id": "b5",
+      "shape": "box",
+      "size": [
+       0.03,
+       0.46,
+       0.01
+      ],
+      "color": "#22201e",
+      "pos": [
+       0.74,
+       0.08,
+       -0.53
+      ],
+      "attach": "bench",
+      "at": "line:0:0.35",
+      "pop": 0.2
+     },
+     {
+      "id": "kartB",
+      "shape": "box",
+      "size": [
+       0.66,
+       0.66,
+       0.03
+      ],
+      "color": "#e6e0d2",
+      "pos": [
+       1.38,
+       0,
+       -0.55
+      ],
+      "attach": "bench",
+      "at": "line:1:0.02",
+      "pop": 0.3
+     },
+     {
+      "id": "h0",
+      "shape": "torus",
+      "size": [
+       0.12,
+       0.03,
+       0.12
+      ],
+      "color": "#22201e",
+      "rot": [
+       90,
+       0,
+       0
+      ],
+      "seg": 32,
+      "pos": [
+       1.38,
+       0.315,
+       -0.525
+      ],
+      "attach": "bench",
+      "at": "line:1:0.15",
+      "pop": 0.25
+     },
+     {
+      "id": "h1",
+      "shape": "torus",
+      "size": [
+       0.26,
+       0.05,
+       0.26
+      ],
+      "color": "#22201e",
+      "rot": [
+       90,
+       0,
+       0
+      ],
+      "seg": 32,
+      "pos": [
+       1.38,
+       0.305,
+       -0.525
+      ],
+      "attach": "bench",
+      "at": "line:1:0.25",
+      "pop": 0.25
+     },
+     {
+      "id": "h2",
+      "shape": "torus",
+      "size": [
+       0.4,
+       0.03,
+       0.4
+      ],
+      "color": "#22201e",
+      "rot": [
+       90,
+       0,
+       0
+      ],
+      "seg": 32,
+      "pos": [
+       1.38,
+       0.315,
+       -0.525
+      ],
+      "attach": "bench",
+      "at": "line:1:0.35",
+      "pop": 0.25
+     },
+     {
+      "id": "h3",
+      "shape": "torus",
+      "size": [
+       0.54,
+       0.05,
+       0.54
+      ],
+      "color": "#22201e",
+      "rot": [
+       90,
+       0,
+       0
+      ],
+      "seg": 32,
+      "pos": [
+       1.38,
+       0.305,
+       -0.525
+      ],
+      "attach": "bench",
+      "at": "line:1:0.45",
+      "pop": 0.25
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "big",
+     "text": "HANGİ AÇI?",
+     "y": 400,
+     "size": 120,
+     "color": "white",
+     "at": "line:0:0.3",
+     "until": "line:1:0.2"
+    },
+    {
+     "type": "big",
+     "text": "HER YÖNDEN",
+     "y": 400,
+     "size": 120,
+     "color": "gold",
+     "at": "line:1:0.2"
+    }
+   ],
+   "punch": [
+    {
+     "at": "line:1:0.2",
+     "amount": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tom",
+     "at": "line:0:0.3"
+    },
+    {
+     "type": "impact",
+     "at": "line:1:0.2",
+     "gain": 0.6
+    },
+    {
+     "type": "swish",
+     "at": "line:1:0.5"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Okuyucu hangi açıdan bakacak?",
+     "cap": "Okuyucu *hangi açıdan* bakacak?"
+    },
+    {
+     "tts": "İç içe halkalar çiziyorsunuz.",
+     "cap": "*İç içe halkalar* çiziyorsunuz."
+    }
+   ]
+  },
+  {
+   "id": "ampul",
+   "mood": "tension",
+   "backdrop": {
+    "preset": "plain_warm",
+    "sky": [
+     [
+      -200,
+      "#0a0604"
+     ],
+     [
+      900,
+      "#2e1a0c"
+     ],
+     [
+      1210,
+      "#4a2a14"
+     ],
+     [
+      1215,
+      "#140a04"
+     ],
+     [
+      1920,
+      "#080402"
+     ]
+    ],
+    "glow": [
+     540,
+     700,
+     600,
+     "#ffb050",
+     0.7,
+     1.0
+    ]
+   },
+   "camera": {
+    "zoom": [
+     1.12,
+     1.0
+    ],
+    "pany": [
+     15,
+     -15
+    ]
+   },
+   "actors": [
+    {
+     "type": "rock",
+     "x": 600,
+     "y": 1215,
+     "h": 170,
+     "w": 560,
+     "color": "#20140a",
+     "rim": "#ffc070"
+    },
+    {
+     "type": "lamp",
+     "x": 760,
+     "y": 1045,
+     "h": 200
+    }
+   ],
+   "fx": [
+    "embers"
+   ],
+   "overlays": [
+    {
+     "type": "chip",
+     "text": "1952 · PATENT",
+     "y": 300,
+     "at": 0.1,
+     "dot": "gold"
+    },
+    {
+     "type": "big",
+     "text": "MASA BOYU",
+     "y": 480,
+     "size": 150,
+     "color": "white",
+     "at": "line:0:0.5"
+    }
+   ],
+   "shake": [
+    {
+     "at": "line:0:0.5",
+     "dur": 0.3,
+     "amp": 8
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.1
+    },
+    {
+     "type": "tom",
+     "at": "line:0:0.5"
+    },
+    {
+     "type": "impact",
+     "at": "line:0:0.5",
+     "gain": 0.7
+    },
+    {
+     "type": "riser",
+     "at": "line:1",
+     "length": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Patent geliyor; ama okuyucu masa kadar büyük.",
+     "cap": "Patent geliyor; ama okuyucu *masa kadar* büyük."
+    },
+    {
+     "tts": "Ama asıl engel başka.",
+     "cap": "Ama asıl engel *başka.*",
+     "style": "big"
+    }
+   ],
+   "image": {
+    "prompt": "a large desk-sized wooden workbench machine with glowing vacuum tubes and one very bright hot incandescent bulb glaring in the middle, cables and metal boxes, dim empty home workshop, late 1940s, warm glare, medium wide shot, no text, no screens, no numbers"
+   }
+  },
+  {
+   "id": "erken",
+   "mood": "data",
+   "backdrop": {
+    "preset": "plain_dark",
+    "sky": [
+     [
+      -200,
+      "#05080e"
+     ],
+     [
+      1920,
+      "#10182a"
+     ]
+    ],
+    "glow": [
+     540,
+     700,
+     560,
+     "#2a3a6a",
+     0.55,
+     1.0
+    ]
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   },
+   "overlays": [
+    {
+     "type": "chip",
+     "text": "LAZER YOK",
+     "y": 520,
+     "at": "line:0:0.1",
+     "dot": "red"
+    },
+    {
+     "type": "chip",
+     "text": "BİLGİSAYAR YOK",
+     "y": 610,
+     "at": "line:0:0.55",
+     "dot": "red"
+    },
+    {
+     "type": "chip",
+     "text": "PATENT SATILIYOR · 15.000 $",
+     "y": 700,
+     "at": "line:1:0.45",
+     "dot": "gold"
+    },
+    {
+     "type": "big",
+     "text": "TAKİP ET",
+     "y": 900,
+     "size": 120,
+     "color": "gold",
+     "at": "line:2",
+     "until": "end:-0.1"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tom",
+     "at": "line:0:0.1"
+    },
+    {
+     "type": "tom",
+     "at": "line:0:0.55"
+    },
+    {
+     "type": "impact",
+     "at": "line:1:0.45",
+     "gain": 0.8
+    },
+    {
+     "type": "swish",
+     "at": "line:2"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Ne lazer var ne hızlı bilgisayar.",
+     "cap": "Ne *lazer* var ne hızlı *bilgisayar*."
+    },
+    {
+     "tts": "Patenti on beş bin dolara satıyorsunuz.",
+     "cap": "Patenti *15.000 dolara* satıyorsunuz."
+    },
+    {
+     "tts": "Bunun gibi hikâyeler için takip et.",
+     "cap": "Bunun gibi hikâyeler için *takip et.*"
+    }
+   ]
+  },
+  {
+   "id": "lazer",
+   "mood": "drive",
+   "backdrop": {
+    "preset": "plain_warm",
+    "sky": [
+     [
+      -200,
+      "#0d0a07"
+     ],
+     [
+      900,
+      "#2a1d10"
+     ],
+     [
+      1210,
+      "#3a2a18"
+     ],
+     [
+      1215,
+      "#120c07"
+     ],
+     [
+      1920,
+      "#0a0705"
+     ]
+    ],
+    "glow": [
+     540,
+     760,
+     520,
+     "#ffc46a",
+     0.55,
+     1.0
+    ]
+   },
+   "fx": [
+    "motes"
+   ],
+   "camera": {
+    "zoom": [
+     1.0,
+     1.0
+    ]
+   },
+   "scene3d": {
+    "stage": {
+     "preset": "workshop",
+     "light": "#fff0dc",
+     "fog": "#1e1812",
+     "exposure": 0.72
+    },
+    "camera": {
+     "pos": [
+      0.8,
+      3.8,
+      7.0
+     ],
+     "look": [
+      0.8,
+      1.1,
+      -0.6
+     ],
+     "fov": 44,
+     "to": {
+      "pos": [
+       0.8,
+       3.75,
+       6.8
+      ],
+      "look": [
+       0.8,
+       1.1,
+       -0.6
+      ],
+      "fov": 44,
+      "at": 0.0,
+      "until": "end:0"
+     }
+    },
+    "figures": [
+     {
+      "id": "laurer",
+      "x": 0.3,
+      "z": -2.3,
+      "yaw": 15,
+      "outfit": "none",
+      "do": [
+       {
+        "at": "line:0:0.2",
+        "anim": "wave",
+        "dur": 0.9
+       }
+      ]
+     }
+    ],
+    "props": [
+     {
+      "id": "pencere",
+      "shape": "box",
+      "size": [
+       0.1,
+       0.012,
+       0.5
+      ],
+      "color": "#ff3a30",
+      "glow": true,
+      "pos": [
+       0.72,
+       0,
+       -0.4
+      ],
+      "attach": "bench",
+      "at": "line:0:0.15",
+      "pop": 0.3
+     },
+     {
+      "id": "urun",
+      "shape": "box",
+      "size": [
+       0.42,
+       0.26,
+       0.24
+      ],
+      "color": "#e8e0cc",
+      "pos": [
+       0.3,
+       0.012,
+       -0.4
+      ],
+      "attach": "bench",
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.15,
+         0.932,
+         -0.4
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s0",
+      "shape": "box",
+      "size": [
+       0.017,
+       0.16,
+       0.01
+      ],
+      "color": "#1a1a1e",
+      "pos": [
+       0.159,
+       0.062,
+       -0.275
+      ],
+      "attach": "bench",
+      "at": "line:0:0.40",
+      "pop": 0.15,
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.008,
+         0.982,
+         -0.275
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "shape": "box",
+      "size": [
+       0.034,
+       0.16,
+       0.01
+      ],
+      "color": "#1a1a1e",
+      "pos": [
+       0.198,
+       0.062,
+       -0.275
+      ],
+      "attach": "bench",
+      "at": "line:0:0.43",
+      "pop": 0.15,
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.048,
+         0.982,
+         -0.275
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "shape": "box",
+      "size": [
+       0.017,
+       0.16,
+       0.01
+      ],
+      "color": "#1a1a1e",
+      "pos": [
+       0.238,
+       0.062,
+       -0.275
+      ],
+      "attach": "bench",
+      "at": "line:0:0.46",
+      "pop": 0.15,
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.087,
+         0.982,
+         -0.275
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s3",
+      "shape": "box",
+      "size": [
+       0.017,
+       0.16,
+       0.01
+      ],
+      "color": "#1a1a1e",
+      "pos": [
+       0.269,
+       0.062,
+       -0.275
+      ],
+      "attach": "bench",
+      "at": "line:0:0.49",
+      "pop": 0.15,
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.118,
+         0.982,
+         -0.275
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s4",
+      "shape": "box",
+      "size": [
+       0.042,
+       0.16,
+       0.01
+      ],
+      "color": "#1a1a1e",
+      "pos": [
+       0.312,
+       0.062,
+       -0.275
+      ],
+      "attach": "bench",
+      "at": "line:0:0.52",
+      "pop": 0.15,
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.162,
+         0.982,
+         -0.275
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s5",
+      "shape": "box",
+      "size": [
+       0.017,
+       0.16,
+       0.01
+      ],
+      "color": "#1a1a1e",
+      "pos": [
+       0.356,
+       0.062,
+       -0.275
+      ],
+      "attach": "bench",
+      "at": "line:0:0.55",
+      "pop": 0.15,
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.206,
+         0.982,
+         -0.275
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s6",
+      "shape": "box",
+      "size": [
+       0.034,
+       0.16,
+       0.01
+      ],
+      "color": "#1a1a1e",
+      "pos": [
+       0.395,
+       0.062,
+       -0.275
+      ],
+      "attach": "bench",
+      "at": "line:0:0.58",
+      "pop": 0.15,
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.245,
+         0.982,
+         -0.275
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s7",
+      "shape": "box",
+      "size": [
+       0.017,
+       0.16,
+       0.01
+      ],
+      "color": "#1a1a1e",
+      "pos": [
+       0.434,
+       0.062,
+       -0.275
+      ],
+      "attach": "bench",
+      "at": "line:0:0.61",
+      "pop": 0.15,
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.284,
+         0.982,
+         -0.275
+        ],
+        "dur": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s8",
+      "shape": "box",
+      "size": [
+       0.017,
+       0.16,
+       0.01
+      ],
+      "color": "#1a1a1e",
+      "pos": [
+       0.466,
+       0.062,
+       -0.275
+      ],
+      "attach": "bench",
+      "at": "line:0:0.64",
+      "pop": 0.15,
+      "track": [
+       {
+        "at": "line:1:0.1",
+        "pos": [
+         1.315,
+         0.982,
+         -0.275
+        ],
+        "dur": 1.6
+       }
+      ]
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "chip",
+     "text": "1970'LER · LAZER OKUYUCU",
+     "y": 300,
+     "at": 0.1,
+     "dot": "red"
+    },
+    {
+     "type": "big",
+     "text": "YİNE DÜZ ÇİZGİ",
+     "y": 470,
+     "size": 95,
+     "color": "gold",
+     "at": "line:0:0.45"
+    }
+   ],
+   "punch": [
+    {
+     "at": "line:0:0.45",
+     "amount": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.1
+    },
+    {
+     "type": "tom",
+     "at": "line:0:0.45"
+    },
+    {
+     "type": "swish",
+     "at": "line:1:0.1"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Lazer geliyor; çizgiler yine düz.",
+     "cap": "*Lazer* geliyor; çizgiler yine *düz*."
+    },
+    {
+     "tts": "Ürün kırmızı ışıktan kayıyor.",
+     "cap": "Ürün *kırmızı ışıktan* kayıyor."
+    }
+   ]
+  },
+  {
+   "id": "sakiz",
+   "mood": "warm",
+   "backdrop": {
+    "preset": "desert_sunset",
+    "sky": [
+     [
+      -200,
+      "#1a1420"
+     ],
+     [
+      700,
+      "#5a3a3a"
+     ],
+     [
+      1150,
+      "#d8946a"
+     ]
+    ],
+    "glow": [
+     540,
+     900,
+     520,
+     "#ffd0a0",
+     0.5,
+     0.8
+    ],
+    "far": {
+     "type": "city",
+     "color": "#2a1c20"
+    },
+    "mid": {
+     "type": "none"
+    },
+    "ground": {
+     "type": "flat",
+     "color": "#1e1418"
+    }
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "pan": [
+     15,
+     -15
+    ]
+   },
+   "actors": [
+    {
+     "type": "rock",
+     "x": 620,
+     "y": 1240,
+     "h": 140,
+     "w": 480,
+     "color": "#22161a",
+     "rim": "#ffd0a0"
+    },
+    {
+     "type": "person",
+     "x": 300,
+     "y": 1240,
+     "h": 330,
+     "arm": "hold",
+     "color": "#18101a",
+     "rim": "#ffd0a0",
+     "d": 1
+    }
+   ],
+   "overlays": [
+    {
+     "type": "chip",
+     "text": "26 HAZİRAN 1974 · TROY, OHIO",
+     "y": 300,
+     "at": 0.1,
+     "dot": "gold"
+    },
+    {
+     "type": "big",
+     "text": "BİP!",
+     "y": 500,
+     "size": 150,
+     "color": "gold",
+     "at": "line:1"
+    }
+   ],
+   "flash": [
+    {
+     "at": "line:1",
+     "dur": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.1
+    },
+    {
+     "type": "impact",
+     "at": "line:1",
+     "gain": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Ohio'da bir paket sakız okutuluyor.",
+     "cap": "Ohio'da bir paket *sakız* okutuluyor."
+    },
+    {
+     "tts": "Bip. Çizgiler, yirmi beş yıl sonra kasada.",
+     "cap": "*Bip.* Çizgiler, *25 yıl sonra* kasada."
+    }
+   ],
+   "image": {
+    "prompt": "hands only close-up of a cashier's hand sliding a small plain unwrapped pack of chewing gum across the glowing red window of an early checkout scanner, 1970s grocery counter of brown wood and steel, warm light, close shot, no text, no labels, no numbers"
+   }
+  },
+  {
+   "id": "son",
+   "mood": "resolve",
+   "wind": 0.4,
+   "backdrop": {
+    "preset": "ocean_dusk",
+    "sky": [
+     [
+      -200,
+      "#141a2a"
+     ],
+     [
+      700,
+      "#4a4a5e"
+     ],
+     [
+      1130,
+      "#e0a878"
+     ]
+    ],
+    "glow": [
+     540,
+     1080,
+     560,
+     "#ffc890",
+     0.55,
+     0.5
+    ],
+    "ground": {
+     "color": "#1a2430",
+     "color2": "#e0b090"
+    }
+   },
+   "camera": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "pan": [
+     15,
+     -15
+    ]
+   },
+   "overlays": [
+    {
+     "type": "title",
+     "text": "BARKOD",
+     "sub": "KUMSAL → KASA",
+     "y": 520,
+     "size": 170,
+     "at": 0.4
+    },
+    {
+     "type": "outro",
+     "at": "line:1:0.4",
+     "y": 780,
+     "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Her bipte, kumdaki o parmak izleri var.",
+     "cap": "Her *bipte*, kumdaki o *parmak izleri* var.",
+     "style": "big"
+    },
+    {
+     "tts": "Artık sen de biliyorsun. Takip et.",
+     "cap": "Artık *sen de* biliyorsun. *Takip et.*"
+    }
+   ],
+   "image": {
+    "prompt": "four long straight parallel grooves drawn by fingers in smooth wet sand on an empty beach, two narrow and two wide, gentle waves behind, golden hour light, low angle close shot, deserted beach, no footprints, no text"
+   }
+  }
+ ]
+}
