@@ -3791,6 +3791,73 @@
     "images": 6
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "kursun-kalem-conte",
+   "date": "2026-12-04",
+   "slot": "manual",
+   "title": "Kalemindeki o siyah ucun tarifi… bir savaştan çıktı ✏️",
+   "category": "tarih",
+   "hook": "ters-sonuc",
+   "subject": "Kurşun kalemin ucu: Borrowdale grafiti ve Nicolas-Jacques Conté'nin kil-grafit karışımı, Fransa, 1795",
+   "hook_text": "\"Kalemini açıyorsun; talaşlar dökülüyor.\" / \"Ama bu siyah ucun tarifi... bir savaştan çıktı.\"",
+   "topic": "Kurşun kalem ucunun gelişimi: 1500'lerde İngiltere'de Borrowdale'de bulunan saf grafit; çubuğun ipe sarılması, sonra oyulmuş tahtaya konması; grafitin değeri ve madenin bekçilerle korunması; 1794'te savaştaki Fransa'ya abluka yüzünden İngiliz grafitinin gelmemesi; mühendis Nicolas-Jacques Conté'nin kötü kalite grafiti ıslak kille karıştırıp çubukları fırında pişirmesi, 1795 patent başvurusu; kil-grafit oranıyla ucun sert/açık ya da yumuşak/koyu olması. Görevi kimin verdiği (savaş bakanlığı/maden ajansı), ağaç devrilmesi ve çobanların koyun işaretlemesi anlatısı, Hardtmuth önceliği ve 'ilk' iddiaları çelişkili/efsane olduğu için kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman): ters-sonuc soğuk açılış (kalem açma eylemi 'KALEMİ AÇ' / bu ucun tarifi bir savaştan çıktı, görsel) → Borrowdale 1500'ler saf grafit chip (görsel) → 3D-1 workshop: grafit çubuğa ip halkaları, ardından tahta kılıf → değerli maden, bekçiler (görsel) → imza veri: cracks 'GRAFİT YOK' + Fransa 1794 abluka chip + ikinci kanca 'Peki şimdi?' → Conté chip, cevap çömlekçi çamurunda (görsel) → 3D-2 dungeon: grafit + kil yığını, kâse, çubuklar, fırın ateşi → tek dev big '1795' patent başvurusu + takip çağrısı → 3D-3 workshop: kâğıtta açık ince iz / koyu kalın iz → kancaya dönüş: sınavdaki yumuşak kalemin sırrı bu oran, ucun tarifini bir savaş yazdı (görsel)",
+   "sources": [
+    "https://www.bl.uk/stories/blogs/posts/the-history-of-the-pencil",
+    "https://www.inpi.fr/l-heure-de-la-rentree-decouvrez-l-histoire-du-crayon-conte",
+    "https://www.britannica.com/biography/Nicolas-Jacques-Conte",
+    "https://www.npr.org/sections/ed/2016/10/11/492999969/origin-of-pencil-lead",
+    "https://en.wikipedia.org/wiki/Borrowdale_graphite"
+   ],
+   "style": {
+    "backdrops": [
+     "plain_warm",
+     "forest_dawn",
+     "mountain_dawn",
+     "plain_dark",
+     "night_city"
+    ],
+    "actors": [
+     "rock",
+     "person",
+     "lamp"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "cracks",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "motes",
+     "embers"
+    ],
+    "moods": [
+     "tension",
+     "wonder",
+     "build",
+     "tension",
+     "tension",
+     "build",
+     "drive",
+     "data",
+     "drive",
+     "resolve"
+    ],
+    "key": "Gm",
+    "voice": "emel",
+    "scenes": 10,
+    "opening_backdrop": "plain_warm",
+    "hook_overlay": [
+     "KALEMİ AÇ",
+     "SAVAŞTAN ÇIKTI"
+    ],
+    "visual": "image",
+    "images": 5
+   },
+   "status": "hazırlandı"
   }
  ]
 }

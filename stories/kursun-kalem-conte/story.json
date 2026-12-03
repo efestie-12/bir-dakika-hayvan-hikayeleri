@@ -1,0 +1,1738 @@
+{
+  "slug": "kursun-kalem-conte",
+  "category": "tarih",
+  "hook": "ters-sonuc",
+  "subject": "Kurşun kalemin ucu: Borrowdale grafiti ve Nicolas-Jacques Conté'nin kil-grafit karışımı, Fransa, 1795",
+  "voice": "karma",
+  "key": "Gm",
+  "visual": "image",
+  "image_style": {
+    "seed": 17950,
+    "subject": "a man in a long dark blue wool tailcoat, white neck cloth and grey hair tied back with a ribbon, seen from behind, face not visible",
+    "setting": "1790s Paris workshop, warm candle and furnace light, no modern objects"
+  },
+  "youtube_title": "Kalemindeki o siyah ucun tarifi… bir savaştan çıktı ✏️",
+  "description": "Elindeki kalemin siyah ucu, aslında saf bir taş değil. Onu bugünkü hâline getiren tarif, bir savaşın ortasında, kalemsiz kalan bir ülkede bulundu.\n\nSen hangi kalemle yazmayı seversin: sert mi, yumuşak mı?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.bl.uk/stories/blogs/posts/the-history-of-the-pencil\n- https://www.inpi.fr/l-heure-de-la-rentree-decouvrez-l-histoire-du-crayon-conte\n- https://www.britannica.com/biography/Nicolas-Jacques-Conte\n- https://www.npr.org/sections/ed/2016/10/11/492999969/origin-of-pencil-lead\n\n#shorts #gerçekhikaye #kurşunkalem #tarih #icatlar",
+  "tags": [
+    "kurşun kalem",
+    "kalemin tarihi",
+    "Conté",
+    "Nicolas-Jacques Conté",
+    "grafit",
+    "Borrowdale",
+    "1795",
+    "icatların tarihi",
+    "tarih",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Conté": "Konte",
+    "Conté'sin": "Konte'sin",
+    "Conté'ye": "Konte'ye"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 700,
+          "y": 1215,
+          "h": 150,
+          "w": 520,
+          "color": "#1e140c",
+          "rim": "#ffc46a"
+        },
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1215,
+          "h": 420,
+          "arm": "hold",
+          "color": "#140e08",
+          "rim": "#ffc46a",
+          "d": 1
+        },
+        {
+          "type": "lamp",
+          "x": 900,
+          "y": 1068,
+          "h": 230
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KALEMİ AÇ",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "SAVAŞTAN ÇIKTI",
+          "y": 550,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "swish",
+          "at": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kalemini açıyorsun; talaşlar dökülüyor.",
+          "cap": "Kalemini *açıyorsun*; talaşlar dökülüyor."
+        },
+        {
+          "tts": "Ama bu siyah ucun tarifi... bir savaştan çıktı.",
+          "cap": "Ama bu siyah ucun tarifi... *bir savaştan çıktı.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up sharpening a plain unpainted wooden pencil with a small brass hand sharpener, thin curled wood shavings falling onto a bare wooden desk, warm soft lamp light, simple uncluttered background, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "grafit",
+      "mood": "wonder",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#141016"
+          ],
+          [
+            700,
+            "#4a3a3a"
+          ],
+          [
+            1150,
+            "#c89a6a"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          520,
+          "#ffcf9a",
+          0.45,
+          0.7
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 360,
+          "y": 1230,
+          "h": 360,
+          "hat": "hat",
+          "arm": "hold",
+          "color": "#16100c",
+          "rim": "#ffcf9a",
+          "d": 1
+        },
+        {
+          "type": "rock",
+          "x": 700,
+          "y": 1230,
+          "h": 120,
+          "w": 260,
+          "color": "#1a1410",
+          "rim": "#ffcf9a"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "BORROWDALE · İNGİLTERE · 1500'LER",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "SAF GRAFİT",
+          "y": 520,
+          "size": 120,
+          "color": "gold",
+          "at": "line:0:0.75"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.75"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Toprağı kazıyorsun; simsiyah bir taş çıkıyor: saf grafit.",
+          "cap": "Toprağı kazıyorsun; simsiyah bir taş çıkıyor: *saf grafit.*"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up holding a shiny dark grey lump of raw graphite above rough grey rock, a misty green hillside softly blurred behind, 1500s northern England, warm late-afternoon light, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "ip",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 0.82
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.8,
+            7.0
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.8,
+              3.75,
+              6.8
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "usta",
+            "x": -0.5,
+            "z": -2.3,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  0.3,
+                  -2.3
+                ],
+                "dur": 1.0
+              },
+              {
+                "at": 1.0,
+                "anim": "turn",
+                "to": 10,
+                "dur": 0.4
+              },
+              {
+                "at": "line:1:0.2",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "grafit",
+            "shape": "cylinder",
+            "size": [
+              0.07,
+              0.8,
+              0.07
+            ],
+            "color": "#2c2d33",
+            "pos": [
+              1.05,
+              0.035,
+              -0.35
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": 0.05,
+            "pop": 0.3
+          },
+          {
+            "id": "ip0",
+            "shape": "torus",
+            "size": [
+              0.1,
+              0.016,
+              0.1
+            ],
+            "color": "#d8c49a",
+            "pos": [
+              0.32,
+              0.035,
+              -0.35
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:0:0.25",
+            "pop": 0.2
+          },
+          {
+            "id": "ip1",
+            "shape": "torus",
+            "size": [
+              0.1,
+              0.016,
+              0.1
+            ],
+            "color": "#d8c49a",
+            "pos": [
+              0.43,
+              0.035,
+              -0.35
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:0:0.33",
+            "pop": 0.2
+          },
+          {
+            "id": "ip2",
+            "shape": "torus",
+            "size": [
+              0.1,
+              0.016,
+              0.1
+            ],
+            "color": "#d8c49a",
+            "pos": [
+              0.54,
+              0.035,
+              -0.35
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:0:0.41",
+            "pop": 0.2
+          },
+          {
+            "id": "ip3",
+            "shape": "torus",
+            "size": [
+              0.1,
+              0.016,
+              0.1
+            ],
+            "color": "#d8c49a",
+            "pos": [
+              0.65,
+              0.035,
+              -0.35
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:0:0.49",
+            "pop": 0.2
+          },
+          {
+            "id": "ip4",
+            "shape": "torus",
+            "size": [
+              0.1,
+              0.016,
+              0.1
+            ],
+            "color": "#d8c49a",
+            "pos": [
+              0.76,
+              0.035,
+              -0.35
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:0:0.57",
+            "pop": 0.2
+          },
+          {
+            "id": "ip5",
+            "shape": "torus",
+            "size": [
+              0.1,
+              0.016,
+              0.1
+            ],
+            "color": "#d8c49a",
+            "pos": [
+              0.87,
+              0.035,
+              -0.35
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:0:0.65",
+            "pop": 0.2
+          },
+          {
+            "id": "ip6",
+            "shape": "torus",
+            "size": [
+              0.1,
+              0.016,
+              0.1
+            ],
+            "color": "#d8c49a",
+            "pos": [
+              0.98,
+              0.035,
+              -0.35
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:0:0.73",
+            "pop": 0.2
+          },
+          {
+            "id": "alt",
+            "shape": "box",
+            "size": [
+              0.72,
+              0.05,
+              0.13
+            ],
+            "color": "#c8955a",
+            "pos": [
+              0.6,
+              0.0,
+              -0.35
+            ],
+            "attach": "bench",
+            "at": "line:1:0.15",
+            "pop": 0.3
+          },
+          {
+            "id": "ust",
+            "shape": "box",
+            "size": [
+              0.72,
+              0.05,
+              0.13
+            ],
+            "color": "#b8854a",
+            "pos": [
+              0.6,
+              0.05,
+              -0.35
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.3
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "İPE SAR",
+          "x": 560,
+          "y": 400,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.2",
+          "until": "line:1:0.1"
+        },
+        {
+          "type": "big",
+          "text": "TAHTAYA KOY",
+          "x": 560,
+          "y": 400,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1:0.1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.1",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.25"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.1",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Çubuğu ipe sarıyorsun.",
+          "cap": "Çubuğu *ipe sarıyorsun.*"
+        },
+        {
+          "tts": "Sonra oyulmuş bir tahtaya koyuyorsun.",
+          "cap": "Sonra oyulmuş bir *tahtaya* koyuyorsun."
+        }
+      ]
+    },
+    {
+      "id": "deger",
+      "mood": "tension",
+      "wind": 0.6,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#0e1016"
+          ],
+          [
+            700,
+            "#3a3a46"
+          ],
+          [
+            1150,
+            "#a08a7a"
+          ]
+        ],
+        "glow": [
+          540,
+          950,
+          500,
+          "#e8c49a",
+          0.4,
+          0.7
+        ],
+        "far": {
+          "color": "#2a2c36"
+        },
+        "mid": {
+          "color": "#1c1e26"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pany": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 640,
+          "y": 1225,
+          "h": 200,
+          "w": 300,
+          "color": "#14141a",
+          "rim": "#e8c49a"
+        },
+        {
+          "type": "person",
+          "x": 360,
+          "y": 1225,
+          "h": 320,
+          "hat": "hat",
+          "coat": true,
+          "color": "#121218",
+          "rim": "#e8c49a",
+          "d": 1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "BEKÇİLİ MADEN",
+          "y": 500,
+          "size": 95,
+          "color": "gold",
+          "at": "line:0:0.6"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.3,
+          "amp": 8
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.6"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Öyle değerli ki maden bekçilerle korunuyor.",
+          "cap": "Öyle *değerli* ki maden *bekçilerle* korunuyor."
+        }
+      ],
+      "image": {
+        "prompt": "a small rough stone hut beside a dark mine entrance cut into a steep green hillside, misty fells behind, one distant figure in a dark cloak standing guard, warm late-afternoon light, wide shot, no modern objects, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "abluka",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06070c"
+          ],
+          [
+            1920,
+            "#141a26"
+          ]
+        ],
+        "glow": [
+          540,
+          720,
+          560,
+          "#3a3046",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "FRANSA · 1794 · SAVAŞ",
+          "y": 300,
+          "at": 0.1,
+          "dot": "red"
+        },
+        {
+          "type": "big",
+          "text": "GRAFİT YOK",
+          "y": 520,
+          "size": 120,
+          "color": "white",
+          "at": "line:1:0.3"
+        },
+        {
+          "type": "cracks",
+          "x": 540,
+          "y": 780,
+          "n": 9,
+          "length": 380,
+          "seed": 7,
+          "dur": 0.8,
+          "at": "line:1:0.3"
+        },
+        {
+          "type": "big",
+          "text": "PEKİ ŞİMDİ?",
+          "y": 1010,
+          "size": 120,
+          "color": "gold",
+          "at": "line:2:0.5"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1:0.3",
+          "dur": 0.4,
+          "amp": 12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "crack",
+          "at": "line:1:0.3"
+        },
+        {
+          "type": "riser",
+          "at": "line:2:0.5",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:2:0.5",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Şimdi Fransa'dasın; ülken savaşta.",
+          "cap": "Şimdi *Fransa*'dasın; ülken *savaşta.*"
+        },
+        {
+          "tts": "Abluka var; İngiliz grafiti gelmiyor.",
+          "cap": "*Abluka* var; İngiliz grafiti *gelmiyor.*"
+        },
+        {
+          "tts": "Elinde kötü grafit var. Peki şimdi?",
+          "cap": "Elinde *kötü grafit* var. *Peki şimdi?*",
+          "style": "big"
+        }
+      ]
+    },
+    {
+      "id": "conte",
+      "mood": "build",
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#08070c"
+          ],
+          [
+            800,
+            "#1e1828"
+          ],
+          [
+            1150,
+            "#4a3a3a"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          480,
+          "#ff9a5a",
+          0.4,
+          0.7
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1230,
+          "h": 380,
+          "coat": true,
+          "arm": "down",
+          "color": "#0e0c12",
+          "rim": "#ffb070",
+          "d": 1
+        },
+        {
+          "type": "lamp",
+          "x": 760,
+          "y": 1230,
+          "h": 300
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "NICOLAS-JACQUES CONTÉ · PARİS",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "ÇÖZÜM?",
+          "y": 520,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1:0.4"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.4"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sen mühendis Conté'sin.",
+          "cap": "Sen mühendis *Conté*'sin."
+        },
+        {
+          "tts": "Cevap, çömlekçilerin çamurunda saklı.",
+          "cap": "Cevap, *çömlekçilerin çamurunda* saklı."
+        }
+      ],
+      "image": {
+        "prompt": "{subject} standing still at a wooden worktable with plain clay bowls, a small brick furnace glowing orange beside the table, {setting}, medium shot from behind, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "karisim",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06070c"
+          ],
+          [
+            1920,
+            "#141a26"
+          ]
+        ],
+        "glow": [
+          540,
+          720,
+          560,
+          "#3a3046",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "embers"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffc890",
+          "fog": "#16141c",
+          "exposure": 0.95
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.8,
+            7.0
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.8,
+              3.75,
+              6.8
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "conte",
+            "x": 0.3,
+            "z": -2.3,
+            "yaw": 10,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:1:0.2",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "toz",
+            "shape": "cone",
+            "size": [
+              0.3,
+              0.14,
+              0.3
+            ],
+            "color": "#3c3d44",
+            "pos": [
+              0.3,
+              0,
+              -0.45
+            ],
+            "attach": "bench",
+            "at": 0.05,
+            "pop": 0.3
+          },
+          {
+            "id": "kil",
+            "shape": "cone",
+            "size": [
+              0.3,
+              0.14,
+              0.3
+            ],
+            "color": "#8a5634",
+            "pos": [
+              0.72,
+              0,
+              -0.45
+            ],
+            "attach": "bench",
+            "at": "line:0:0.5",
+            "pop": 0.3
+          },
+          {
+            "id": "kase",
+            "shape": "cylinder",
+            "size": [
+              0.3,
+              0.1,
+              0.3
+            ],
+            "color": "#5a4436",
+            "pos": [
+              1.12,
+              0,
+              -0.42
+            ],
+            "attach": "bench",
+            "taper": 1.25,
+            "at": "line:0:0.72",
+            "pop": 0.3
+          },
+          {
+            "id": "karisim",
+            "shape": "cylinder",
+            "size": [
+              0.3,
+              0.02,
+              0.3
+            ],
+            "color": "#4a3e3a",
+            "pos": [
+              1.12,
+              0.085,
+              -0.42
+            ],
+            "attach": "bench",
+            "at": "line:0:0.82",
+            "pop": 0.25
+          },
+          {
+            "id": "firin",
+            "shape": "box",
+            "size": [
+              0.34,
+              0.3,
+              0.3
+            ],
+            "color": "#2e2a28",
+            "pos": [
+              1.58,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:1:0.05",
+            "pop": 0.3
+          },
+          {
+            "id": "ates",
+            "shape": "sphere",
+            "size": [
+              0.12,
+              0.12,
+              0.12
+            ],
+            "color": "#ff8a3a",
+            "pos": [
+              1.58,
+              0.06,
+              -0.33
+            ],
+            "attach": "bench",
+            "glow": true,
+            "at": "line:1:0.55",
+            "pop": 0.3
+          },
+          {
+            "id": "cubuk0",
+            "shape": "cylinder",
+            "size": [
+              0.04,
+              0.45,
+              0.04
+            ],
+            "color": "#3a3436",
+            "pos": [
+              0.8,
+              0.02,
+              -0.12
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:1:0.12",
+            "pop": 0.2
+          },
+          {
+            "id": "cubuk1",
+            "shape": "cylinder",
+            "size": [
+              0.04,
+              0.45,
+              0.04
+            ],
+            "color": "#3a3436",
+            "pos": [
+              0.8,
+              0.02,
+              -0.2
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:1:0.22",
+            "pop": 0.2
+          },
+          {
+            "id": "cubuk2",
+            "shape": "cylinder",
+            "size": [
+              0.04,
+              0.45,
+              0.04
+            ],
+            "color": "#3a3436",
+            "pos": [
+              0.8,
+              0.02,
+              -0.28
+            ],
+            "attach": "bench",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "at": "line:1:0.32",
+            "pop": 0.2
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "GRAFİT + KİL",
+          "x": 560,
+          "y": 400,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:1:0.1"
+        },
+        {
+          "type": "big",
+          "text": "FIRINDA PİŞİR",
+          "x": 560,
+          "y": 400,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1:0.1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.55",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.1"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.55",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Grafiti ıslak kille karıştırıyorsun.",
+          "cap": "Grafiti ıslak *kille* karıştırıyorsun."
+        },
+        {
+          "tts": "Çubuklar yapıp fırında pişiriyorsun.",
+          "cap": "Çubuklar yapıp *fırında pişiriyorsun.*"
+        }
+      ]
+    },
+    {
+      "id": "patent",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#0a0806"
+          ],
+          [
+            1920,
+            "#1e1610"
+          ]
+        ],
+        "glow": [
+          540,
+          640,
+          540,
+          "#6a4a2a",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "1795",
+          "sub": "PATENT BAŞVURUSU",
+          "y": 560,
+          "size": 240,
+          "color": "gold",
+          "at": "line:0:0.45"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 960,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "line:2"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.45",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.45",
+          "gain": 0.8
+        },
+        {
+          "type": "swish",
+          "at": "line:1"
+        },
+        {
+          "type": "tom",
+          "at": "line:2:0.3"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bin yedi yüz doksan beşte patent başvurusu yapıyorsun.",
+          "cap": "*1795*'te patent başvurusu yapıyorsun."
+        },
+        {
+          "tts": "Bunun gibi hikâyeler için takip et.",
+          "cap": "Bunun gibi hikâyeler için *takip et.*"
+        },
+        {
+          "tts": "Asıl sır, karışımın oranında.",
+          "cap": "Asıl sır, karışımın *oranında.*"
+        }
+      ]
+    },
+    {
+      "id": "oran",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff0dc",
+          "fog": "#1e1812",
+          "exposure": 0.78
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.8,
+            7.0
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.8,
+              3.75,
+              6.8
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "conte2",
+            "x": 0.3,
+            "z": -2.3,
+            "yaw": 10,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:1:0.2",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "kagit",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.01,
+              0.44
+            ],
+            "color": "#efe6d2",
+            "pos": [
+              0.58,
+              0,
+              -0.35
+            ],
+            "attach": "bench",
+            "at": 0.05,
+            "pop": 0.3
+          },
+          {
+            "id": "sert",
+            "shape": "box",
+            "size": [
+              0.34,
+              0.045,
+              0.045
+            ],
+            "color": "#c8955a",
+            "pos": [
+              1.06,
+              0.01,
+              -0.46
+            ],
+            "attach": "bench",
+            "at": "line:0:0.1",
+            "pop": 0.25
+          },
+          {
+            "id": "sertuc",
+            "shape": "box",
+            "size": [
+              0.06,
+              0.03,
+              0.03
+            ],
+            "color": "#8e8e96",
+            "pos": [
+              0.86,
+              0.018,
+              -0.46
+            ],
+            "attach": "bench",
+            "at": "line:0:0.1",
+            "pop": 0.25
+          },
+          {
+            "id": "iz1",
+            "shape": "box",
+            "size": [
+              0.6,
+              0.01,
+              0.025
+            ],
+            "color": "#9a9aa2",
+            "pos": [
+              0.52,
+              0.006,
+              -0.46
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.4
+          },
+          {
+            "id": "yum",
+            "shape": "box",
+            "size": [
+              0.34,
+              0.045,
+              0.045
+            ],
+            "color": "#b8854a",
+            "pos": [
+              1.06,
+              0.01,
+              -0.25
+            ],
+            "attach": "bench",
+            "at": "line:1:0.1",
+            "pop": 0.25
+          },
+          {
+            "id": "yumuc",
+            "shape": "box",
+            "size": [
+              0.06,
+              0.03,
+              0.03
+            ],
+            "color": "#141416",
+            "pos": [
+              0.86,
+              0.018,
+              -0.25
+            ],
+            "attach": "bench",
+            "at": "line:1:0.1",
+            "pop": 0.25
+          },
+          {
+            "id": "iz2",
+            "shape": "box",
+            "size": [
+              0.6,
+              0.01,
+              0.07
+            ],
+            "color": "#141416",
+            "pos": [
+              0.52,
+              0.006,
+              -0.25
+            ],
+            "attach": "bench",
+            "at": "line:1:0.45",
+            "pop": 0.4
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "ÇOK KİL: SERT",
+          "x": 560,
+          "y": 400,
+          "size": 100,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:1:0.1"
+        },
+        {
+          "type": "big",
+          "text": "ÇOK GRAFİT: KOYU",
+          "x": 560,
+          "y": 400,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1:0.1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.45",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.45"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.45",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kil artınca uç sertleşiyor.",
+          "cap": "Kil artınca uç *sertleşiyor*."
+        },
+        {
+          "tts": "Grafit artınca yumuşuyor, koyu yazıyor.",
+          "cap": "Grafit artınca *yumuşuyor*, koyu yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#120c08"
+          ],
+          [
+            900,
+            "#3a2614"
+          ],
+          [
+            1210,
+            "#4a321c"
+          ],
+          [
+            1215,
+            "#160e08"
+          ],
+          [
+            1920,
+            "#0c0806"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          560,
+          "#ffd49a",
+          0.6,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1215,
+          "h": 130,
+          "w": 560,
+          "color": "#1e140c",
+          "rim": "#ffd49a"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "CONTÉ",
+          "sub": "1795 · KURŞUN KALEM",
+          "y": 520,
+          "size": 150,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.4",
+          "y": 780,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sınavdaki yumuşak kalemin sırrı bu oran.",
+          "cap": "Sınavdaki *yumuşak kalemin* sırrı bu oran.",
+          "style": "big"
+        },
+        {
+          "tts": "O ucun tarifini bir savaş yazdı. Takip et.",
+          "cap": "O ucun tarifini *bir savaş* yazdı. *Takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "one sharpened plain wooden pencil lying on a bare wooden desk beside a small pile of curled wood shavings and dark graphite dust, warm soft lamp light, close-up, no paper, no text, no labels, no numbers"
+      }
+    }
+  ]
+}
