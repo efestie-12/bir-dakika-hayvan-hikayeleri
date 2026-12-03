@@ -1,0 +1,2740 @@
+{
+  "slug": "muybridge-kosan-at",
+  "category": "hayvan",
+  "hook": "yanlis-bilinen",
+  "subject": "Sallie Gardner ve Muybridge'in koşan at fotoğrafları, Palo Alto, 1878",
+  "voice": "karma",
+  "key": "Fm",
+  "visual": "image",
+  "image_style": {
+    "seed": 18780,
+    "subject": "a bearded man in a long dark brown wool frock coat, grey trousers and a black wide-brimmed hat, seen from behind, face not visible",
+    "setting": "1870s California horse farm, dry golden grass, warm late-afternoon light, no modern objects"
+  },
+  "youtube_title": "Koşan atı herkes aynı çiziyordu… sonra 12 kamera geldi 🐎",
+  "description": "Dörtnala koşan bir at, bir an için havada mı? Bir fotoğrafçı bunu görmek için kameraları yan yana dizdi ve ressamların yıllardır çizdiği at bir anda tartışmaya açıldı.\n\nSen bu fotoğraflardan önce atı nasıl çizerdin?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.smithsonianmag.com/smithsonian-institution/how-19th-century-photographer-first-gif-galloping-horse-180970990/\n- https://stanfordmag.org/contents/the-man-who-stopped-time/\n- https://spectrum.ieee.org/june-1878-muybridge-photographs-a-galloping-horse-2650278575\n- https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/moving-pictures\n\n#shorts #gerçekhikaye #muybridge #fotoğraf #sinema",
+  "tags": [
+    "Muybridge",
+    "Eadweard Muybridge",
+    "koşan at",
+    "Sallie Gardner",
+    "Leland Stanford",
+    "Palo Alto",
+    "1878",
+    "fotoğrafın tarihi",
+    "sinemanın doğuşu",
+    "hayvan hikayeleri",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Muybridge": "Maybric",
+    "Stanford": "Stenfırd",
+    "Sallie": "Sali",
+    "Gardner": "Gardnır",
+    "Leland": "Lilınd"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "savanna_sunset",
+        "sky": [
+          [
+            -200,
+            "#140c08"
+          ],
+          [
+            700,
+            "#5a3418"
+          ],
+          [
+            1150,
+            "#e0a060"
+          ]
+        ],
+        "glow": [
+          540,
+          920,
+          520,
+          "#ffd090",
+          0.5,
+          0.7
+        ],
+        "mid": {
+          "type": "none"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "horse",
+          "x": 260,
+          "y": 1235,
+          "h": 330,
+          "d": 1,
+          "motion": "gallop",
+          "speed": 110,
+          "color": "#1a0e08",
+          "rim": "#ffd090"
+        }
+      ],
+      "fx": [
+        "dust"
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "ÇEK!",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "YANLIŞ ÇİZİLDİ",
+          "y": 550,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "swish",
+          "at": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Koşan bir atın fotoğrafını tek tıkla çekiyorsun.",
+          "cap": "Koşan bir atın fotoğrafını *tek tıkla* çekiyorsun."
+        },
+        {
+          "tts": "Ama bu anı... herkes yanlış çiziyordu.",
+          "cap": "Ama bu anı... *herkes yanlış çiziyordu.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "one chestnut racehorse galloping fast along an empty dirt track, side view, legs blurred by motion, dust rising, dry golden grass and a low wooden fence, warm late-afternoon light, medium wide shot, no rider, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "soru",
+      "mood": "calm",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "desert_sunset",
+        "sky": [
+          [
+            -200,
+            "#1a1410"
+          ],
+          [
+            700,
+            "#6a4a2a"
+          ],
+          [
+            1150,
+            "#d8b07a"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          520,
+          "#ffe0b0",
+          0.45,
+          0.8
+        ],
+        "mid": {
+          "type": "none"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#2a1c10"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1235,
+          "h": 340,
+          "hat": "hat",
+          "coat": true,
+          "color": "#16100a",
+          "rim": "#ffe0b0",
+          "d": 1
+        },
+        {
+          "type": "horse",
+          "x": 720,
+          "y": 1235,
+          "h": 300,
+          "d": -1,
+          "color": "#1a0e08",
+          "rim": "#ffe0b0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "PALO ALTO · KALİFORNİYA · 1870'LER",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "HAVADA MI?",
+          "y": 520,
+          "size": 120,
+          "color": "gold",
+          "at": "line:0:0.6"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.6"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Stanford soruyor: atın dört ayağı havada mı?",
+          "cap": "*Stanford* soruyor: atın *dört ayağı havada mı?*"
+        },
+        {
+          "tts": "Sen fotoğrafçı Muybridge'sin.",
+          "cap": "Sen fotoğrafçı *Muybridge*'sin."
+        }
+      ],
+      "image": {
+        "prompt": "{subject} standing beside a large wooden box camera on a tall wooden tripod at the edge of an empty dirt racetrack, a chestnut horse grazing far away, {setting}, wide shot from behind, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "bulanik",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 0.82
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.5,
+            6.4
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.8,
+              3.45,
+              6.2
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "muybridge",
+            "x": -0.6,
+            "z": -2.2,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  0.05,
+                  -2.2
+                ],
+                "dur": 0.9
+              },
+              {
+                "at": 0.95,
+                "anim": "turn",
+                "to": 15,
+                "dur": 0.4
+              },
+              {
+                "at": "line:1:0.3",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "kam",
+            "shape": "box",
+            "size": [
+              0.2,
+              0.18,
+              0.18
+            ],
+            "color": "#2a2018",
+            "pos": [
+              0.2,
+              0,
+              -0.2
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "obj",
+            "shape": "box",
+            "size": [
+              0.07,
+              0.07,
+              0.08
+            ],
+            "color": "#101010",
+            "pos": [
+              0.2,
+              0.055,
+              -0.33
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "hon",
+            "shape": "box",
+            "size": [
+              0.02,
+              0.12,
+              0.08
+            ],
+            "color": "#3a2414",
+            "pos": [
+              0.42,
+              0,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.05",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.35",
+                "until": "line:1:0.05",
+                "pos": [
+                  1.02,
+                  0.92,
+                  -0.62
+                ]
+              }
+            ]
+          },
+          {
+            "id": "har",
+            "shape": "box",
+            "size": [
+              0.02,
+              0.12,
+              0.08
+            ],
+            "color": "#3a2414",
+            "pos": [
+              0.22,
+              0,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.05",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.35",
+                "until": "line:1:0.05",
+                "pos": [
+                  0.82,
+                  0.92,
+                  -0.62
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hgov",
+            "shape": "box",
+            "size": [
+              0.3,
+              0.1,
+              0.09
+            ],
+            "color": "#7a4a26",
+            "pos": [
+              0.32,
+              0.12,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.05",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.35",
+                "until": "line:1:0.05",
+                "pos": [
+                  0.92,
+                  1.04,
+                  -0.62
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hbas",
+            "shape": "box",
+            "size": [
+              0.07,
+              0.15,
+              0.06
+            ],
+            "color": "#6a3e1e",
+            "pos": [
+              0.48,
+              0.19,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.05",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.35",
+                "until": "line:1:0.05",
+                "pos": [
+                  1.08,
+                  1.11,
+                  -0.62
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cam1",
+            "shape": "box",
+            "size": [
+              0.32,
+              0.24,
+              0.02
+            ],
+            "color": "#e8e2d4",
+            "pos": [
+              0.64,
+              0,
+              -0.22
+            ],
+            "attach": "bench",
+            "at": "line:1:0.08",
+            "pop": 0.3
+          },
+          {
+            "id": "lek1",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.02,
+              0.01
+            ],
+            "color": "#9a7a5a",
+            "pos": [
+              0.64,
+              0.06,
+              -0.204
+            ],
+            "attach": "bench",
+            "at": "line:1:0.2",
+            "pop": 0.25
+          },
+          {
+            "id": "lek2",
+            "shape": "box",
+            "size": [
+              0.24,
+              0.07,
+              0.01
+            ],
+            "color": "#6a4a32",
+            "pos": [
+              0.65,
+              0.08,
+              -0.203
+            ],
+            "attach": "bench",
+            "at": "line:1:0.2",
+            "pop": 0.25
+          },
+          {
+            "id": "lek3",
+            "shape": "box",
+            "size": [
+              0.2,
+              0.04,
+              0.01
+            ],
+            "color": "#8a6a4a",
+            "pos": [
+              0.62,
+              0.15,
+              -0.204
+            ],
+            "attach": "bench",
+            "at": "line:1:0.25",
+            "pop": 0.25
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "TEK KAMERA",
+          "y": 380,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.2",
+          "until": "line:1:0.1"
+        },
+        {
+          "type": "big",
+          "text": "BULANIK",
+          "y": 380,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1:0.1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.1",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.35"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.1",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Tek kamera kuruyorsun; at geçiyor.",
+          "cap": "*Tek kamera* kuruyorsun; at geçiyor."
+        },
+        {
+          "tts": "Kare bulanık; bacaklar leke.",
+          "cap": "Kare *bulanık*; bacaklar *leke*."
+        }
+      ]
+    },
+    {
+      "id": "deklansor",
+      "mood": "tension",
+      "wind": 0.2,
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#0c0a08"
+          ],
+          [
+            700,
+            "#2e2418"
+          ],
+          [
+            1150,
+            "#7a6040"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          520,
+          "#ffc890",
+          0.45,
+          0.8
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#1a140c"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 600,
+          "y": 1240,
+          "h": 150,
+          "w": 300,
+          "color": "#1e160e",
+          "rim": "#ffc890"
+        },
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1240,
+          "h": 380,
+          "hat": "hat",
+          "coat": true,
+          "arm": "hold",
+          "color": "#14100a",
+          "rim": "#ffc890",
+          "d": 1
+        }
+      ],
+      "fx": [
+        "motes"
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "TEK AN",
+          "y": 460,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.4"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.4",
+          "dur": 0.3,
+          "amp": 8
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.4"
+        },
+        {
+          "type": "riser",
+          "at": "line:0:0.4",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.4",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ama asıl sorun başka: tek kamera, tek an.",
+          "cap": "Ama asıl sorun başka: *tek kamera, tek an.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "a single large wooden box camera with a brass lens standing alone on a wooden tripod beside an empty dusty dirt racetrack, low wooden fence, dry golden grass, warm late-afternoon light, medium shot from the side, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "oniki",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#05080e"
+          ],
+          [
+            1920,
+            "#10182a"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          560,
+          "#2a3a6a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffd8a0",
+          "fog": "#16141c",
+          "exposure": 0.95
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.5,
+            6.4
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.8,
+              3.45,
+              6.2
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "muybridge",
+            "x": 0.25,
+            "z": -2.3,
+            "yaw": 10,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.3",
+                "anim": "turn",
+                "to": 30,
+                "dur": 0.5
+              },
+              {
+                "at": "line:1:0.6",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "k0",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.12,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.04",
+            "pop": 0.2
+          },
+          {
+            "id": "t0",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              0.12,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.50",
+            "pop": 0.2
+          },
+          {
+            "id": "k1",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.27,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.07",
+            "pop": 0.2
+          },
+          {
+            "id": "t1",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              0.27,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.53",
+            "pop": 0.2
+          },
+          {
+            "id": "k2",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.42,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.10",
+            "pop": 0.2
+          },
+          {
+            "id": "t2",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              0.42,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.56",
+            "pop": 0.2
+          },
+          {
+            "id": "k3",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.57,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.13",
+            "pop": 0.2
+          },
+          {
+            "id": "t3",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              0.57,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.59",
+            "pop": 0.2
+          },
+          {
+            "id": "k4",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.72,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.16",
+            "pop": 0.2
+          },
+          {
+            "id": "t4",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              0.72,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.62",
+            "pop": 0.2
+          },
+          {
+            "id": "k5",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.87,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.19",
+            "pop": 0.2
+          },
+          {
+            "id": "t5",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              0.87,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.65",
+            "pop": 0.2
+          },
+          {
+            "id": "k6",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              1.02,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.22",
+            "pop": 0.2
+          },
+          {
+            "id": "t6",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              1.02,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.68",
+            "pop": 0.2
+          },
+          {
+            "id": "k7",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              1.17,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.2
+          },
+          {
+            "id": "t7",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              1.17,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.71",
+            "pop": 0.2
+          },
+          {
+            "id": "k8",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              1.32,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.28",
+            "pop": 0.2
+          },
+          {
+            "id": "t8",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              1.32,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.74",
+            "pop": 0.2
+          },
+          {
+            "id": "k9",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              1.47,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.31",
+            "pop": 0.2
+          },
+          {
+            "id": "t9",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              1.47,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.77",
+            "pop": 0.2
+          },
+          {
+            "id": "k10",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              1.62,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.34",
+            "pop": 0.2
+          },
+          {
+            "id": "t10",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              1.62,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.80",
+            "pop": 0.2
+          },
+          {
+            "id": "k11",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.1
+            ],
+            "color": "#2a2420",
+            "pos": [
+              1.77,
+              0,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:0:0.37",
+            "pop": 0.2
+          },
+          {
+            "id": "t11",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.36
+            ],
+            "color": "#e0d8c4",
+            "pos": [
+              1.77,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.83",
+            "pop": 0.2
+          },
+          {
+            "id": "f0",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              0.12,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.05",
+            "pop": 0.12
+          },
+          {
+            "id": "f1",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              0.27,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.05",
+            "pop": 0.12
+          },
+          {
+            "id": "f2",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              0.42,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.12",
+            "pop": 0.12
+          },
+          {
+            "id": "f3",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              0.57,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.20",
+            "pop": 0.12
+          },
+          {
+            "id": "f4",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              0.72,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.29",
+            "pop": 0.12
+          },
+          {
+            "id": "f5",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              0.87,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.38",
+            "pop": 0.12
+          },
+          {
+            "id": "f6",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              1.02,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.46",
+            "pop": 0.12
+          },
+          {
+            "id": "f7",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              1.17,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.55",
+            "pop": 0.12
+          },
+          {
+            "id": "f8",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              1.32,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.63",
+            "pop": 0.12
+          },
+          {
+            "id": "f9",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              1.47,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.72",
+            "pop": 0.12
+          },
+          {
+            "id": "f10",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              1.62,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.80",
+            "pop": 0.12
+          },
+          {
+            "id": "f11",
+            "shape": "sphere",
+            "size": [
+              0.045,
+              0.045,
+              0.045
+            ],
+            "color": "#fff2c0",
+            "glow": true,
+            "pos": [
+              1.77,
+              0.09,
+              -0.17
+            ],
+            "attach": "bench",
+            "at": "line:1:0.85",
+            "pop": 0.12
+          },
+          {
+            "id": "aon",
+            "shape": "box",
+            "size": [
+              0.02,
+              0.12,
+              0.08
+            ],
+            "color": "#3a2414",
+            "pos": [
+              0.3,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.85",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.05",
+                "until": "line:1:0.85",
+                "pos": [
+                  1.7,
+                  0.85,
+                  -0.5
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aar",
+            "shape": "box",
+            "size": [
+              0.02,
+              0.12,
+              0.08
+            ],
+            "color": "#3a2414",
+            "pos": [
+              0.1,
+              0,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.85",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.05",
+                "until": "line:1:0.85",
+                "pos": [
+                  1.5,
+                  0.85,
+                  -0.5
+                ]
+              }
+            ]
+          },
+          {
+            "id": "agov",
+            "shape": "box",
+            "size": [
+              0.3,
+              0.1,
+              0.09
+            ],
+            "color": "#7a4a26",
+            "pos": [
+              0.2,
+              0.12,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.85",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.05",
+                "until": "line:1:0.85",
+                "pos": [
+                  1.6,
+                  0.97,
+                  -0.5
+                ]
+              }
+            ]
+          },
+          {
+            "id": "abas",
+            "shape": "box",
+            "size": [
+              0.07,
+              0.15,
+              0.06
+            ],
+            "color": "#6a3e1e",
+            "pos": [
+              0.36,
+              0.19,
+              -0.5
+            ],
+            "attach": "bench",
+            "at": "line:0:0.85",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.05",
+                "until": "line:1:0.85",
+                "pos": [
+                  1.76,
+                  1.04,
+                  -0.5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "12 KAMERA",
+          "y": 380,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.3"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.3",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "swish",
+          "at": "line:1:0.05"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.85",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "On iki kamerayı tellere bağlıyorsun.",
+          "cap": "*On iki kamerayı* tellere bağlıyorsun."
+        },
+        {
+          "tts": "At geçtikçe teller kameraları tetikliyor.",
+          "cap": "At geçtikçe teller kameraları *tetikliyor*."
+        }
+      ]
+    },
+    {
+      "id": "kosu",
+      "mood": "drive",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#2a2a3a"
+          ],
+          [
+            700,
+            "#8a7a6a"
+          ],
+          [
+            1150,
+            "#f0d0a0"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          600,
+          "#fff0d0",
+          0.5,
+          0.8
+        ],
+        "far": {
+          "color": "#7a6a5a"
+        },
+        "mid": {
+          "color": "#5a4a3a"
+        },
+        "ground": {
+          "color": "#3a2a1a"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "horse",
+          "x": 200,
+          "y": 1240,
+          "h": 300,
+          "d": 1,
+          "motion": "gallop",
+          "speed": 140,
+          "color": "#1a0e08",
+          "rim": "#fff0d0"
+        },
+        {
+          "type": "person",
+          "x": 820,
+          "y": 1240,
+          "h": 250,
+          "hat": "hat",
+          "coat": true,
+          "color": "#1a120a",
+          "rim": "#fff0d0",
+          "d": -1
+        },
+        {
+          "type": "person",
+          "x": 900,
+          "y": 1240,
+          "h": 270,
+          "hat": "hat",
+          "coat": true,
+          "color": "#1a120a",
+          "rim": "#fff0d0",
+          "d": -1
+        }
+      ],
+      "fx": [
+        "dust"
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "HAZİRAN 1878 · PALO ALTO",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "SÜRPRİZ",
+          "y": 520,
+          "size": 150,
+          "color": "gold",
+          "at": "line:2:0.5"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "riser",
+          "at": "line:2:0.5",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:2:0.5",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kısrak Sallie Gardner koşuyor; gazeteciler izliyor.",
+          "cap": "Kısrak *Sallie Gardner* koşuyor; *gazeteciler* izliyor."
+        },
+        {
+          "tts": "Camları banyo ediyorsun.",
+          "cap": "Camları *banyo* ediyorsun."
+        },
+        {
+          "tts": "Ama ressamları bir sürpriz bekliyor.",
+          "cap": "Ama ressamları *bir sürpriz* bekliyor.",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "one chestnut mare galloping past a long whitewashed wooden shed and a tall sloping white backdrop wall along a dirt racetrack, a distant small rider in silhouette, a few distant spectators in dark coats seen from behind, {setting}, wide shot, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "camlar",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff0dc",
+          "fog": "#1e1812",
+          "exposure": 0.78
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.5,
+            6.4
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.8,
+              3.45,
+              6.2
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "muybridge",
+            "x": 0.05,
+            "z": -2.4,
+            "yaw": 20,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.4",
+                "anim": "turn",
+                "to": 35,
+                "dur": 0.5
+              },
+              {
+                "at": "line:1:0.25",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "c0",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.1,
+              0,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.05",
+            "pop": 0.2
+          },
+          {
+            "id": "s0",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.1,
+              0.012,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.05",
+            "pop": 0.2
+          },
+          {
+            "id": "c1",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.3,
+              0,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.10",
+            "pop": 0.2
+          },
+          {
+            "id": "s1",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.3,
+              0.012,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.10",
+            "pop": 0.2
+          },
+          {
+            "id": "c2",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.5,
+              0,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.15",
+            "pop": 0.2
+          },
+          {
+            "id": "s2",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.5,
+              0.012,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.15",
+            "pop": 0.2
+          },
+          {
+            "id": "c3",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.7,
+              0,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.20",
+            "pop": 0.2
+          },
+          {
+            "id": "s3",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.7,
+              0.012,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.20",
+            "pop": 0.2
+          },
+          {
+            "id": "c4",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.9,
+              0,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.2
+          },
+          {
+            "id": "s4",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.9,
+              0.012,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.25",
+            "pop": 0.2
+          },
+          {
+            "id": "c5",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              1.1,
+              0,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.30",
+            "pop": 0.2
+          },
+          {
+            "id": "s5",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              1.1,
+              0.012,
+              -0.62
+            ],
+            "attach": "bench",
+            "at": "line:0:0.30",
+            "pop": 0.2
+          },
+          {
+            "id": "c6",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.1,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.35",
+            "pop": 0.2
+          },
+          {
+            "id": "s6",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.1,
+              0.012,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.35",
+            "pop": 0.2
+          },
+          {
+            "id": "c7",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.3,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.40",
+            "pop": 0.2
+          },
+          {
+            "id": "s7",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.3,
+              0.012,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.40",
+            "pop": 0.2
+          },
+          {
+            "id": "c8",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.5,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.2
+          },
+          {
+            "id": "s8",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.5,
+              0.012,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.2
+          },
+          {
+            "id": "c9",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.7,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.50",
+            "pop": 0.2
+          },
+          {
+            "id": "s9",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.7,
+              0.012,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.50",
+            "pop": 0.2
+          },
+          {
+            "id": "c10",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              0.9,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.55",
+            "pop": 0.2
+          },
+          {
+            "id": "s10",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              0.9,
+              0.012,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.55",
+            "pop": 0.2
+          },
+          {
+            "id": "c11",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.012,
+              0.13
+            ],
+            "color": "#d8d4c8",
+            "pos": [
+              1.1,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.60",
+            "pop": 0.2
+          },
+          {
+            "id": "s11",
+            "shape": "box",
+            "size": [
+              0.08,
+              0.01,
+              0.03
+            ],
+            "color": "#2a2420",
+            "pos": [
+              1.1,
+              0.012,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:0:0.60",
+            "pop": 0.2
+          },
+          {
+            "id": "g1",
+            "shape": "box",
+            "size": [
+              0.21,
+              0.016,
+              0.016
+            ],
+            "color": "#ffc84a",
+            "pos": [
+              0.5,
+              0,
+              -0.2
+            ],
+            "attach": "bench",
+            "at": "line:1:0.1",
+            "pop": 0.25
+          },
+          {
+            "id": "g2",
+            "shape": "box",
+            "size": [
+              0.21,
+              0.016,
+              0.016
+            ],
+            "color": "#ffc84a",
+            "pos": [
+              0.5,
+              0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:1:0.1",
+            "pop": 0.25
+          },
+          {
+            "id": "g3",
+            "shape": "box",
+            "size": [
+              0.016,
+              0.016,
+              0.16
+            ],
+            "color": "#ffc84a",
+            "pos": [
+              0.605,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:1:0.1",
+            "pop": 0.25
+          },
+          {
+            "id": "g4",
+            "shape": "box",
+            "size": [
+              0.016,
+              0.016,
+              0.16
+            ],
+            "color": "#ffc84a",
+            "pos": [
+              0.395,
+              0,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:1:0.1",
+            "pop": 0.25
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "4 AYAK HAVADA",
+          "y": 390,
+          "size": 100,
+          "color": "gold",
+          "at": "line:1:0.1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.1",
+          "amount": 0.06
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1:0.1",
+          "dur": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "riser",
+          "at": "line:1:0.1",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.1",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "On iki kareyi masaya diziyorsun.",
+          "cap": "*On iki kareyi* masaya diziyorsun."
+        },
+        {
+          "tts": "Birinde dört ayak da havada!",
+          "cap": "Birinde *dört ayak da havada!*"
+        }
+      ]
+    },
+    {
+      "id": "fark",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#05080e"
+          ],
+          [
+            1920,
+            "#10182a"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          560,
+          "#2a3a6a",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "text": "RESİMLERDE",
+          "sub": "BACAKLAR İLERİ-GERİ AÇIK",
+          "x": 540,
+          "y": 440,
+          "size": 80,
+          "color": "grey",
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 960,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "line:2"
+        },
+        {
+          "type": "tag",
+          "text": "FOTOĞRAFTA",
+          "sub": "BACAKLAR KARNIN ALTINDA",
+          "x": 540,
+          "y": 700,
+          "size": 80,
+          "color": "gold",
+          "at": "line:2:0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "swish",
+          "at": "line:1"
+        },
+        {
+          "type": "impact",
+          "at": "line:2:0.1",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ama bacaklar, resimlerdeki gibi açık değil.",
+          "cap": "Ama bacaklar, resimlerdeki gibi *açık değil.*"
+        },
+        {
+          "tts": "Bunun gibi hikâyeler için takip et.",
+          "cap": "Bunun gibi hikâyeler için *takip et.*"
+        },
+        {
+          "tts": "Bacaklar, karnın altında toplanmış.",
+          "cap": "Bacaklar, *karnın altında* toplanmış."
+        }
+      ]
+    },
+    {
+      "id": "disk",
+      "mood": "wonder",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0604"
+          ],
+          [
+            900,
+            "#2e1a0c"
+          ],
+          [
+            1210,
+            "#4a2a14"
+          ],
+          [
+            1215,
+            "#140a04"
+          ],
+          [
+            1920,
+            "#080402"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          600,
+          "#ffb050",
+          0.7,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 360,
+          "y": 1215,
+          "h": 150,
+          "w": 360,
+          "color": "#20140a",
+          "rim": "#ffc070"
+        },
+        {
+          "type": "lamp",
+          "x": 360,
+          "y": 1065,
+          "h": 200
+        }
+      ],
+      "fx": [
+        "motes"
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "AT KOŞUYOR",
+          "y": 460,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1:0.4"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.4"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kareleri cam bir diske çiziyorsun.",
+          "cap": "Kareleri cam bir *diske* çiziyorsun."
+        },
+        {
+          "tts": "Işığı yakıyorsun; at perdede koşuyor.",
+          "cap": "Işığı yakıyorsun; at *perdede koşuyor*."
+        }
+      ],
+      "image": {
+        "prompt": "a round glass disc with small dark painted horse silhouettes around its edge, mounted upright on a brass and wooden projector, a bright beam of lamp light shining through it into a dark room, a white sheet glowing far away, warm light, close shot from the side, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "savanna_sunset",
+        "sky": [
+          [
+            -200,
+            "#1a1020"
+          ],
+          [
+            700,
+            "#6a3a3a"
+          ],
+          [
+            1150,
+            "#f0a870"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          560,
+          "#ffc890",
+          0.55,
+          0.6
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "MUYBRIDGE",
+          "sub": "1878 · KOŞAN AT",
+          "y": 520,
+          "size": 125,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.4",
+          "y": 780,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "O koşu, sinemaya giden yolu açtı.",
+          "cap": "O koşu, *sinemaya* giden yolu açtı.",
+          "style": "big"
+        },
+        {
+          "tts": "Artık sen de biliyorsun. Takip et.",
+          "cap": "Artık *sen de* biliyorsun. *Takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "one chestnut horse galloping alone across an open golden field at sunset, seen from the side at a distance, dust glowing in the low sun, low wooden fence, no rider, wide shot, no text, no labels, no numbers"
+      }
+    }
+  ]
+}

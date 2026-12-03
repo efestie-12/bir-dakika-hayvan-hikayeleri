@@ -3723,6 +3723,74 @@
     "images": 6
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "muybridge-kosan-at",
+   "date": "2026-12-03",
+   "slot": "manual",
+   "title": "Koşan atı herkes aynı çiziyordu… sonra 12 kamera geldi 🐎",
+   "category": "hayvan",
+   "hook": "yanlis-bilinen",
+   "subject": "Sallie Gardner ve Muybridge'in koşan at fotoğrafları, Palo Alto, 1878",
+   "hook_text": "\"Koşan bir atın fotoğrafını tek tıkla çekiyorsun.\" / \"Ama bu anı... herkes yanlış çiziyordu.\"",
+   "topic": "1870'lerde Leland Stanford'un 'dörtnala atın dört ayağı aynı anda havada mı?' sorusu için fotoğrafçı Eadweard Muybridge'in adım adım denemeleri: tek kamerayla bulanık kare, hızlı deklanşör; Haziran 1878'de Palo Alto'da 12 kamera ve atın geçişiyle tetiklenen tellerle kısrak Sallie Gardner'ın basın önünde fotoğraflanması, plakaların yaklaşık 20 dakikada banyo edilmesi; bir karede dört ayağın havada ama ressamların çizdiği gibi ileri-geri açık değil karnın altında toplanmış olması; görüntülerin dönen cam diske (zoopraksiskop) aktarılıp perdeye yansıtılması ve sinemaya giden yol. Stanford'un 25.000 dolarlık bahsi (tarihçilere göre uydurma), ilk denemenin yılı (1872/1873), çekimin günü (15/19 Haziran), enstantane süresi ve zoopraksiskop yılı (1879/1880) tartışmalı/çelişkili olduğu için kullanılmadı; Muybridge'in özel hayatı anlatılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman): yanlis-bilinen soğuk açılış (koşan atın fotoğrafını çekme eylemi 'ÇEK!' / bu anı herkes yanlış çiziyordu, görsel) → Stanford'un sorusu + Palo Alto 1870'ler chip (görsel) → 3D-1 workshop: tek kamera, oyuncak at geçiyor, bulanık plaka → ikinci-adım sorunu 'tek kamera, tek an' (görsel) → 3D-2 dungeon: 12 kamera + 12 tel, at geçtikçe flaşlar sırayla yanıyor → Haziran 1878 koşu, gazeteciler, ikinci kanca 'ressamları bir sürpriz bekliyor' (görsel) → 3D-3 workshop: 12 cam masada, biri altın çerçeve '4 AYAK HAVADA' → imza veri: karşılaştırmalı iki tag (RESİMLERDE açık / FOTOĞRAFTA karnın altında) + araya takip çağrısı → cam disk projektör, at perdede koşuyor (görsel) → kancaya dönüş: o koşu sinemanın yolunu açtı (görsel)",
+   "sources": [
+    "https://www.smithsonianmag.com/smithsonian-institution/how-19th-century-photographer-first-gif-galloping-horse-180970990/",
+    "https://stanfordmag.org/contents/the-man-who-stopped-time/",
+    "https://spectrum.ieee.org/june-1878-muybridge-photographs-a-galloping-horse-2650278575",
+    "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/moving-pictures"
+   ],
+   "style": {
+    "backdrops": [
+     "savanna_sunset",
+     "desert_sunset",
+     "plain_warm",
+     "station_dusk",
+     "plain_dark",
+     "mountain_dawn"
+    ],
+    "actors": [
+     "horse",
+     "person",
+     "rock",
+     "lamp"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "tag",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "dust",
+     "motes"
+    ],
+    "moods": [
+     "tension",
+     "calm",
+     "build",
+     "tension",
+     "drive",
+     "drive",
+     "build",
+     "data",
+     "wonder",
+     "resolve"
+    ],
+    "key": "Fm",
+    "voice": "ahmet",
+    "scenes": 10,
+    "opening_backdrop": "savanna_sunset",
+    "hook_overlay": [
+     "ÇEK!",
+     "YANLIŞ ÇİZİLDİ"
+    ],
+    "visual": "image",
+    "images": 6
+   },
+   "status": "hazırlandı"
   }
  ]
 }
