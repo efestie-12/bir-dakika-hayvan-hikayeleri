@@ -23,6 +23,9 @@ from history import CATEGORIES, HOOKS, load as load_history  # noqa: E402
 
 # Edge sinir ağı sesleri (ağ; hata olursa motor Piper fahrettin'e düşer) + Piper sesleri
 VOICES = ('karma', 'ahmet', 'emel', 'fahrettin', 'dfki', 'fettah')
+# İngilizce Edge sesleri: yalnız "lang": "en" hikâyelerde (Piper yedeği yok; bkz. engine/voice.py)
+EN_VOICES = ('guy', 'andrew', 'ryan', 'jenny')
+LANGS = ('tr', 'en')
 CAP_STYLES = ('cap', 'big')
 TITLE_MAX = 70
 TAGS_MAX_CHARS = 500
@@ -36,6 +39,8 @@ VISUAL_MODES = ('image', 'drawn')
 # Seslendirme: kısaltmalar (Piper harf harf ya da yanlış okur) ve uzun cümle sınırı (uyarı)
 RE_TTS_ABBR = re.compile(r'(?<![\wçğıöşüÇĞİÖŞÜ])(?:(?:km|cm|mm|kg|mph|sn|dk|vs)(?![\wçğıöşü.])'
                          r"|(?:vb|vd|ör|örn|yy|Dr|Prof|St|Mr|Mrs|Sn|Av|No|m|M\.Ö|M\.S)\.)")
+RE_TTS_ABBR_EN = re.compile(r'(?<![\w])(?:(?:km|cm|mm|kg|mph|ft|yd|lbs?|hrs?|mins?|secs?|approx)(?![\w.])'
+                            r'|(?:Mr|Mrs|Ms|Dr|Prof|St|No|vs|etc|Jr|Sr|Capt|Lt|Sgt|Gen|Col|Mt|e\.g|i\.e)\.)')
 TTS_SENT_WORDS = 20
 IMAGE_FREE_PRESETS = ('plain_dark', 'plain_warm', 'map_dark')
 
@@ -49,7 +54,17 @@ OVERLAY_REQ = {
 SEC_PER_CHAR, LINE_GAP, SCENE_GAP, FIXED, PAUSE = 0.058, 0.18, 0.2, 3.2, 0.5
 
 
+# İngilizce: ~2.5 kelime/sn (Edge, hız -%6) + cümle arası sabit boşluk (engine/tts.py EN_SENT_GAP)
+EN_WPS, EN_SENT_GAP = 2.5, 0.32
+
+
+def is_en(story):
+    return str(story.get('lang', '')).strip().lower() == 'en'
+
+
 def estimate_duration(story):
+    if is_en(story):
+        return estimate_duration_en(story)
     chars = lines = pauses = 0
     for sc in story.get('scenes', []):
         for ln in sc.get('lines', []):
@@ -58,6 +73,23 @@ def estimate_duration(story):
             lines += 1
             pauses += t.count('...')
     return chars * SEC_PER_CHAR + lines * LINE_GAP + len(story.get('scenes', [])) * SCENE_GAP + FIXED + pauses * PAUSE
+
+
+def en_words(t):
+    return len([w for w in re.split(r'\s+', str(t).replace('...', ' ')) if re.search(r'\w', w)])
+
+
+def estimate_duration_en(story):
+    wds = lines = pauses = gaps = 0
+    for sc in story.get('scenes', []):
+        for ln in sc.get('lines', []):
+            t = str(ln.get('tts', ''))
+            wds += en_words(t)
+            lines += 1
+            pauses += t.count('...')
+            gaps += max(0, len(re.findall(r'[.!?](?:\s|$)', t.replace('...', ' '))) - 1)
+    return (wds / EN_WPS + gaps * EN_SENT_GAP + lines * LINE_GAP + len(story.get('scenes', [])) * SCENE_GAP
+            + FIXED + pauses * PAUSE)
 
 
 def count_emoji(s):
@@ -201,6 +233,23 @@ _NUMW = r'(?:on|yirmi|otuz|kırk|elli|altmış|yetmiş|seksen|doksan|yüz|bin|ik
 # Tek başına "bir" sayılmaz ("bir gün" deyimi yanlış uyarı vermesin).
 RE_TITLE_MEASURE = re.compile(r'(?<!\w)(\d[\d.,]*|' + _NUMW + r'(?:\s+(?:bir|' + _NUMW[3:-1] + r'))*)\s+'
                               r'(gün|saat|yıl|hafta|dakika|saniye|kilometre|km|metre|mil|derece)(?!\w)')
+# İngilizce karşılıklar ("lang": "en")
+SEC_PER_CHAR_AT_EN = 0.07
+EN_MONTHS = ('january', 'february', 'april', 'june', 'july', 'august', 'september', 'october', 'november',
+             'december')   # "may"/"march" sıradan kelime olduğu için yok
+RE_YEAR_TTS_EN = re.compile(r'\b((sixteen|seventeen|eighteen|nineteen) (hundred|oh|ten|eleven|twelve|thirteen|'
+                            r'fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|'
+                            r'seventy|eighty|ninety)|two thousand)\b')
+RE_MONTH_EN = re.compile(r'\b(' + '|'.join(EN_MONTHS) + r')\b')
+_NUMW_EN = (r'(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|'
+            r'seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand)')
+RE_TITLE_MEASURE_EN = re.compile(r'(?<!\w)(\d[\d.,]*|' + _NUMW_EN + r'(?:[\s-]+' + _NUMW_EN + r')*)\s+'
+                                 r'(days?|hours?|years?|weeks?|minutes?|seconds?|miles?|km|kilomet(?:er|re)s?|'
+                                 r'met(?:er|re)s?|yards?|feet|degrees?)(?!\w)')
+BANNED_WORDS_EN = (r'\bshock', r"\byou won'?t believe", r'\bnobody knows', r'\bno one knows', r'\bbanned',
+                   r"can'?t explain", r'\bdeath', r'\bdied\b', r'\bdead\b', r'\bcorpse', r'\bmassacre')
+EN_DESC_NOTE = 'Visuals are illustrative'
+AI_DESC_LINE_EN = 'Images made with AI.'
 BANNED_WORDS = (r'\bşok\b', r'\binanamayacaksınız', r'\bkimse bilmiyor', r'\byasaklanan', r'açıklayamıyor',
                 r'\bölüm', r'\böldü', r'\bceset', r'\bkatliam')
 
@@ -213,8 +262,9 @@ def words(s):
     return [w for w in re.split(r'\s+', str(s).strip()) if re.search(r'\w', w)]
 
 
-def est_at(spec, lines):
-    """Zaman ifadesinin yaklaşık saniyesi (seslendirme yapılmadan, ~0,055 sn/karakter)."""
+def est_at(spec, lines, spc=None):
+    """Zaman ifadesinin yaklaşık saniyesi (seslendirme yapılmadan, ~0,055 sn/karakter; İngilizce ~0,07)."""
+    spc = SEC_PER_CHAR_AT if spc is None else spc
     if spec is None:
         return 0.0
     if isinstance(spec, (int, float)):
@@ -225,7 +275,7 @@ def est_at(spec, lines):
             n = min(int(p[1]), max(0, len(lines) - 1))
             fr = float(p[2]) if len(p) > 2 else 0.0
             ln = [len(str(l.get('tts', ''))) for l in lines]
-            return LEAD_IN + sum(c * SEC_PER_CHAR_AT + 0.18 for c in ln[:n]) + fr * (ln[n] if ln else 0) * SEC_PER_CHAR_AT
+            return LEAD_IN + sum(c * spc + 0.18 for c in ln[:n]) + fr * (ln[n] if ln else 0) * spc
         if p[0] == 'end':
             return 999.0
         return float(spec)
@@ -248,6 +298,13 @@ def domain_of(url):
 
 
 def check_format(r, story, scenes):
+    en = is_en(story)
+    spc = SEC_PER_CHAR_AT_EN if en else None
+    low_ = (lambda x: str(x).lower()) if en else trlower
+    rx_year, rx_month = (RE_YEAR_TTS_EN, RE_MONTH_EN) if en else (RE_YEAR_TTS, RE_MONTH)
+
+    def has_year_(tts, cap=''):
+        return bool(rx_year.search(low_(tts)) or RE_YEAR_CAP.search(str(cap)) or RE_YEAR_CAP.search(str(tts)))
     slug = story.get('slug', '')
     cat, hook, subj = story.get('category'), story.get('hook'), story.get('subject')
     # K1-K3: kategori, kanca kalıbı, özne
@@ -265,7 +322,7 @@ def check_format(r, story, scenes):
         l0 = s0.get('lines', []) or []
         # K4-K5: açılışta iri ekran yazısı
         bigs = [o for o in s0.get('overlays', []) or [] if o.get('type') == 'big']
-        if not any(est_at(o.get('at'), l0) <= 1.0 for o in bigs):
+        if not any(est_at(o.get('at'), l0, spc) <= 1.0 for o in bigs):
             r.ne('İlk sahnede 0. saniyede iri ekran yazısı yok. {"type":"big","at":0,…} ekleyin (CLAUDE.md §5).')
         for o in bigs:
             txt = str(o.get('text', ''))
@@ -283,7 +340,7 @@ def check_format(r, story, scenes):
             # K10: tarihle başlayan açılış
             head_t = ' '.join(words(t0)[:4])
             head_c = ' '.join(words(l0[0].get('cap', t0))[:4])
-            if RE_YEAR_TTS.search(trlower(head_t)) or RE_MONTH.search(trlower(head_t)) or RE_YEAR_CAP.search(head_c):
+            if rx_year.search(low_(head_t)) or rx_month.search(low_(head_t)) or RE_YEAR_CAP.search(head_c):
                 r.w('İlk cümle tarihle başlıyor. Tarih/yer 2. sahnede chip overlay\'inde olsun.')
         if len(l0) != 2:
             r.w(f'İlk sahne 2 satır olmalı: kurulum + kırılma (şu an {len(l0)}).')
@@ -294,10 +351,10 @@ def check_format(r, story, scenes):
         for si in range(min(2, len(scenes))):
             for li, ln in enumerate(scenes[si].get('lines', []) or []):
                 for sent in re.split(r'(?<=[.!?…])\s+', str(ln.get('tts', '')).strip()):
-                    if sent and len(words(sent)) <= 6 and (has_year(sent) or RE_MONTH.search(trlower(sent))):
+                    if sent and len(words(sent)) <= 6 and (has_year_(sent) or rx_month.search(low_(sent))):
                         r.w(f'sahne[{si}].lines[{li}]: yalnız tarih/yer söyleyen cümle ("{sent}"). Silin; bilgiyi chip\'e taşıyın.')
         # K12-K14: ses vurgusu, kırılma vurgusu, hareket
-        if not any(est_at(e.get('at'), l0) <= 3.0 for e in s0.get('sfx', []) or []):
+        if not any(est_at(e.get('at'), l0, spc) <= 3.0 for e in s0.get('sfx', []) or []):
             r.w('İlk 3 saniyede sfx yok. {"type":"impact","at":0.05,"gain":0.5} ekleyin.')
         if not (s0.get('flash') or s0.get('punch')):
             r.w('İlk sahnede kırılma vurgusu (flash/punch at "line:1") yok.')
@@ -312,7 +369,9 @@ def check_format(r, story, scenes):
         s0_text = ''
 
     # K15-K17: kaynaklar
-    if 'Kaynaklar:' not in desc:
+    if en and 'Sources:' not in desc:
+        r.ne('Açıklamada "Sources:" başlığı yok (İngilizce hikâye).')
+    elif not en and 'Kaynaklar:' not in desc:
         r.ne('Açıklamada "Kaynaklar:" başlığı yok.')
     doms = []
     for u in re.findall(r'https?://[^\s)>\]]+', desc):
@@ -332,6 +391,12 @@ def check_format(r, story, scenes):
         for o in sc.get('overlays', []) or []:
             if o.get('type') != 'outro':
                 continue
+            if en:   # İngilizce kanal: cta/footer serbest (varsayılanlar Türkçe)
+                if not o.get('cta') or not o.get('footer'):
+                    r.w(f'sahne[{si}]: İngilizce hikâyede outro.cta ve outro.footer yazın (motor varsayılanları Türkçe).')
+                if isinstance(o.get('y'), (int, float)) and o['y'] > 1600:
+                    r.w('outro.y Shorts arayüzünün altında kalır (y ≤ 1600 olmalı).')
+                continue
             cta = o.get('cta')
             if cta and 'hayvan' in trlower(cta):
                 r.ne('outro.cta eski metni içeriyor. "cta"/"footer" alanlarını silin; motor varsayılanı kullanılır.')
@@ -346,23 +411,26 @@ def check_format(r, story, scenes):
     # K20-K22: başlık ve etiketler
     if len(title) > 60:
         r.w(f'Başlık 60 karakteri aşıyor ({len(title)}); akışta kesilebilir.')
-    m = RE_TITLE_MEASURE.search(trlower(title))
+    m = (RE_TITLE_MEASURE_EN.search(title.lower()) if en else RE_TITLE_MEASURE.search(trlower(title)))
     if m:
         r.w(f'Başlıkta sayı+birim var ("{m.group(0)}"): rekor/sonuç başlıkta verilmesin, merak boşluğu bırakın (CLAUDE.md §7).')
     # orta video takip çağrısı (ilk ve son sahne hariç; CLAUDE.md §6)
     if len(scenes) >= 3:
         mid = scenes[1:-1]
-        if not any('takip' in trlower(l.get('tts', '')) for sc in mid for l in sc.get('lines', []) or []) and \
-           not any('takip' in trlower(o.get('text', '')) for sc in mid for o in sc.get('overlays', []) or []):
+        kw = 'follow' if en else 'takip'
+        if not any(kw in low_(l.get('tts', '')) for sc in mid for l in sc.get('lines', []) or []) and \
+           not any(kw in low_(o.get('text', '')) for sc in mid for o in sc.get('overlays', []) or []):
             r.w('Orta sahnelerde takip çağrısı yok: videonun %60-75\'i civarında kısa bir "…takip et." satırı ve '
                 '"TAKİP ET" big/tag yazısı ekleyin (CLAUDE.md §6).')
     for where, txt in (('Başlıkta', title), ('Kancada', s0_text)):
-        low = trlower(txt)
-        for pat in BANNED_WORDS:
+        low = low_(txt)
+        for pat in (BANNED_WORDS_EN if en else BANNED_WORDS):
             m = re.search(pat, low)
             if m:
                 r.w(f'{where} kaçınılacak ifade: "{m.group(0)}".')
     tags = story.get('tags', []) if isinstance(story.get('tags'), list) else []
+    if en:   # İngilizce kanal ayrı: Türkçe history.json çeşitlilik kontrolleri uygulanmaz
+        return
     if cat in CATEGORIES and cat != 'hayvan' and any(trlower(t).replace('â', 'a') == 'hayvan hikayeleri' for t in tags):
         r.w('Etiketlerde "hayvan hikayeleri" var ama kategori hayvan değil.')
 
@@ -498,6 +566,13 @@ def check_images(r, story, scenes):
                     r.ne(f'sahne[{i}]: tag.follow görselli sahnede çalışmaz (aktör çizilmiyor).')
     # K33
     desc = story.get('description', '') or ''
+    if is_en(story):
+        if AI_DESC_LINE_EN not in desc:
+            r.ne(f'AI-image story: description must contain "{AI_DESC_LINE_EN}".')
+        outros = [o for sc in scenes for o in sc.get('overlays', []) or [] if o.get('type') == 'outro']
+        if outros and not any(re.search(r'\bAI\b', str(o.get('footer', ''))) for o in outros):
+            r.ne('AI-image story: outro.footer must mention AI (e.g. "… · Images made with AI").')
+        return
     if AI_DESC_LINE not in desc:
         r.ne(f'Yapay zekâ görselli videoda açıklamaya "{AI_DESC_LINE}" satırı zorunlu.')
     outros = [o for sc in scenes for o in sc.get('overlays', []) or [] if o.get('type') == 'outro']
@@ -678,7 +753,16 @@ def validate(path):
     folder = os.path.basename(os.path.dirname(os.path.abspath(path)))
     if slug and folder != slug:
         r.e(f'slug ("{slug}") klasör adıyla ("{folder}") aynı olmalı.')
-    if story.get('voice', 'karma') not in VOICES:
+    en = is_en(story)
+    if story.get('lang', 'tr') not in LANGS:
+        r.e(f'Bilinmeyen dil "{story.get("lang")}". Geçerli: {", ".join(LANGS)}')
+    if en:
+        if story.get('voice') not in EN_VOICES:
+            r.e(f'İngilizce hikâyede ("lang": "en") "voice" İngilizce Edge sesi olmalı: {", ".join(EN_VOICES)} '
+                f'(şu an "{story.get("voice")}"). Piper/karma İngilizceyi bozar.')
+    elif story.get('voice') in EN_VOICES:
+        r.e(f'İngilizce ses "{story.get("voice")}" yalnız "lang": "en" hikâyede kullanılabilir.')
+    elif story.get('voice', 'karma') not in VOICES:
         r.e(f'Bilinmeyen ses "{story.get("voice")}". Geçerli: {", ".join(VOICES)}')
     if story.get('key', 'Dm') not in ROOTS:
         r.w(f'Bilinmeyen müzik tonu "{story.get("key")}", Dm kullanılacak. Geçerli: {", ".join(ROOTS)}')
@@ -697,7 +781,10 @@ def validate(path):
 
     # ---- açıklama
     desc = story.get('description', '') or ''
-    if 'temsilidir' not in desc:
+    if en:
+        if EN_DESC_NOTE not in desc:
+            r.e('Description must contain "Visuals are illustrative; the story is true."')
+    elif 'temsilidir' not in desc:
         r.e('Açıklamada "Görseller temsilidir, anlatılan olay gerçektir." notu bulunmalı.')
     if '#shorts' not in desc.lower():
         r.w('Açıklamada #shorts etiketi yok.')
@@ -749,7 +836,7 @@ def validate(path):
             sym = sorted(set(re.findall(r'[%&+/=#@°$€£]', tts)))
             if sym:
                 r.w(f'{lw}: tts içinde sembol var ({" ".join(sym)}). Yazıyla yazın ("yüzde", "ve", "derece"…).')
-            abbr = sorted(set(m.group(0) for m in RE_TTS_ABBR.finditer(tts)))
+            abbr = sorted(set(m.group(0) for m in (RE_TTS_ABBR_EN if en else RE_TTS_ABBR).finditer(tts)))
             if abbr:
                 r.w(f'{lw}: tts içinde kısaltma var ({", ".join(abbr)}). Açık yazın ("kilometre", "örneğin", "ve benzeri"…).')
             for sent in re.split(r'(?<=[.!?…])\s+|\.\.\.', tts):

@@ -19,6 +19,14 @@ Optional tuning via env vars (unset = current behaviour, nothing changes):
   BD_TTS_PAUSE    silence for "..." in seconds (default 0.5; Piper and Edge)
   BD_EDGE_RATE    Edge speaking rate (default "+0%")
   BD_EDGE_TIMEOUT Edge per-request timeout in seconds (default 30)
+
+English (Edge only; guy / andrew / ryan / jenny, or a story with "lang": "en"):
+  No Turkish respelling: pronunciations.json is NOT applied (it holds Turkish spellings such as
+  "Wilson" -> "Vilsin"); only the story's own "pron" dict is. normalize_text() is language-neutral and stays.
+  Each sentence is its own request; clips are joined with a fixed silence so sentence breaks are clear,
+  and the trim keeps quiet final consonants (s, t, k). "..." works as in Turkish.
+  BD_EDGE_RATE_EN    English speaking rate (default "-6%"; BD_EDGE_RATE does not apply to English)
+  BD_EN_SENT_GAP     silence between English sentences in seconds (default 0.32)
 """
 import asyncio, hashlib, json, os, re, subprocess, time
 import numpy as np
@@ -179,8 +187,19 @@ class TrVoice:
 
 
 # ------------------------------------------------------------------ Edge neural voices (network)
-EDGE_VOICES = {'ahmet': 'tr-TR-AhmetNeural', 'emel': 'tr-TR-EmelNeural'}
+EDGE_VOICES = {'ahmet': 'tr-TR-AhmetNeural', 'emel': 'tr-TR-EmelNeural',
+               # English (Edge read-aloud catalogue names)
+               'guy': 'en-US-GuyNeural', 'andrew': 'en-US-AndrewNeural',
+               'ryan': 'en-GB-RyanNeural', 'jenny': 'en-US-JennyNeural'}
+EN_VOICES = ('guy', 'andrew', 'ryan', 'jenny')
 EDGE_SR = 24000
+EN_RATE = '-6%'          # slightly slow: clear consonants, no swallowed syllables
+EN_SENT_GAP = 0.32
+
+
+def voice_lang(key):
+    """'en' for an English Edge voice key, else 'tr'."""
+    return 'en' if key in EN_VOICES else 'tr'
 
 
 class EdgeTTSError(RuntimeError):
@@ -199,8 +218,8 @@ def _decode_mp3(data, sr=EDGE_SR):
     return a
 
 
-def _trim(a, sr, pre=0.03, post=0.08):
-    thr = 0.02 * np.abs(a).max()
+def _trim(a, sr, pre=0.03, post=0.08, thr_frac=0.02):
+    thr = thr_frac * np.abs(a).max()
     idx = np.where(np.abs(a) > thr)[0]
     if idx.size == 0:
         return a
@@ -210,17 +229,29 @@ def _trim(a, sr, pre=0.03, post=0.08):
 class EdgeVoice:
     """Edge neural voice with the same interface as TrVoice (sr, prepare, synth)."""
     attempts, backoff = 3, (1.0, 3.0)
+    # English has no Piper fallback, so it retries longer before giving up
+    attempts_en, backoff_en = 6, (1.0, 3.0, 6.0, 10.0, 15.0)
+    # English trim: lower threshold + longer tail so soft final consonants are not cut
+    TRIM_EN = dict(pre=0.04, post=0.15, thr_frac=0.008)
 
     def __init__(self, voice='emel', pron=None, cache_dir=None, rate=None):
         import edge_tts   # raises ImportError if the package is missing -> caller falls back to Piper
         self._edge = edge_tts
         self.name = voice
         self.voice = EDGE_VOICES[voice]
-        self.rate = rate or os.environ.get('BD_EDGE_RATE', '').strip() or '+0%'
+        self.lang = voice_lang(voice)
+        self.en = self.lang == 'en'
+        if self.en:
+            self.rate = rate or os.environ.get('BD_EDGE_RATE_EN', '').strip() or EN_RATE
+            self.attempts, self.backoff = self.attempts_en, self.backoff_en
+            self.sent_gap = _env_float('BD_EN_SENT_GAP', EN_SENT_GAP)
+        else:
+            self.rate = rate or os.environ.get('BD_EDGE_RATE', '').strip() or '+0%'
         self.timeout = _env_float('BD_EDGE_TIMEOUT', 30.0)
         self.sr = EDGE_SR
         self.pause = _env_float('BD_TTS_PAUSE', 0.5)
-        self.pron = load_pron(pron)
+        # Turkish respellings (pronunciations.json) would wreck English words: English uses story "pron" only
+        self.pron = dict(pron or {}) if self.en else load_pron(pron)
         self.pron_rx = pron_regex(self.pron)
         self.cache_dir = cache_dir
         self.requests = self.cache_hits = 0
@@ -279,11 +310,29 @@ class EdgeVoice:
         parts = [p.strip() for p in text.split('...') if p.strip(' ,;')]
         if not parts:
             raise EdgeTTSError('bos metin')
+        if self.en:
+            return self._synth_en(parts, pause)
         audio = []
         for pi, part in enumerate(parts):
             last = pi == len(parts) - 1
             a = _trim(self._clip(part if last else part + '...'), self.sr)
             audio.append(a)
             if not last:
+                audio.append(np.zeros(int(pause * self.sr), np.float32))
+        return np.concatenate(audio).astype(np.float32)
+
+    def _synth_en(self, parts, pause):
+        """English: one request per sentence, joined by sent_gap; "..." parts joined by pause."""
+        audio = []
+        for pi, part in enumerate(parts):
+            last_part = pi == len(parts) - 1
+            sents = [x.strip() for x in re.split(r'(?<=[.!?])\s+', part) if x.strip(' ,;')]
+            for si, sent in enumerate(sents):
+                last_sent = si == len(sents) - 1
+                req = sent + '...' if (last_sent and not last_part) else sent
+                audio.append(_trim(self._clip(req), self.sr, **self.TRIM_EN))
+                if not last_sent:
+                    audio.append(np.zeros(int(self.sent_gap * self.sr), np.float32))
+            if not last_part:
                 audio.append(np.zeros(int(pause * self.sr), np.float32))
         return np.concatenate(audio).astype(np.float32)

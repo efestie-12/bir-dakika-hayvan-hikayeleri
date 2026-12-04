@@ -53,6 +53,10 @@ def main(argv=None):
     if a.no_images:
         os.environ['BD_IMAGES'] = '0'
 
+    from .voice import dryrun_enabled
+    if dryrun_enabled() and not a.stills:
+        sys.exit('BD_TTS_DRYRUN=1 yalniz --stills ile kullanilabilir (sessiz video uretilmez).')
+
     story = json.load(open(a.story, encoding='utf-8'))
     slug = os.path.splitext(os.path.basename(os.path.dirname(os.path.abspath(a.story))))[0]
     work = a.work or os.path.join('work', slug)

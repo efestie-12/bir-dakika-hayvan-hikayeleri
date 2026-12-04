@@ -1,0 +1,1956 @@
+{
+  "slug": "penalty-mccrum-en",
+  "lang": "en",
+  "category": "tarih",
+  "hook": "ters-sonuc",
+  "subject": "Birth of the penalty kick, William McCrum, Ireland and Britain, 1890-1902",
+  "voice": "guy",
+  "key": "Am",
+  "visual": "image",
+  "image_style": {
+    "seed": 18912,
+    "subject": "a Victorian-era association football match on a muddy grass pitch, players in plain long-sleeved wool jerseys without numbers or badges and knee-length shorts",
+    "setting": "early 1890s, British Isles, overcast late afternoon, no modern objects"
+  },
+  "youtube_title": "He stopped a goal with his hand… and the rules looked away ⚽",
+  "description": "Back then, a defender could stop a sure goal with his hand and almost get away with it. An Irish goalkeeper had an idea to change that, and at first people laughed.\n\nWhat punishment would you give for a deliberate foul in front of goal?\n\nVisuals are illustrative; the story is true.\nImages made with AI.\n\nSources:\n- https://www.rte.ie/sport/world-cup-2022/2022/1117/1327533-irish-origins-of-world-cup-penalty-drama\n- https://mg.co.za/2004-07-29-penalty-pain-my-great-grandfather-is-to-blame/\n- https://www.newsletter.co.uk/news/people/ulsterman-to-blame-for-englands-penalty-woes-3304418\n- https://www.skysports.com/football/news/11096/7869475/football-innovations\n- https://en.wikipedia.org/wiki/William_McCrum\n\n#shorts #truestory #football #footballhistory #penaltykick",
+  "tags": [
+    "penalty kick",
+    "history of the penalty",
+    "William McCrum",
+    "football rules",
+    "football history",
+    "1891",
+    "Ireland",
+    "Milford",
+    "goalkeeper",
+    "true story",
+    "amazing but true",
+    "shorts",
+    "history"
+  ],
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.5,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#2a3040"
+          ],
+          [
+            700,
+            "#6a7080"
+          ],
+          [
+            1150,
+            "#a8aab0"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          560,
+          "#d8dce4",
+          0.45,
+          0.8
+        ],
+        "far": {
+          "color": "#4a5060"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#2a3a24"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 640,
+          "y": 1235,
+          "h": 230,
+          "w": 20,
+          "color": "#e8e4d8"
+        },
+        {
+          "type": "rock",
+          "x": 880,
+          "y": 1235,
+          "h": 230,
+          "w": 20,
+          "color": "#e8e4d8"
+        },
+        {
+          "type": "rock",
+          "x": 760,
+          "y": 1015,
+          "h": 18,
+          "w": 260,
+          "color": "#e8e4d8"
+        },
+        {
+          "type": "person",
+          "x": 740,
+          "y": 1235,
+          "h": 300,
+          "arm": "wave",
+          "color": "#1c2430",
+          "rim": "#f0f0f0"
+        },
+        {
+          "type": "person",
+          "x": 260,
+          "y": 1235,
+          "h": 320,
+          "arm": "point",
+          "color": "#1c2430",
+          "rim": "#f0f0f0",
+          "motion": "walk",
+          "speed": 30
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "HANDBALL!",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "NO PUNISHMENT?",
+          "y": 550,
+          "size": 100,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.55",
+          "dur": 0.4,
+          "amp": 10
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "A defender stops a sure goal with his hand.",
+          "cap": "A defender stops a sure goal *with his hand.*"
+        },
+        {
+          "tts": "And the punishment... almost nothing.",
+          "cap": "And the punishment... *almost nothing.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, a defender in a dark wool jersey seen from behind leaping on the goal line and knocking the ball away with his hand, the goalkeeper beaten, mud flying, {setting}, dynamic medium wide shot from behind the goal, no net"
+      }
+    },
+    {
+      "id": "mac",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#1c2028"
+          ],
+          [
+            800,
+            "#4a5058"
+          ],
+          [
+            1150,
+            "#80848a"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          520,
+          "#c8ccd4",
+          0.4,
+          0.8
+        ],
+        "ground": {
+          "color": "#22301c"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 360,
+          "y": 1240,
+          "h": 260,
+          "hat": "cap",
+          "color": "#1c2430",
+          "rim": "#e0e4ea"
+        },
+        {
+          "type": "person",
+          "x": 470,
+          "y": 1240,
+          "h": 280,
+          "color": "#1c2430",
+          "rim": "#e0e4ea"
+        },
+        {
+          "type": "person",
+          "x": 580,
+          "y": 1240,
+          "h": 270,
+          "hat": "cap",
+          "color": "#1c2430",
+          "rim": "#e0e4ea"
+        },
+        {
+          "type": "person",
+          "x": 690,
+          "y": 1240,
+          "h": 285,
+          "color": "#1c2430",
+          "rim": "#e0e4ea"
+        },
+        {
+          "type": "person",
+          "x": 800,
+          "y": 1240,
+          "h": 265,
+          "hat": "cap",
+          "color": "#1c2430",
+          "rim": "#e0e4ea"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "FEB 1891 · ENGLAND · CUP MATCH",
+          "y": 300
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1:0.75",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Only a free kick.",
+          "cap": "Only a *free kick.*"
+        },
+        {
+          "tts": "Players block the line. No goal.",
+          "cap": "Players block the *line.* *No goal.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, a row of defenders standing shoulder to shoulder along the goal line as a human wall in front of the goal, seen from behind the free kick taker, a referee in a dark coat at the side, {setting}, wide shot at eye level, no net"
+      }
+    },
+    {
+      "id": "once",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06080c"
+          ],
+          [
+            1920,
+            "#141c18"
+          ]
+        ],
+        "glow": [
+          540,
+          720,
+          520,
+          "#2a4a34",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SOMEONE SAW IT",
+          "y": 440,
+          "size": 100,
+          "color": "white",
+          "at": 0.1,
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "THEY LAUGHED",
+          "y": 440,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "But someone saw this coming.",
+          "cap": "But someone saw this *coming.*"
+        },
+        {
+          "tts": "And they laughed at him.",
+          "cap": "And they *laughed at him.*",
+          "style": "big"
+        }
+      ]
+    },
+    {
+      "id": "kaleci",
+      "mood": "calm",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#3a4a5a"
+          ],
+          [
+            700,
+            "#8a9aa4"
+          ],
+          [
+            1150,
+            "#c8d0c8"
+          ]
+        ],
+        "glow": [
+          540,
+          950,
+          560,
+          "#eef0e0",
+          0.4,
+          0.8
+        ],
+        "far": {
+          "color": "#5a6a64"
+        },
+        "mid": {
+          "type": "spruce",
+          "color": "#2a3a2a"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#34482c"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 420,
+          "y": 1240,
+          "h": 230,
+          "w": 18,
+          "color": "#ece8dc"
+        },
+        {
+          "type": "rock",
+          "x": 700,
+          "y": 1240,
+          "h": 230,
+          "w": 18,
+          "color": "#ece8dc"
+        },
+        {
+          "type": "rock",
+          "x": 560,
+          "y": 1022,
+          "h": 16,
+          "w": 298,
+          "color": "#ece8dc"
+        },
+        {
+          "type": "person",
+          "x": 560,
+          "y": 1240,
+          "h": 300,
+          "hat": "cap",
+          "arm": "pocket",
+          "color": "#1c2430",
+          "rim": "#f4f4ea"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1890 · MILFORD, IRELAND",
+          "y": 300
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You're William McCrum, an Irish goalkeeper.",
+          "cap": "You're *William McCrum*, an Irish *goalkeeper.*"
+        },
+        {
+          "tts": "Deliberate fouls drive you mad.",
+          "cap": "*Deliberate fouls* drive you mad."
+        }
+      ],
+      "image": {
+        "prompt": "a goalkeeper seen from behind in a long-sleeved dark wool jersey and a flat cap, standing alone between two bare white wooden goalposts on a rough village grass pitch, green hills and a stone mill in the distance, {setting}, wide shot, no net, no crowd"
+      }
+    },
+    {
+      "id": "cizgi",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0c08"
+          ],
+          [
+            900,
+            "#1c2414"
+          ],
+          [
+            1210,
+            "#26301a"
+          ],
+          [
+            1215,
+            "#0c1008"
+          ],
+          [
+            1920,
+            "#070905"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#bfe0a0",
+          0.5,
+          1.0
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1215,
+          "h": 150,
+          "w": 560,
+          "color": "#1e2a16"
+        },
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1065,
+          "h": 20,
+          "w": 520,
+          "color": "#3e6a32"
+        },
+        {
+          "type": "person",
+          "x": 250,
+          "y": 1215,
+          "h": 420,
+          "arm": "point",
+          "rim": "#d8f0c0"
+        },
+        {
+          "type": "lamp",
+          "x": 940,
+          "y": 1068,
+          "h": 230
+        }
+      ],
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#d8e4c8",
+          "fog": "#1e2226",
+          "exposure": 0.78
+        },
+        "camera": {
+          "pos": [
+            0.55,
+            3.6,
+            4.4
+          ],
+          "look": [
+            0.665,
+            1.0,
+            -0.6
+          ],
+          "fov": 32,
+          "to": {
+            "pos": [
+              0.65,
+              3.45,
+              4.1
+            ],
+            "look": [
+              0.665,
+              1.0,
+              -0.6
+            ],
+            "fov": 32,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "kaleci",
+            "x": -1.6,
+            "z": -2.3,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  -0.05,
+                  -2.3
+                ],
+                "dur": 1.1
+              },
+              {
+                "at": 1.05,
+                "anim": "turn",
+                "to": 15,
+                "dur": 0.4
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "saha",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.03,
+              0.76
+            ],
+            "color": "#214a20",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0,
+              -0.45
+            ]
+          },
+          {
+            "id": "kcizgi",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.01,
+              0.012
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.79
+            ]
+          },
+          {
+            "id": "direk_s",
+            "shape": "cylinder",
+            "size": [
+              0.016,
+              0.09,
+              0.016
+            ],
+            "color": "#f4f0e4",
+            "attach": "bench",
+            "pos": [
+              0.535,
+              0.03,
+              -0.79
+            ],
+            "seg": 12
+          },
+          {
+            "id": "direk_d",
+            "shape": "cylinder",
+            "size": [
+              0.016,
+              0.09,
+              0.016
+            ],
+            "color": "#f4f0e4",
+            "attach": "bench",
+            "pos": [
+              0.795,
+              0.03,
+              -0.79
+            ],
+            "seg": 12
+          },
+          {
+            "id": "ust",
+            "shape": "box",
+            "size": [
+              0.276,
+              0.016,
+              0.016
+            ],
+            "color": "#f4f0e4",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.12,
+              -0.79
+            ]
+          },
+          {
+            "id": "c12",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.01,
+              0.012
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.49
+            ],
+            "at": "line:0:0.55",
+            "pop": 0.4
+          },
+          {
+            "id": "top",
+            "shape": "sphere",
+            "size": [
+              0.04,
+              0.04,
+              0.04
+            ],
+            "color": "#e8dcc0",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.49
+            ],
+            "at": "line:1:0.35",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:1:0.75",
+                "pos": [
+                  0.735,
+                  1.0,
+                  -0.82
+                ],
+                "dur": 0.35
+              }
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "12 YARDS",
+          "x": 650,
+          "y": 560,
+          "size": 120,
+          "color": "gold",
+          "at": "line:0:0.55",
+          "until": "line:1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.55"
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.35"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.85",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You draw a line near the goal.",
+          "cap": "You draw a *line* near the goal."
+        },
+        {
+          "tts": "Foul on purpose here... one kick at goal.",
+          "cap": "Foul on purpose here... *one kick at goal.*"
+        }
+      ]
+    },
+    {
+      "id": "alay",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#2a1c10"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          560,
+          "#c89a5a",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "THE IRISHMAN'S",
+          "y": 420,
+          "size": 100,
+          "color": "white",
+          "at": "line:0:0.45",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "MOTION!",
+          "y": 590,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.7",
+          "until": "line:1"
+        },
+        {
+          "type": "counter",
+          "to": 12,
+          "unit": "MONTHS",
+          "label": "PUT OFF",
+          "y": 560,
+          "size": 170,
+          "color": "gold",
+          "dur": 1.0,
+          "at": "line:1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.45"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.7",
+          "gain": 0.6
+        },
+        {
+          "type": "tom",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Papers mock it: the Irishman's motion!",
+          "cap": "Papers mock it: *\"The Irishman's motion!\"*"
+        },
+        {
+          "tts": "It's put off for a year.",
+          "cap": "It's put off *for a year.*"
+        }
+      ]
+    },
+    {
+      "id": "kural",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0c08"
+          ],
+          [
+            900,
+            "#1c2414"
+          ],
+          [
+            1210,
+            "#26301a"
+          ],
+          [
+            1215,
+            "#0c1008"
+          ],
+          [
+            1920,
+            "#070905"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#a8d8ff",
+          0.5,
+          1.0
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1215,
+          "h": 150,
+          "w": 560,
+          "color": "#1e2a16"
+        },
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1065,
+          "h": 20,
+          "w": 520,
+          "color": "#3e6a32"
+        },
+        {
+          "type": "person",
+          "x": 250,
+          "y": 1215,
+          "h": 420,
+          "arm": "point",
+          "rim": "#d8f0c0"
+        },
+        {
+          "type": "lamp",
+          "x": 940,
+          "y": 1068,
+          "h": 230
+        }
+      ],
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#d8e4c8",
+          "fog": "#1e2226",
+          "exposure": 0.78
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.6,
+            4.4
+          ],
+          "look": [
+            0.665,
+            1.0,
+            -0.6
+          ],
+          "fov": 32,
+          "to": {
+            "pos": [
+              0.9,
+              3.45,
+              4.1
+            ],
+            "look": [
+              0.665,
+              1.0,
+              -0.6
+            ],
+            "fov": 32,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "kaleci",
+            "x": 1.45,
+            "z": -2.3,
+            "yaw": -25,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:1",
+                "anim": "wave",
+                "dur": 1.2
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "saha",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.03,
+              0.76
+            ],
+            "color": "#214a20",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0,
+              -0.45
+            ]
+          },
+          {
+            "id": "kcizgi",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.01,
+              0.012
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.79
+            ]
+          },
+          {
+            "id": "direk_s",
+            "shape": "cylinder",
+            "size": [
+              0.016,
+              0.09,
+              0.016
+            ],
+            "color": "#f4f0e4",
+            "attach": "bench",
+            "pos": [
+              0.535,
+              0.03,
+              -0.79
+            ],
+            "seg": 12
+          },
+          {
+            "id": "direk_d",
+            "shape": "cylinder",
+            "size": [
+              0.016,
+              0.09,
+              0.016
+            ],
+            "color": "#f4f0e4",
+            "attach": "bench",
+            "pos": [
+              0.795,
+              0.03,
+              -0.79
+            ],
+            "seg": 12
+          },
+          {
+            "id": "ust",
+            "shape": "box",
+            "size": [
+              0.276,
+              0.016,
+              0.016
+            ],
+            "color": "#f4f0e4",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.12,
+              -0.79
+            ]
+          },
+          {
+            "id": "c12",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.01,
+              0.012
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.49
+            ]
+          },
+          {
+            "id": "top",
+            "shape": "sphere",
+            "size": [
+              0.04,
+              0.04,
+              0.04
+            ],
+            "color": "#e8dcc0",
+            "attach": "bench",
+            "pos": [
+              0.265,
+              0.03,
+              -0.49
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.965,
+                  0.95,
+                  -0.49
+                ],
+                "dur": 0.6
+              },
+              {
+                "at": "line:0:0.85",
+                "pos": [
+                  0.715,
+                  0.95,
+                  -0.49
+                ],
+                "dur": 0.4
+              }
+            ]
+          },
+          {
+            "id": "c18",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.01,
+              0.012
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.34
+            ],
+            "at": "line:1:0.2",
+            "pop": 0.4
+          },
+          {
+            "id": "o0",
+            "shape": "cylinder",
+            "size": [
+              0.035,
+              0.09,
+              0.035
+            ],
+            "color": "#b03a2e",
+            "attach": "bench",
+            "pos": [
+              0.165,
+              0.03,
+              -0.27
+            ],
+            "seg": 12,
+            "at": "line:1:0.35",
+            "pop": 0.3
+          },
+          {
+            "id": "o1",
+            "shape": "cylinder",
+            "size": [
+              0.035,
+              0.09,
+              0.035
+            ],
+            "color": "#2e4a8a",
+            "attach": "bench",
+            "pos": [
+              0.365,
+              0.03,
+              -0.27
+            ],
+            "seg": 12,
+            "at": "line:1:0.41",
+            "pop": 0.3
+          },
+          {
+            "id": "o2",
+            "shape": "cylinder",
+            "size": [
+              0.035,
+              0.09,
+              0.035
+            ],
+            "color": "#b03a2e",
+            "attach": "bench",
+            "pos": [
+              0.5650000000000001,
+              0.03,
+              -0.27
+            ],
+            "seg": 12,
+            "at": "line:1:0.47",
+            "pop": 0.3
+          },
+          {
+            "id": "o3",
+            "shape": "cylinder",
+            "size": [
+              0.035,
+              0.09,
+              0.035
+            ],
+            "color": "#2e4a8a",
+            "attach": "bench",
+            "pos": [
+              0.7650000000000001,
+              0.03,
+              -0.27
+            ],
+            "seg": 12,
+            "at": "line:1:0.53",
+            "pop": 0.3
+          },
+          {
+            "id": "o4",
+            "shape": "cylinder",
+            "size": [
+              0.035,
+              0.09,
+              0.035
+            ],
+            "color": "#b03a2e",
+            "attach": "bench",
+            "pos": [
+              0.9650000000000001,
+              0.03,
+              -0.27
+            ],
+            "seg": 12,
+            "at": "line:1:0.59",
+            "pop": 0.3
+          },
+          {
+            "id": "o5",
+            "shape": "cylinder",
+            "size": [
+              0.035,
+              0.09,
+              0.035
+            ],
+            "color": "#2e4a8a",
+            "attach": "bench",
+            "pos": [
+              1.165,
+              0.03,
+              -0.27
+            ],
+            "seg": 12,
+            "at": "line:1:0.65",
+            "pop": 0.3
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "JUNE 1891 · GLASGOW",
+          "y": 300,
+          "dot": "gold"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.55"
+        },
+        {
+          "type": "swish",
+          "at": "line:1:0.2"
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.4"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "After that match, it passes.",
+          "cap": "After that match, it *passes.*"
+        },
+        {
+          "tts": "Others stay six yards back.",
+          "cap": "Others stay *six yards* back."
+        }
+      ]
+    },
+    {
+      "id": "centilmen",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#18141c"
+          ],
+          [
+            800,
+            "#4a3a3a"
+          ],
+          [
+            1150,
+            "#9a7a5a"
+          ]
+        ],
+        "glow": [
+          540,
+          920,
+          500,
+          "#e0b080",
+          0.45,
+          0.8
+        ],
+        "ground": {
+          "color": "#1e2818"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 400,
+          "y": 1240,
+          "h": 290,
+          "arm": "pocket",
+          "hat": "hat",
+          "rim": "#f0d0a0"
+        },
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1240,
+          "h": 305,
+          "arm": "pocket",
+          "rim": "#f0d0a0"
+        },
+        {
+          "type": "person",
+          "x": 680,
+          "y": 1240,
+          "h": 285,
+          "arm": "pocket",
+          "hat": "hat",
+          "rim": "#f0d0a0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "AN INSULT!",
+          "y": 460,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.6",
+          "until": "line:2"
+        },
+        {
+          "type": "big",
+          "text": "FOLLOW",
+          "y": 460,
+          "size": 120,
+          "color": "gold",
+          "at": "line:2",
+          "until": "end:-0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 0.6
+        },
+        {
+          "type": "swish",
+          "at": "line:2"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Some gentlemen call it an insult.",
+          "cap": "Some *gentlemen* call it an *insult.*"
+        },
+        {
+          "tts": "They'd never cheat, they say.",
+          "cap": "They'd *never* cheat, they say."
+        },
+        {
+          "tts": "Stories like this, every day. Follow.",
+          "cap": "Stories like this, every day. *Follow.*"
+        }
+      ],
+      "image": {
+        "prompt": "three Victorian amateur footballers in silhouette in white long-sleeved shirts with arms crossed, standing apart at the edge of a grass pitch, a lone ball resting in front of the goal, warm low afternoon light, {setting}, medium wide shot, faces not visible"
+      }
+    },
+    {
+      "id": "kutu",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0c08"
+          ],
+          [
+            900,
+            "#1c2414"
+          ],
+          [
+            1210,
+            "#26301a"
+          ],
+          [
+            1215,
+            "#0c1008"
+          ],
+          [
+            1920,
+            "#070905"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffe0a0",
+          0.5,
+          1.0
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1215,
+          "h": 150,
+          "w": 560,
+          "color": "#1e2a16"
+        },
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1065,
+          "h": 20,
+          "w": 520,
+          "color": "#3e6a32"
+        },
+        {
+          "type": "person",
+          "x": 250,
+          "y": 1215,
+          "h": 420,
+          "arm": "point",
+          "rim": "#d8f0c0"
+        },
+        {
+          "type": "lamp",
+          "x": 940,
+          "y": 1068,
+          "h": 230
+        }
+      ],
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff0d0",
+          "fog": "#221e1a",
+          "exposure": 0.75
+        },
+        "camera": {
+          "pos": [
+            0.665,
+            4.4,
+            3.4
+          ],
+          "look": [
+            0.665,
+            1.0,
+            -0.65
+          ],
+          "fov": 32,
+          "to": {
+            "pos": [
+              0.665,
+              4.1,
+              3.1
+            ],
+            "look": [
+              0.665,
+              1.0,
+              -0.65
+            ],
+            "fov": 32,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "kaleci",
+            "x": 1.85,
+            "z": -2.3,
+            "yaw": -40,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.5",
+                "anim": "turn",
+                "to": -15,
+                "dur": 0.6
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "saha",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.03,
+              0.76
+            ],
+            "color": "#214a20",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0,
+              -0.45
+            ]
+          },
+          {
+            "id": "kcizgi",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.01,
+              0.012
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.79
+            ]
+          },
+          {
+            "id": "direk_s",
+            "shape": "cylinder",
+            "size": [
+              0.016,
+              0.09,
+              0.016
+            ],
+            "color": "#f4f0e4",
+            "attach": "bench",
+            "pos": [
+              0.535,
+              0.03,
+              -0.79
+            ],
+            "seg": 12
+          },
+          {
+            "id": "direk_d",
+            "shape": "cylinder",
+            "size": [
+              0.016,
+              0.09,
+              0.016
+            ],
+            "color": "#f4f0e4",
+            "attach": "bench",
+            "pos": [
+              0.795,
+              0.03,
+              -0.79
+            ],
+            "seg": 12
+          },
+          {
+            "id": "ust",
+            "shape": "box",
+            "size": [
+              0.276,
+              0.016,
+              0.016
+            ],
+            "color": "#f4f0e4",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.12,
+              -0.79
+            ]
+          },
+          {
+            "id": "c12",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.01,
+              0.012
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.49
+            ],
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.665,
+                  0.86,
+                  -0.49
+                ],
+                "dur": 0.4
+              }
+            ]
+          },
+          {
+            "id": "c18",
+            "shape": "box",
+            "size": [
+              1.25,
+              0.01,
+              0.012
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.34
+            ],
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.665,
+                  0.86,
+                  -0.34
+                ],
+                "dur": 0.4
+              }
+            ]
+          },
+          {
+            "id": "k_on",
+            "shape": "box",
+            "size": [
+              1.112,
+              0.01,
+              0.012
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.34
+            ],
+            "at": "line:0:0.6",
+            "pop": 0.4
+          },
+          {
+            "id": "k_sol",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.01,
+              0.45
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.11499999999999999,
+              0.03,
+              -0.5650000000000001
+            ],
+            "at": "line:0:0.6",
+            "pop": 0.4
+          },
+          {
+            "id": "k_sag",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.01,
+              0.45
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              1.215,
+              0.03,
+              -0.5650000000000001
+            ],
+            "at": "line:0:0.6",
+            "pop": 0.4
+          },
+          {
+            "id": "nokta",
+            "shape": "cylinder",
+            "size": [
+              0.03,
+              0.01,
+              0.03
+            ],
+            "color": "#f2f2ea",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.03,
+              -0.49
+            ],
+            "seg": 20,
+            "at": "line:1:0.45",
+            "pop": 0.35
+          },
+          {
+            "id": "top",
+            "shape": "sphere",
+            "size": [
+              0.04,
+              0.04,
+              0.04
+            ],
+            "color": "#e8dcc0",
+            "attach": "bench",
+            "pos": [
+              0.665,
+              0.04,
+              -0.49
+            ],
+            "at": "line:1:0.8",
+            "pop": 0.3
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1902 · THE BOX",
+          "y": 300,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "12 YARDS OUT",
+          "y": 560,
+          "size": 110,
+          "color": "gold",
+          "at": "line:1:0.5"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.25"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.45"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Eleven years on, the lines become a box.",
+          "cap": "Eleven years on, the lines become a *box.*"
+        },
+        {
+          "tts": "Then a spot. Twelve yards out.",
+          "cap": "Then a *spot.* *Twelve yards* out."
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#1a1a2a"
+          ],
+          [
+            700,
+            "#5a4a5a"
+          ],
+          [
+            1150,
+            "#c89070"
+          ]
+        ],
+        "glow": [
+          540,
+          1000,
+          560,
+          "#ffc890",
+          0.55,
+          0.7
+        ],
+        "mid": {
+          "type": "none"
+        },
+        "far": {
+          "color": "#2a2830"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#1e2a1a"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 830,
+          "y": 1240,
+          "h": 200,
+          "w": 16,
+          "color": "#ece8dc"
+        },
+        {
+          "type": "rock",
+          "x": 1040,
+          "y": 1240,
+          "h": 200,
+          "w": 16,
+          "color": "#ece8dc"
+        },
+        {
+          "type": "rock",
+          "x": 935,
+          "y": 1048,
+          "h": 14,
+          "w": 226,
+          "color": "#ece8dc"
+        },
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1240,
+          "h": 300,
+          "hat": "cap",
+          "color": "#1c2430",
+          "rim": "#ffd8b0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "PENALTY",
+          "sub": "WILLIAM McCRUM · 1891",
+          "y": 520,
+          "size": 150,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.55",
+          "y": 780,
+          "footer": "True story · Visuals are illustrative · Images made with AI",
+          "cta": "A true story every day · FOLLOW"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "What they laughed at is now... the penalty kick.",
+          "cap": "What they laughed at is now... *the penalty kick.*"
+        },
+        {
+          "tts": "Now that foul has a price. Follow for more.",
+          "cap": "Now that foul has a *price.* *Follow* for more."
+        }
+      ],
+      "image": {
+        "prompt": "a single leather football resting on a white chalk spot on a muddy grass pitch, a goal with white wooden posts and a rope net behind it, a goalkeeper seen from behind crouching ready on the goal line, warm low dusk light, {setting}, low angle close shot of the ball, no crowd"
+      }
+    }
+  ]
+}
