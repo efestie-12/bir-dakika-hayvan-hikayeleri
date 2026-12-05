@@ -1,0 +1,2166 @@
+{
+  "slug": "snurfer-rope-en",
+  "lang": "en",
+  "category": "bilim",
+  "hook": "gizem",
+  "subject": "The Snurfer, Sherman Poppen's 1965 two-ski toy with a nose rope, ancestor of the snowboard (Muskegon, Michigan)",
+  "voice": "guy",
+  "key": "Gm",
+  "visual": "image",
+  "image_style": {
+    "seed": 19651,
+    "subject": "a man in a dark navy wool parka, grey knit hat and brown leather gloves, seen from behind, face not visible",
+    "setting": "mid-1960s American Midwest, snowy backyard by low sand dunes, soft overcast winter daylight, no modern objects"
+  },
+  "youtube_title": "Why did the snowboard's ancestor have a rope on its nose? 🏂",
+  "description": "Today you strap your boots in and ride. But the board's story starts in a Michigan garage in 1965, with a dad, two small skis and a piece of rope.\n\nWhat do you think the rope was for?\n\nVisuals are illustrative; the story is true.\nImages made with AI.\n\nSources:\n- https://www.americanhistory.si.edu/explore/stories/inventor-sherman-poppen-snurfing-his-way-history\n- https://www.smithsonianmag.com/history/the-top-ten-important-moments-in-snowboarding-history-6851590/\n- https://www.tpr.org/2019-08-12/sherm-poppen-grandfather-of-snowboarding-dies-at-89\n- https://www.britannica.com/topic/snowboarding\n- https://en.wikipedia.org/wiki/Snurfer\n\n#shorts #truestory #snowboarding #inventions #winter",
+  "tags": [
+    "snowboarding",
+    "snowboard history",
+    "Snurfer",
+    "Sherman Poppen",
+    "1965",
+    "Muskegon",
+    "Michigan",
+    "inventions",
+    "winter sports",
+    "true story",
+    "amazing but true",
+    "shorts",
+    "science history"
+  ],
+  "pron": {
+    "Poppen": "Poppin"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.6,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#8fb4d8"
+          ],
+          [
+            700,
+            "#c9dcea"
+          ],
+          [
+            1150,
+            "#f2f5f8"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          600,
+          "#ffffff",
+          0.5,
+          0.8
+        ],
+        "far": {
+          "color": "#b8c8d8"
+        },
+        "mid": {
+          "color": "#8ea2b8"
+        },
+        "ground": {
+          "color": "#e8eef4"
+        },
+        "fg": {
+          "color": "#cfd9e4",
+          "y": 1300
+        }
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1240,
+          "h": 300,
+          "hat": "hood",
+          "color": "#1c2430",
+          "motion": "walk",
+          "speed": 60
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "CARVE",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "A ROPE?",
+          "y": 550,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "whoosh",
+          "at": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You strap in and carve down the mountain.",
+          "cap": "You strap in and *carve* down the mountain."
+        },
+        {
+          "tts": "But its ancestor... had a rope.",
+          "cap": "But its ancestor... *had a rope.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "legs only close-up of a snowboarder in dark grey snow pants and plain black boots strapped into a plain dark snowboard, carving across fresh powder on a mountain slope, snow spraying, soft overcast winter daylight, side view, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "garaj",
+      "mood": "calm",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "snow_village",
+        "sky": [
+          [
+            -200,
+            "#3a4656"
+          ],
+          [
+            700,
+            "#7a8898"
+          ],
+          [
+            1150,
+            "#c8d0d8"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          520,
+          "#ffe0b0",
+          0.4,
+          0.7
+        ]
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1240,
+          "h": 330,
+          "hat": "cap",
+          "coat": true,
+          "color": "#1a1c22",
+          "rim": "#ffe0b0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1965 · MUSKEGON, MICHIGAN",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You're Sherman Poppen, building your girls a snow toy.",
+          "cap": "You're *Sherman Poppen*, building your girls a *snow toy.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing at the open door of a small wooden garage with warm light inside, a snowy backyard in front, low snow-covered sand dunes behind the house, {setting}, wide shot from behind, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "kayak",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 0.82
+        },
+        "camera": {
+          "pos": [
+            1.2,
+            2.7,
+            5.1
+          ],
+          "look": [
+            1.2,
+            1.2,
+            -0.6
+          ],
+          "fov": 48,
+          "to": {
+            "pos": [
+              1.2,
+              2.6,
+              4.8
+            ],
+            "look": [
+              1.2,
+              1.2,
+              -0.6
+            ],
+            "fov": 48,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "poppen",
+            "x": 2.7,
+            "z": -1.75,
+            "yaw": -90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  2.05,
+                  -1.75
+                ],
+                "dur": 0.9
+              },
+              {
+                "at": 0.95,
+                "anim": "turn",
+                "to": -25,
+                "dur": 0.4
+              },
+              {
+                "at": "line:1:0.15",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "s1",
+            "shape": "box",
+            "size": [
+              0.86,
+              0.02,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0,
+              -0.6
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "s1t",
+            "shape": "box",
+            "size": [
+              0.09,
+              0.018,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              1.1649999999999998,
+              0.012,
+              -0.6
+            ],
+            "rot": [
+              0,
+              0,
+              28
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  1.1649999999999998,
+                  0.932,
+                  -0.515
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "s2",
+            "shape": "box",
+            "size": [
+              0.86,
+              0.02,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0,
+              -0.36
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.445
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "s2t",
+            "shape": "box",
+            "size": [
+              0.09,
+              0.018,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              1.1649999999999998,
+              0.012,
+              -0.36
+            ],
+            "rot": [
+              0,
+              0,
+              28
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  1.1649999999999998,
+                  0.932,
+                  -0.445
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "br0",
+            "shape": "box",
+            "size": [
+              0.05,
+              0.022,
+              0.19
+            ],
+            "color": "#6a4628",
+            "attach": "bench",
+            "pos": [
+              0.49999999999999994,
+              0.02,
+              -0.48
+            ],
+            "at": "line:0:0.80",
+            "pop": 0.3
+          },
+          {
+            "id": "br1",
+            "shape": "box",
+            "size": [
+              0.05,
+              0.022,
+              0.19
+            ],
+            "color": "#6a4628",
+            "attach": "bench",
+            "pos": [
+              0.8999999999999999,
+              0.02,
+              -0.48
+            ],
+            "at": "line:0:0.85",
+            "pop": 0.3
+          },
+          {
+            "id": "pad",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.01,
+              0.12
+            ],
+            "color": "#2a2622",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0.02,
+              -0.48
+            ],
+            "at": "line:1:0.3",
+            "pop": 0.3
+          },
+          {
+            "id": "ipucu",
+            "shape": "torus",
+            "size": [
+              0.1,
+              0.016,
+              0.1
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              1.12,
+              0.0,
+              -0.74
+            ]
+          },
+          {
+            "id": "ipucu2",
+            "shape": "torus",
+            "size": [
+              0.075,
+              0.014,
+              0.075
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              1.12,
+              0.016,
+              -0.74
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "2 SKIS",
+          "x": 380,
+          "y": 430,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.1",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "1 BOARD",
+          "x": 380,
+          "y": 430,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.1"
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.55"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.8"
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You bind two kids' skis together.",
+          "cap": "You bind two *kids' skis* together."
+        },
+        {
+          "tts": "One wide board. Stand and surf.",
+          "cap": "*One wide board.* Stand and *surf.*"
+        }
+      ]
+    },
+    {
+      "id": "ip",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb070",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff0dc",
+          "fog": "#1e1812",
+          "exposure": 0.78
+        },
+        "camera": {
+          "pos": [
+            1.45,
+            2.65,
+            5.1
+          ],
+          "look": [
+            1.25,
+            1.2,
+            -0.6
+          ],
+          "fov": 48,
+          "to": {
+            "pos": [
+              1.35,
+              2.55,
+              4.8
+            ],
+            "look": [
+              1.25,
+              1.2,
+              -0.6
+            ],
+            "fov": 48,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "poppen",
+            "x": 2.05,
+            "z": -1.75,
+            "yaw": -25,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.2",
+                "anim": "turn",
+                "to": -60,
+                "dur": 0.5
+              },
+              {
+                "at": "line:1:0.3",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "ba",
+            "shape": "box",
+            "size": [
+              0.86,
+              0.02,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0,
+              -0.515
+            ],
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.455
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.6",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.545
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.9",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.515
+                ],
+                "dur": 0.3
+              }
+            ]
+          },
+          {
+            "id": "bat",
+            "shape": "box",
+            "size": [
+              0.09,
+              0.018,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              1.1649999999999998,
+              0.012,
+              -0.515
+            ],
+            "rot": [
+              0,
+              0,
+              28
+            ],
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  1.1649999999999998,
+                  0.932,
+                  -0.455
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.6",
+                "pos": [
+                  1.1649999999999998,
+                  0.932,
+                  -0.545
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.9",
+                "pos": [
+                  1.1649999999999998,
+                  0.932,
+                  -0.515
+                ],
+                "dur": 0.3
+              }
+            ]
+          },
+          {
+            "id": "bb",
+            "shape": "box",
+            "size": [
+              0.86,
+              0.02,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0,
+              -0.44499999999999995
+            ],
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.38499999999999995
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.6",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.475
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.9",
+                "pos": [
+                  0.7,
+                  0.92,
+                  -0.44499999999999995
+                ],
+                "dur": 0.3
+              }
+            ]
+          },
+          {
+            "id": "bbt",
+            "shape": "box",
+            "size": [
+              0.09,
+              0.018,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              1.1649999999999998,
+              0.012,
+              -0.44499999999999995
+            ],
+            "rot": [
+              0,
+              0,
+              28
+            ],
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  1.1649999999999998,
+                  0.932,
+                  -0.38499999999999995
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.6",
+                "pos": [
+                  1.1649999999999998,
+                  0.932,
+                  -0.475
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.9",
+                "pos": [
+                  1.1649999999999998,
+                  0.932,
+                  -0.44499999999999995
+                ],
+                "dur": 0.3
+              }
+            ]
+          },
+          {
+            "id": "bbr0",
+            "shape": "box",
+            "size": [
+              0.05,
+              0.022,
+              0.19
+            ],
+            "color": "#6a4628",
+            "attach": "bench",
+            "pos": [
+              0.49999999999999994,
+              0.02,
+              -0.48
+            ],
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.49999999999999994,
+                  0.9400000000000001,
+                  -0.42
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.6",
+                "pos": [
+                  0.49999999999999994,
+                  0.9400000000000001,
+                  -0.51
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.9",
+                "pos": [
+                  0.49999999999999994,
+                  0.9400000000000001,
+                  -0.48
+                ],
+                "dur": 0.3
+              }
+            ]
+          },
+          {
+            "id": "bbr1",
+            "shape": "box",
+            "size": [
+              0.05,
+              0.022,
+              0.19
+            ],
+            "color": "#6a4628",
+            "attach": "bench",
+            "pos": [
+              0.8999999999999999,
+              0.02,
+              -0.48
+            ],
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.8999999999999999,
+                  0.9400000000000001,
+                  -0.42
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.6",
+                "pos": [
+                  0.8999999999999999,
+                  0.9400000000000001,
+                  -0.51
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.9",
+                "pos": [
+                  0.8999999999999999,
+                  0.9400000000000001,
+                  -0.48
+                ],
+                "dur": 0.3
+              }
+            ]
+          },
+          {
+            "id": "bpad",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.01,
+              0.12
+            ],
+            "color": "#2a2622",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0.02,
+              -0.48
+            ],
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.7,
+                  0.9400000000000001,
+                  -0.42
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.6",
+                "pos": [
+                  0.7,
+                  0.9400000000000001,
+                  -0.51
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.9",
+                "pos": [
+                  0.7,
+                  0.9400000000000001,
+                  -0.48
+                ],
+                "dur": 0.3
+              }
+            ]
+          },
+          {
+            "id": "bknot",
+            "shape": "sphere",
+            "size": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              1.19,
+              0.0,
+              -0.48
+            ],
+            "at": "line:1:0.35",
+            "pop": 0.35
+          },
+          {
+            "id": "brope",
+            "shape": "cylinder",
+            "size": [
+              0.026,
+              0.3,
+              0.026
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              1.2,
+              0.013,
+              -0.48
+            ],
+            "rot": [
+              0,
+              -50.0,
+              -90
+            ],
+            "seg": 8,
+            "at": "line:1:0.35",
+            "pop": 0.35
+          },
+          {
+            "id": "bcoil",
+            "shape": "torus",
+            "size": [
+              0.09,
+              0.016,
+              0.09
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              1.4128362829059617,
+              0.0,
+              -0.2301866670643066
+            ],
+            "at": "line:1:0.35",
+            "pop": 0.35
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "STEER?",
+          "x": 380,
+          "y": 430,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:1:0.35"
+        },
+        {
+          "type": "big",
+          "text": "ROPE!",
+          "x": 380,
+          "y": 430,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1:0.35"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.3",
+          "dur": 0.4,
+          "amp": 8
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.35",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "riser",
+          "at": "line:1:0.35",
+          "length": 0.9
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.35",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "But how do you steer it?",
+          "cap": "But how do you *steer* it?"
+        },
+        {
+          "tts": "You tie a rope to the nose.",
+          "cap": "You tie a *rope* to the *nose.*"
+        }
+      ]
+    },
+    {
+      "id": "isim",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06080c"
+          ],
+          [
+            1920,
+            "#121a24"
+          ]
+        ],
+        "glow": [
+          540,
+          640,
+          560,
+          "#3a5a80",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SNOW + SURFER",
+          "y": 430,
+          "size": 100,
+          "color": "white",
+          "at": "line:0:0.2",
+          "until": "line:0:0.7"
+        },
+        {
+          "type": "big",
+          "text": "SNURFER",
+          "y": 430,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.7"
+        },
+        {
+          "type": "tag",
+          "text": "NAMED BY HIS WIFE",
+          "x": 540,
+          "y": 640,
+          "size": 56,
+          "color": "mint",
+          "at": "line:0:0.35"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.7",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.7",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Your wife names it: the Snurfer.",
+          "cap": "Your wife names it: *the Snurfer.*"
+        }
+      ]
+    },
+    {
+      "id": "oyuncak",
+      "mood": "drive",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#2a3442"
+          ],
+          [
+            800,
+            "#7a8a9a"
+          ],
+          [
+            1150,
+            "#d8dee4"
+          ]
+        ],
+        "glow": [
+          540,
+          920,
+          520,
+          "#ffffff",
+          0.4,
+          0.8
+        ],
+        "ground": {
+          "color": "#e4eaf0"
+        }
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1240,
+          "h": 40,
+          "w": 260,
+          "color": "#c0412c"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "A TOY",
+          "y": 460,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.2",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "FOLLOW",
+          "y": 460,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "end:-0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "swish",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "It sells as a toy... but the rope won't last.",
+          "cap": "It sells as a *toy...* but the rope *won't last.*"
+        },
+        {
+          "tts": "Stories like this, every day. Follow.",
+          "cap": "Stories like this, every day. *Follow.*"
+        }
+      ],
+      "image": {
+        "prompt": "a few simple short red wooden snow boards, each with a short rope tied to its front tip, standing upright in deep snow at the foot of a gentle white hill, {setting}, medium wide shot, empty and quiet, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "baglama",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a10"
+          ],
+          [
+            900,
+            "#1e1a22"
+          ],
+          [
+            1210,
+            "#2a2430"
+          ],
+          [
+            1215,
+            "#0e0c12"
+          ],
+          [
+            1920,
+            "#08070a"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#9fbfff",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffc87a",
+          "fog": "#16141c",
+          "exposure": 0.9
+        },
+        "camera": {
+          "pos": [
+            0.95,
+            2.6,
+            5.1
+          ],
+          "look": [
+            1.0,
+            1.15,
+            -0.5
+          ],
+          "fov": 48,
+          "to": {
+            "pos": [
+              1.05,
+              2.5,
+              4.8
+            ],
+            "look": [
+              1.0,
+              1.15,
+              -0.5
+            ],
+            "fov": 48,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "yarisci",
+            "x": 2.5,
+            "z": -1.6,
+            "yaw": -90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  1.95,
+                  -1.6
+                ],
+                "dur": 0.9
+              },
+              {
+                "at": 0.95,
+                "anim": "turn",
+                "to": -30,
+                "dur": 0.4
+              },
+              {
+                "at": "line:1:0.5",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "oa",
+            "shape": "box",
+            "size": [
+              0.86,
+              0.02,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              0.5,
+              0,
+              -0.655
+            ]
+          },
+          {
+            "id": "oat",
+            "shape": "box",
+            "size": [
+              0.09,
+              0.018,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              0.965,
+              0.012,
+              -0.655
+            ],
+            "rot": [
+              0,
+              0,
+              28
+            ]
+          },
+          {
+            "id": "ob",
+            "shape": "box",
+            "size": [
+              0.86,
+              0.02,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              0.5,
+              0,
+              -0.585
+            ]
+          },
+          {
+            "id": "obt",
+            "shape": "box",
+            "size": [
+              0.09,
+              0.018,
+              0.07
+            ],
+            "color": "#c0412c",
+            "attach": "bench",
+            "pos": [
+              0.965,
+              0.012,
+              -0.585
+            ],
+            "rot": [
+              0,
+              0,
+              28
+            ]
+          },
+          {
+            "id": "obr0",
+            "shape": "box",
+            "size": [
+              0.05,
+              0.022,
+              0.19
+            ],
+            "color": "#6a4628",
+            "attach": "bench",
+            "pos": [
+              0.3,
+              0.02,
+              -0.62
+            ]
+          },
+          {
+            "id": "obr1",
+            "shape": "box",
+            "size": [
+              0.05,
+              0.022,
+              0.19
+            ],
+            "color": "#6a4628",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0.02,
+              -0.62
+            ]
+          },
+          {
+            "id": "opad",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.01,
+              0.12
+            ],
+            "color": "#2a2622",
+            "attach": "bench",
+            "pos": [
+              0.5,
+              0.02,
+              -0.62
+            ]
+          },
+          {
+            "id": "oknot",
+            "shape": "sphere",
+            "size": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              0.99,
+              0.0,
+              -0.62
+            ]
+          },
+          {
+            "id": "orope",
+            "shape": "cylinder",
+            "size": [
+              0.026,
+              0.3,
+              0.026
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.013,
+              -0.62
+            ],
+            "rot": [
+              0,
+              -50.0,
+              -90
+            ],
+            "seg": 8
+          },
+          {
+            "id": "ocoil",
+            "shape": "torus",
+            "size": [
+              0.09,
+              0.016,
+              0.09
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              1.2128362829059618,
+              0.0,
+              -0.3701866670643066
+            ]
+          },
+          {
+            "id": "na",
+            "shape": "box",
+            "size": [
+              0.86,
+              0.02,
+              0.07
+            ],
+            "color": "#4a8ac8",
+            "attach": "bench",
+            "pos": [
+              0.95,
+              0,
+              -0.23500000000000001
+            ]
+          },
+          {
+            "id": "nat",
+            "shape": "box",
+            "size": [
+              0.09,
+              0.018,
+              0.07
+            ],
+            "color": "#4a8ac8",
+            "attach": "bench",
+            "pos": [
+              1.4149999999999998,
+              0.012,
+              -0.23500000000000001
+            ],
+            "rot": [
+              0,
+              0,
+              28
+            ]
+          },
+          {
+            "id": "nb",
+            "shape": "box",
+            "size": [
+              0.86,
+              0.02,
+              0.07
+            ],
+            "color": "#4a8ac8",
+            "attach": "bench",
+            "pos": [
+              0.95,
+              0,
+              -0.165
+            ]
+          },
+          {
+            "id": "nbt",
+            "shape": "box",
+            "size": [
+              0.09,
+              0.018,
+              0.07
+            ],
+            "color": "#4a8ac8",
+            "attach": "bench",
+            "pos": [
+              1.4149999999999998,
+              0.012,
+              -0.165
+            ],
+            "rot": [
+              0,
+              0,
+              28
+            ]
+          },
+          {
+            "id": "bind0",
+            "shape": "box",
+            "size": [
+              0.07,
+              0.05,
+              0.13
+            ],
+            "color": "#d9a43a",
+            "attach": "bench",
+            "pos": [
+              0.7799999999999999,
+              0.02,
+              -0.2
+            ],
+            "at": "line:0:0.5",
+            "pop": 0.3
+          },
+          {
+            "id": "boot0",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.08
+            ],
+            "color": "#1a1c20",
+            "attach": "bench",
+            "pos": [
+              0.7799999999999999,
+              0.07,
+              -0.2
+            ],
+            "at": "line:1:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "bind1",
+            "shape": "box",
+            "size": [
+              0.07,
+              0.05,
+              0.13
+            ],
+            "color": "#d9a43a",
+            "attach": "bench",
+            "pos": [
+              1.1199999999999999,
+              0.02,
+              -0.2
+            ],
+            "at": "line:0:0.6",
+            "pop": 0.3
+          },
+          {
+            "id": "boot1",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.09,
+              0.08
+            ],
+            "color": "#1a1c20",
+            "attach": "bench",
+            "pos": [
+              1.1199999999999999,
+              0.07,
+              -0.2
+            ],
+            "at": "line:1:0.55",
+            "pop": 0.3
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "LATE 1970s · SNURFER RACES",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "BINDINGS",
+          "x": 400,
+          "y": 470,
+          "size": 130,
+          "color": "gold",
+          "at": "line:0:0.5"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.5",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.5",
+          "gain": 0.7
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.45"
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.55"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "At races, one rider adds bindings.",
+          "cap": "At races, one rider adds *bindings.*"
+        },
+        {
+          "tts": "Boots lock in. Now your feet do the steering.",
+          "cap": "Boots *lock in.* Your *feet steer.*"
+        }
+      ]
+    },
+    {
+      "id": "olimpiyat",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0c0a06"
+          ],
+          [
+            900,
+            "#2a2210"
+          ],
+          [
+            1210,
+            "#3a3018"
+          ],
+          [
+            1215,
+            "#120e07"
+          ],
+          [
+            1920,
+            "#0a0805"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffd060",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "embers"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffd8a0",
+          "fog": "#141820",
+          "exposure": 0.95
+        },
+        "camera": {
+          "pos": [
+            0.85,
+            2.6,
+            5.1
+          ],
+          "look": [
+            0.75,
+            1.2,
+            -0.5
+          ],
+          "fov": 48,
+          "to": {
+            "pos": [
+              0.8,
+              2.5,
+              4.8
+            ],
+            "look": [
+              0.75,
+              1.2,
+              -0.5
+            ],
+            "fov": 48,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "yarisci",
+            "x": -0.6,
+            "z": -1.5,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  0.1,
+                  -1.55
+                ],
+                "dur": 0.9
+              },
+              {
+                "at": 0.95,
+                "anim": "turn",
+                "to": 25,
+                "dur": 0.4
+              },
+              {
+                "at": "line:0:0.75",
+                "anim": "wave",
+                "dur": 1.2
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "p2",
+            "shape": "box",
+            "size": [
+              0.32,
+              0.14,
+              0.3
+            ],
+            "color": "#8a8f98",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0,
+              -0.45
+            ]
+          },
+          {
+            "id": "p1",
+            "shape": "box",
+            "size": [
+              0.32,
+              0.24,
+              0.3
+            ],
+            "color": "#d9a43a",
+            "attach": "bench",
+            "pos": [
+              0.9,
+              0,
+              -0.45
+            ]
+          },
+          {
+            "id": "p3",
+            "shape": "box",
+            "size": [
+              0.32,
+              0.1,
+              0.3
+            ],
+            "color": "#8a5a3a",
+            "attach": "bench",
+            "pos": [
+              1.25,
+              0,
+              -0.45
+            ]
+          },
+          {
+            "id": "up",
+            "shape": "box",
+            "size": [
+              0.07,
+              0.62,
+              0.2
+            ],
+            "color": "#4a8ac8",
+            "attach": "bench",
+            "pos": [
+              0.9,
+              0.24,
+              -0.45
+            ],
+            "at": "line:0:0.45",
+            "pop": 0.4
+          },
+          {
+            "id": "upb",
+            "shape": "box",
+            "size": [
+              0.075,
+              0.06,
+              0.12
+            ],
+            "color": "#d9a43a",
+            "attach": "bench",
+            "pos": [
+              0.9,
+              0.42,
+              -0.45
+            ],
+            "at": "line:0:0.45",
+            "pop": 0.4
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1998 · NAGANO, JAPAN",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "OLYMPIC",
+          "x": 680,
+          "y": 470,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.6"
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:0:0.6",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "tts": "In nineteen ninety-eight, it's an Olympic sport.",
+          "cap": "In 1998, it's an *Olympic sport.*"
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "ice_night",
+        "sky": [
+          [
+            -200,
+            "#1a2230"
+          ],
+          [
+            700,
+            "#4a5a6c"
+          ],
+          [
+            1150,
+            "#b8c4d0"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          520,
+          "#e8eef4",
+          0.4,
+          0.7
+        ]
+      },
+      "aurora": 0.4,
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "SNURFER",
+          "sub": "SHERMAN POPPEN · 1965",
+          "y": 520,
+          "size": 150,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.3",
+          "y": 780,
+          "footer": "True story · Visuals are illustrative · Images made with AI",
+          "cta": "A true story every day · FOLLOW"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "That's the snowboard's ancestor: a toy with a rope.",
+          "cap": "That's the snowboard's ancestor: *a toy with a rope.*"
+        },
+        {
+          "tts": "Follow, and think of it next time...",
+          "cap": "*Follow*, and think of it next time..."
+        }
+      ],
+      "image": {
+        "prompt": "a plain modern snowboard without graphics standing upright in fresh snow at the top of a mountain slope, a short old rope lying in the snow beside it, soft overcast winter daylight, wide shot, no text, no labels, no numbers"
+      }
+    }
+  ]
+}
