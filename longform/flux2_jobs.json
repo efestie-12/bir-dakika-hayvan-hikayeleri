@@ -1,0 +1,6 @@
+[
+  {"name": "k9_747_climb", "model": "flux-2-klein-9b", "prompt": "A Boeing 747-100 jumbo jet in plain white paint climbing over the Atlantic Ocean at golden hour, showing its distinctive upper-deck hump behind the cockpit and four engines under swept wings, wide side view, 1970"},
+  {"name": "k9_747_gate", "model": "flux-2-klein-9b", "prompt": "A Boeing 747-100 jumbo jet in plain white paint parked at an airport gate at dusk in 1970, front three-quarter view showing the upper-deck hump and four engines, passengers boarding by mobile stairs, warm terminal lights"},
+  {"name": "k9_a350_cruise", "model": "flux-2-klein-9b", "prompt": "An Airbus A350-900 in plain white paint cruising above a sea of clouds at sunset, showing its curved blended winglets, two large engines and the distinctive dark-framed cockpit windows, wide side view"},
+  {"name": "dev_747_climb", "model": "flux-2-dev", "steps": 20, "prompt": "A Boeing 747-100 jumbo jet in plain white paint climbing over the Atlantic Ocean at golden hour, showing its distinctive upper-deck hump behind the cockpit and four engines under swept wings, wide side view, 1970"}
+]
