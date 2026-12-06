@@ -1,4 +1,5 @@
 {
+ "_doc": "Edit and push to longform/flux-test; .github/workflows/longform-images.yml runs ci_images.py. Done items are skipped; failed generations are never retried automatically (use a new name). neuron_cap is a hard cap on the estimate in out/neurons.json.",
  "neuron_cap": 58000,
  "commons_search": [
   {
