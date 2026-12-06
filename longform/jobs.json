@@ -114,9 +114,112 @@
    "q": "Boom XB-1",
    "n": 16,
    "min_w": 1400
+  },
+  {
+   "key": "cconc2",
+   "q": "Concorde G-BOAF in flight",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "cconc3",
+   "q": "Concorde takeoff Heathrow",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "cconc4",
+   "q": "Concorde F-BVFA",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "cconc5",
+   "q": "Concorde interior seats",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "cconc6",
+   "q": "Concorde G-BOAD Intrepid",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "cconc7",
+   "q": "Concorde flypast",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "cx59a",
+   "q": "X-59 aircraft",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "cx59b",
+   "q": "X-59 Quesst flight",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "cx59c",
+   "q": "Lockheed Martin X-59",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "csc",
+   "q": "Sonic Cruiser",
+   "n": 16,
+   "min_w": 1200
+  },
+  {
+   "key": "cxb1",
+   "q": "XB-1 Boom Supersonic",
+   "n": 16,
+   "min_w": 1200
   }
  ],
- "photos": [],
+ "photos": [
+  {
+   "name": "p_dash80",
+   "title": "File:Boeing 367-80 Jet Transport - DPLA - 497d3918b985f9fd088bc6187cd4ea6d (page 9).jpg"
+  },
+  {
+   "name": "p_787_planform",
+   "title": "File:Boeing 787-8 planform.jpg"
+  },
+  {
+   "name": "p_787_overhead",
+   "title": "File:Boeing 787-8 maiden flight overhead.jpg"
+  },
+  {
+   "name": "p_a350_side",
+   "title": "File:Lufthansa Airbus A350-900 D-AIXE MD1.jpg"
+  },
+  {
+   "name": "p_747_first",
+   "title": "File:Boeing 747-100 prototype N7470 \"City of Everett\" at Museum of Flight September 2011 3.jpg"
+  },
+  {
+   "name": "p_f8_scw",
+   "title": "File:NASA F-8A Crusader Supercritical Wing Aircraft - GPN-2000-002001.jpg"
+  },
+  {
+   "name": "p_t38_schlieren",
+   "title": "File:Shockwave pattern around a T-38C observed with Background-Oriented Schlieren photography (1).jpg"
+  },
+  {
+   "name": "p_airbos_color",
+   "title": "File:F4 p4 red planedrop.jpg"
+  },
+  {
+   "name": "p_concorde_planview",
+   "title": "File:Concorde.planview.arp.jpg"
+  }
+ ],
  "gen": [
   {
    "name": "g_747_gate",
@@ -174,6 +277,25 @@
    "model": "flux-1-schnell",
    "steps": 8,
    "prompt": "Inside an airliner cabin at cruise, a passenger seen from behind looking out of the window at sunlit clouds, soft warm light, rows of seats, calm"
+  },
+  {
+   "name": "g_747_gate_r1",
+   "model": "flux-2-klein-9b",
+   "width": 1920,
+   "height": 1088,
+   "prompt": "A Boeing 747-100 jumbo jet in plain white paint parked at an airport gate at dusk in winter 1970, front three-quarter view from ground level. The only cockpit windows sit at the front of the raised upper-deck hump; the lower nose below them is smooth with no windows. Exactly four engines under the swept wings, plain white tail without any emblem, mobile boarding stairs at the forward door, three passengers in winter coats seen from behind walking to the stairs, warm terminal lights, wet apron"
+  },
+  {
+   "name": "a_taxi_queue_r1",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "Telephoto side view of three white airliners waiting one behind another on an airport taxiway at dusk, clearly separated, heat haze, blue taxiway edge lights, flat horizon"
+  },
+  {
+   "name": "a_cabin_seat_r1",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "Airliner cabin interior at cruise seen from the aisle, a passenger seen from behind sitting in a window seat looking out at sunlit clouds, rows of forward-facing seats, soft warm light"
   }
  ]
 }

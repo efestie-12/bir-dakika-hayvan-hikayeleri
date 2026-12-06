@@ -63,9 +63,12 @@ def meta_of(ii):
 
 def api(params):
     params = dict(params, format='json', formatversion=2)
-    r = requests.get(API, params=params, headers=UA, timeout=60)
-    r.raise_for_status()
-    return r.json()
+    for attempt in range(2):           # one polite retry on rate limiting (HTTP 429/503), then give up
+        r = requests.get(API, params=params, headers=UA, timeout=60)
+        if r.status_code in (429, 503) and attempt == 0:
+            time.sleep(15); continue
+        r.raise_for_status()
+        return r.json()
 
 
 # ---------------------------------------------------------------- 1. search
@@ -111,6 +114,7 @@ def commons_search():
                 log(f'  thumb {r_["i"]}: {type(e).__name__}')
             time.sleep(0.2)
         sheet.save(os.path.join(d, key + '.jpg'), quality=82)
+        time.sleep(3)
         jsave(os.path.join(d, key + '.json'), rows)
         log(f'search {key}: {len(rows)} free candidates')
 
