@@ -1,6 +1,6 @@
 {
  "cap": 58000,
- "used_est": 5212.38,
+ "used_est": 6949.84,
  "items": [
   {
    "name": "g_747_gate",
@@ -82,6 +82,33 @@
    "est": 96.0,
    "ok": true,
    "at": "2026-12-06T12:16:23Z"
+  },
+  {
+   "name": "g_747_gate_r1",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-06T12:21:18Z"
+  },
+  {
+   "name": "a_taxi_queue_r1",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-06T12:21:35Z"
+  },
+  {
+   "name": "a_cabin_seat_r1",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-06T12:21:39Z"
   }
  ]
 }
