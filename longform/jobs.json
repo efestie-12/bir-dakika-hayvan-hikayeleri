@@ -353,6 +353,12 @@
    "model": "flux-1-schnell",
    "steps": 8,
    "prompt": "Two plain white airliners with completely unmarked white fuselages and plain white tails parked side by side at jet bridges at a hub airport in late afternoon, baggage carts and a catering truck beside them, seen from a distance"
+  },
+  {
+   "name": "a_dawn_lakebed",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "Sunrise over a vast flat desert dry lake bed with a long empty runway, distant mountains, a faint contrail high in the pale sky, wide landscape, no aircraft on the ground"
   }
  ]
 }
