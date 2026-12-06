@@ -239,7 +239,28 @@ def gen():
     log(f"neurons (estimate) used so far: {led['used_est']:.0f} / cap {cap}")
 
 
+def enrich():
+    """Add Commons page ids (short links: https://commons.wikimedia.org/?curid=<id>) to licenses.json."""
+    lp = os.path.join(OUT, 'licenses.json')
+    lic = jload(lp, {})
+    todo = [k for k, v in lic.items() if 'pageid' not in v]
+    if not todo:
+        return
+    try:
+        js = api(dict(action='query', titles='|'.join(lic[k]['title'] for k in todo[:50]), prop='info'))
+        ids = {p['title']: p.get('pageid') for p in js['query']['pages']}
+        norm = {n['from']: n['to'] for n in js['query'].get('normalized', [])}
+        for k in todo[:50]:
+            t = lic[k]['title']; pid = ids.get(norm.get(t, t))
+            if pid:
+                lic[k]['pageid'] = pid; lic[k]['short_url'] = f'https://commons.wikimedia.org/?curid={pid}'
+        jsave(lp, lic); log(f'enrich: page ids for {sum(1 for k in todo if "pageid" in lic[k])} photos')
+    except Exception as e:
+        log(f'enrich: ERROR {type(e).__name__}')
+
+
 if __name__ == '__main__':
     commons_search()
     photos()
+    enrich()
     gen()
