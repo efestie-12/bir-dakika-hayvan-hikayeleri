@@ -180,6 +180,12 @@
    "q": "XB-1 Boom Supersonic",
    "n": 16,
    "min_w": 1200
+  },
+  {
+   "key": "c7879",
+   "q": "Boeing 787-9 in flight",
+   "n": 16,
+   "min_w": 1600
   }
  ],
  "photos": [
@@ -324,6 +330,18 @@
    "model": "flux-1-schnell",
    "steps": 8,
    "prompt": "Airliner cabin interior at cruise seen from the aisle, a passenger seen from behind sitting in a window seat looking out at sunlit clouds, rows of forward-facing seats, soft warm light"
+  },
+  {
+   "name": "a_turnaround",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "Two white airliners parked at neighbouring gates being turned around at a busy hub airport in late afternoon, baggage carts and catering trucks beside them, jet bridges attached, seen from a distance"
+  },
+  {
+   "name": "a_lounge",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "An empty airport departure lounge at night, rows of seats facing tall windows, a white airliner parked outside under floodlights, reflections on the floor, quiet mood"
   }
  ]
 }
