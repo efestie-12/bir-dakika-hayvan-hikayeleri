@@ -1,0 +1,87 @@
+{
+ "cap": 58000,
+ "used_est": 5212.38,
+ "items": [
+  {
+   "name": "g_747_gate",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-06T12:14:49Z"
+  },
+  {
+   "name": "g_747_atlantic",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-06T12:15:10Z"
+  },
+  {
+   "name": "g_a350_golden",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-06T12:15:34Z"
+  },
+  {
+   "name": "a_contrail_sky",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-06T12:16:07Z"
+  },
+  {
+   "name": "a_taxi_queue",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-06T12:16:10Z"
+  },
+  {
+   "name": "a_cruise_above",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-06T12:16:14Z"
+  },
+  {
+   "name": "a_window_alt",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-06T12:16:16Z"
+  },
+  {
+   "name": "a_refuel",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-06T12:16:19Z"
+  },
+  {
+   "name": "a_cabin_seat",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-06T12:16:23Z"
+  }
+ ]
+}
