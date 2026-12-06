@@ -139,7 +139,12 @@ def photos():
             if not lic_ok(m['license']):
                 log(f'photo {name}: REJECTED license "{m["license"]}"'); continue
             url = ii.get('thumburl') if ii.get('width', 0) > job.get('width', 2560) else ii['url']
-            im = Image.open(io.BytesIO(requests.get(url, headers=UA, timeout=120).content)).convert('RGB')
+            r = requests.get(url, headers=UA, timeout=120)
+            if r.status_code in (429, 503):    # one polite retry, then give up for this run
+                time.sleep(20); r = requests.get(url, headers=UA, timeout=120)
+            if r.status_code != 200 or not r.headers.get('content-type', '').startswith('image/'):
+                log(f'photo {name}: HTTP {r.status_code} {r.headers.get("content-type", "")}'); time.sleep(5); continue
+            im = Image.open(io.BytesIO(r.content)).convert('RGB')
             im.save(dst, quality=93)
             lic[name] = dict(title=title, page=ii.get('descriptionurl'), file_url=ii['url'], size=[im.width, im.height],
                              orig_size=[ii.get('width'), ii.get('height')], **m)
@@ -147,7 +152,7 @@ def photos():
             log(f'photo {name}: ok {im.size} [{m["license"]}] {m["artist"][:60]}')
         except Exception as e:
             log(f'photo {name}: ERROR {type(e).__name__}')
-        time.sleep(0.5)
+        time.sleep(3)
 
 
 # ---------------------------------------------------------------- 3. generation
