@@ -366,5 +366,28 @@
   "date": "Taken on 28 October 2025",
   "description": "NASA’s X-59 quiet supersonic research aircraft lifts off for its first flight Tuesday, Oct. 28, 2025, from U.S. Air Force Plant 42 in Palmdale, California. The aircraft’s first flight marks the start of flight testing for NASA’s Quesst mission, the result of years of design, integration, and ground testing and begins a new chapter in NASA’s aeronautics research legacy.",
   "object_name": "NASA’s X-59 Takes Historic First Flight (AFRC2025-0168-013)"
+ },
+ "p_787_chase": {
+  "title": "File:Boeing 787-8 maiden flight chase view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_maiden_flight_chase_view.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Boeing_787-8_maiden_flight_chase_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "size": [
+   3833,
+   2555
+  ],
+  "orig_size": [
+   3833,
+   2555
+  ],
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Dave Sizer from Seattle, WA, USA",
+  "credit": "787 First Flight Uploaded by Altair78",
+  "attribution_required": "true",
+  "usage_terms": "Creative Commons Attribution 2.0",
+  "restrictions": "",
+  "date": "2009-12-15 11:27",
+  "description": "My photos that I took at today's First Flight of the Boeing 787 Dreamliner.",
+  "object_name": "Boeing 787-8 maiden flight chase view"
  }
 }
