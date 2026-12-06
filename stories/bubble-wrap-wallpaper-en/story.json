@@ -1,0 +1,3359 @@
+{
+  "slug": "bubble-wrap-wallpaper-en",
+  "lang": "en",
+  "category": "bilim",
+  "hook": "yanlis-bilinen",
+  "subject": "Bubble wrap, invented in 1957 by Alfred Fielding and Marc Chavannes as textured wallpaper; later greenhouse insulation; first packaging use for the IBM 1401",
+  "voice": "guy",
+  "key": "Fm",
+  "visual": "image",
+  "image_style": {
+    "seed": 19571,
+    "subject": "a man in a light grey short-sleeved work shirt, dark grey trousers and black leather shoes, seen from behind, face not visible",
+    "setting": "late 1950s New Jersey, small home garage workshop, warm tungsten light, no modern objects"
+  },
+  "youtube_title": "Bubble wrap wasn't made for packing… so what was it for? 📦",
+  "description": "Today it's in almost every package. But in 1957, two inventors in New Jersey were trying to make something very different, and it did not go to plan.\n\nWhat do you think bubble wrap was first made for?\n\nVisuals are illustrative; the story is true.\nImages made with AI.\n\nSources:\n- https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/\n- https://www.britannica.com/one-good-fact/what-was-the-original-use-for-bubble-wrap\n- https://www.thestar.com.my/news/true-or-not/2022/07/19/quickcheck-was-bubble-wrap-originally-marketed-as-wallpaper\n- https://drumthwacket.org/interactive-map/alfred-fielding-and-marc-chavannes-bubble-wrap.html\n- https://en.wikipedia.org/wiki/Bubble_Wrap_(brand)\n\n#shorts #truestory #bubblewrap #inventions #history",
+  "tags": [
+    "bubble wrap",
+    "bubble wrap history",
+    "Alfred Fielding",
+    "Marc Chavannes",
+    "1957",
+    "Hawthorne",
+    "New Jersey",
+    "IBM 1401",
+    "inventions",
+    "accidental inventions",
+    "science history",
+    "true story",
+    "amazing but true",
+    "shorts"
+  ],
+  "pron": {
+    "Chavannes": "Shavahn"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#1a1410"
+          ],
+          [
+            700,
+            "#4a3a2c"
+          ],
+          [
+            1150,
+            "#b08a62"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          560,
+          "#ffd8a0",
+          0.5,
+          0.8
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1235,
+          "h": 330,
+          "arm": "hold",
+          "color": "#14100c",
+          "rim": "#ffd8a0",
+          "motion": "walk",
+          "speed": 40
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "POP!",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "NOT FOR PACKING",
+          "y": 550,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.75"
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You pick up bubble wrap and pop it.",
+          "cap": "You pick up bubble wrap and *pop it.*"
+        },
+        {
+          "tts": "But it was never meant for packing.",
+          "cap": "But it was *never meant for packing.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up of two hands squeezing a sheet of plain clear bubble wrap above a plain wooden table, a few bubbles flattened, soft warm window light, shallow depth of field, plain, unbranded, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "garaj",
+      "mood": "calm",
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#0c0e16"
+          ],
+          [
+            700,
+            "#2a2e3e"
+          ],
+          [
+            1150,
+            "#6a6070"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          520,
+          "#ffd8a0",
+          0.45,
+          0.7
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 400,
+          "y": 1240,
+          "h": 330,
+          "arm": "pocket",
+          "color": "#14161c",
+          "rim": "#ffd8a0"
+        },
+        {
+          "type": "person",
+          "x": 620,
+          "y": 1240,
+          "h": 315,
+          "hat": "hat",
+          "color": "#14161c",
+          "rim": "#ffd8a0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1957 · HAWTHORNE, NEW JERSEY",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You're Alfred Fielding, working with your partner Marc Chavannes.",
+          "cap": "You're *Alfred Fielding*, working with your partner *Marc Chavannes.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing beside a second man in a white shirt, both seen from behind, at a cluttered wooden workbench with rolls of clear plastic sheeting, {setting}, wide shot from behind, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "perde",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 0.82
+        },
+        "camera": {
+          "pos": [
+            0.85,
+            2.75,
+            5.3
+          ],
+          "look": [
+            0.85,
+            1.15,
+            -0.7
+          ],
+          "fov": 48,
+          "to": {
+            "pos": [
+              0.85,
+              2.65,
+              5.0
+            ],
+            "look": [
+              0.9,
+              1.15,
+              -0.7
+            ],
+            "fov": 48,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "fielding",
+            "x": -0.6,
+            "z": -1.55,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  0.15,
+                  -1.6
+                ],
+                "dur": 0.9
+              },
+              {
+                "at": 0.95,
+                "anim": "turn",
+                "to": 15,
+                "dur": 0.4
+              },
+              {
+                "at": "line:0:0.7",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          },
+          {
+            "id": "chavannes",
+            "x": 2.15,
+            "z": -1.55,
+            "yaw": -20,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.4",
+                "anim": "turn",
+                "to": -45,
+                "dur": 0.5
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "film1",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.01,
+              0.48
+            ],
+            "color": "#cfe3ea",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0,
+              -0.45
+            ],
+            "at": "line:0:0.0",
+            "pop": 0.25
+          },
+          {
+            "id": "film2",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.01,
+              0.48
+            ],
+            "color": "#bcd6e0",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.45,
+              -0.45
+            ],
+            "at": "line:0:0.08",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.12",
+                "pos": [
+                  0.6,
+                  0.93,
+                  -0.45
+                ],
+                "dur": 0.4
+              }
+            ]
+          },
+          {
+            "id": "roller",
+            "shape": "cylinder",
+            "size": [
+              0.06,
+              0.56,
+              0.06
+            ],
+            "color": "#6a6f76",
+            "attach": "bench",
+            "pos": [
+              0.08,
+              0.046,
+              -0.73
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 16,
+            "at": "line:0:0.3",
+            "pop": 0.15,
+            "track": [
+              {
+                "at": "line:0:0.36",
+                "pos": [
+                  1.12,
+                  0.9660000000000001,
+                  -0.73
+                ],
+                "dur": 0.9
+              }
+            ]
+          },
+          {
+            "id": "b00",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.25,
+              0.016,
+              -0.58
+            ],
+            "at": "line:0:0.420",
+            "pop": 0.2
+          },
+          {
+            "id": "b01",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.39,
+              0.016,
+              -0.58
+            ],
+            "at": "line:0:0.436",
+            "pop": 0.2
+          },
+          {
+            "id": "b02",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.53,
+              0.016,
+              -0.58
+            ],
+            "at": "line:0:0.452",
+            "pop": 0.2
+          },
+          {
+            "id": "b03",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.67,
+              0.016,
+              -0.58
+            ],
+            "at": "line:0:0.468",
+            "pop": 0.2
+          },
+          {
+            "id": "b04",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.81,
+              0.016,
+              -0.58
+            ],
+            "at": "line:0:0.484",
+            "pop": 0.2
+          },
+          {
+            "id": "b05",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.95,
+              0.016,
+              -0.58
+            ],
+            "at": "line:0:0.500",
+            "pop": 0.2
+          },
+          {
+            "id": "b10",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.25,
+              0.016,
+              -0.45
+            ],
+            "at": "line:0:0.516",
+            "pop": 0.2
+          },
+          {
+            "id": "b11",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.39,
+              0.016,
+              -0.45
+            ],
+            "at": "line:0:0.532",
+            "pop": 0.2
+          },
+          {
+            "id": "b12",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.53,
+              0.016,
+              -0.45
+            ],
+            "at": "line:0:0.548",
+            "pop": 0.2
+          },
+          {
+            "id": "b13",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.67,
+              0.016,
+              -0.45
+            ],
+            "at": "line:0:0.564",
+            "pop": 0.2
+          },
+          {
+            "id": "b14",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.81,
+              0.016,
+              -0.45
+            ],
+            "at": "line:0:0.580",
+            "pop": 0.2
+          },
+          {
+            "id": "b15",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.95,
+              0.016,
+              -0.45
+            ],
+            "at": "line:0:0.596",
+            "pop": 0.2
+          },
+          {
+            "id": "b20",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.25,
+              0.016,
+              -0.32
+            ],
+            "at": "line:0:0.612",
+            "pop": 0.2
+          },
+          {
+            "id": "b21",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.39,
+              0.016,
+              -0.32
+            ],
+            "at": "line:0:0.628",
+            "pop": 0.2
+          },
+          {
+            "id": "b22",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.53,
+              0.016,
+              -0.32
+            ],
+            "at": "line:0:0.644",
+            "pop": 0.2
+          },
+          {
+            "id": "b23",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.67,
+              0.016,
+              -0.32
+            ],
+            "at": "line:0:0.660",
+            "pop": 0.2
+          },
+          {
+            "id": "b24",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.81,
+              0.016,
+              -0.32
+            ],
+            "at": "line:0:0.676",
+            "pop": 0.2
+          },
+          {
+            "id": "b25",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.95,
+              0.016,
+              -0.32
+            ],
+            "at": "line:0:0.692",
+            "pop": 0.2
+          },
+          {
+            "id": "hid_body",
+            "shape": "box",
+            "size": [
+              0.55,
+              0.55,
+              0.35200000000000004
+            ],
+            "color": "#8f969c",
+            "pos": [
+              -0.35,
+              0.0,
+              -2.25
+            ]
+          },
+          {
+            "id": "hid_strip",
+            "shape": "box",
+            "size": [
+              0.462,
+              0.08800000000000001,
+              0.012
+            ],
+            "color": "#2b3a4a",
+            "pos": [
+              -0.35,
+              0.396,
+              -2.072
+            ]
+          },
+          {
+            "id": "hid_reel0",
+            "shape": "cylinder",
+            "size": [
+              0.165,
+              0.012,
+              0.165
+            ],
+            "color": "#3a3f45",
+            "pos": [
+              -0.482,
+              0.18700000000000003,
+              -2.074
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 24
+          },
+          {
+            "id": "hid_reel1",
+            "shape": "cylinder",
+            "size": [
+              0.165,
+              0.012,
+              0.165
+            ],
+            "color": "#3a3f45",
+            "pos": [
+              -0.21799999999999997,
+              0.18700000000000003,
+              -2.074
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 24
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "2 CURTAINS",
+          "x": 540,
+          "y": 400,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.1",
+          "until": "line:0:0.6"
+        },
+        {
+          "type": "big",
+          "text": "BUBBLES!",
+          "x": 540,
+          "y": 400,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.6"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.6",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.1"
+        },
+        {
+          "type": "whoosh",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.72"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.84"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You seal two shower curtains together, trapping air in bubbles.",
+          "cap": "You seal two *shower curtains*, trapping *air in bubbles.*"
+        }
+      ]
+    },
+    {
+      "id": "duvar",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb070",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff0dc",
+          "fog": "#1e1812",
+          "exposure": 0.8
+        },
+        "camera": {
+          "pos": [
+            0.85,
+            2.6,
+            5.0
+          ],
+          "look": [
+            0.85,
+            1.25,
+            -0.7
+          ],
+          "fov": 46,
+          "to": {
+            "pos": [
+              0.8,
+              2.5,
+              4.7
+            ],
+            "look": [
+              0.75,
+              1.25,
+              -0.7
+            ],
+            "fov": 46,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "fielding",
+            "x": 2.1,
+            "z": -1.5,
+            "yaw": -35,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.6",
+                "anim": "wave",
+                "dur": 1.0
+              },
+              {
+                "at": "line:1:0.1",
+                "anim": "turn",
+                "to": 150,
+                "dur": 0.7
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "panel",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.62,
+              0.02
+            ],
+            "color": "#bcd6e0",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0,
+              -0.66
+            ],
+            "at": "line:0:0.1",
+            "pop": 0.35
+          },
+          {
+            "id": "rail",
+            "shape": "box",
+            "size": [
+              0.96,
+              0.03,
+              0.05
+            ],
+            "color": "#5a3a20",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.62,
+              -0.66
+            ],
+            "at": "line:0:0.1",
+            "pop": 0.35
+          },
+          {
+            "id": "w00",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.25,
+              0.068,
+              -0.6175
+            ],
+            "at": "line:0:0.300",
+            "pop": 0.2
+          },
+          {
+            "id": "w01",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.39,
+              0.068,
+              -0.6175
+            ],
+            "at": "line:0:0.312",
+            "pop": 0.2
+          },
+          {
+            "id": "w02",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.53,
+              0.068,
+              -0.6175
+            ],
+            "at": "line:0:0.324",
+            "pop": 0.2
+          },
+          {
+            "id": "w03",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.67,
+              0.068,
+              -0.6175
+            ],
+            "at": "line:0:0.336",
+            "pop": 0.2
+          },
+          {
+            "id": "w04",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.81,
+              0.068,
+              -0.6175
+            ],
+            "at": "line:0:0.348",
+            "pop": 0.2
+          },
+          {
+            "id": "w05",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.95,
+              0.068,
+              -0.6175
+            ],
+            "at": "line:0:0.360",
+            "pop": 0.2
+          },
+          {
+            "id": "w10",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.25,
+              0.203,
+              -0.6175
+            ],
+            "at": "line:0:0.372",
+            "pop": 0.2
+          },
+          {
+            "id": "w11",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.39,
+              0.203,
+              -0.6175
+            ],
+            "at": "line:0:0.384",
+            "pop": 0.2
+          },
+          {
+            "id": "w12",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.53,
+              0.203,
+              -0.6175
+            ],
+            "at": "line:0:0.396",
+            "pop": 0.2
+          },
+          {
+            "id": "w13",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.67,
+              0.203,
+              -0.6175
+            ],
+            "at": "line:0:0.408",
+            "pop": 0.2
+          },
+          {
+            "id": "w14",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.81,
+              0.203,
+              -0.6175
+            ],
+            "at": "line:0:0.420",
+            "pop": 0.2
+          },
+          {
+            "id": "w15",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.95,
+              0.203,
+              -0.6175
+            ],
+            "at": "line:0:0.432",
+            "pop": 0.2
+          },
+          {
+            "id": "w20",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.25,
+              0.338,
+              -0.6175
+            ],
+            "at": "line:0:0.444",
+            "pop": 0.2
+          },
+          {
+            "id": "w21",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.39,
+              0.338,
+              -0.6175
+            ],
+            "at": "line:0:0.456",
+            "pop": 0.2
+          },
+          {
+            "id": "w22",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.53,
+              0.338,
+              -0.6175
+            ],
+            "at": "line:0:0.468",
+            "pop": 0.2
+          },
+          {
+            "id": "w23",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.67,
+              0.338,
+              -0.6175
+            ],
+            "at": "line:0:0.480",
+            "pop": 0.2
+          },
+          {
+            "id": "w24",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.81,
+              0.338,
+              -0.6175
+            ],
+            "at": "line:0:0.492",
+            "pop": 0.2
+          },
+          {
+            "id": "w25",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.95,
+              0.338,
+              -0.6175
+            ],
+            "at": "line:0:0.504",
+            "pop": 0.2
+          },
+          {
+            "id": "w30",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.25,
+              0.473,
+              -0.6175
+            ],
+            "at": "line:0:0.516",
+            "pop": 0.2
+          },
+          {
+            "id": "w31",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.39,
+              0.473,
+              -0.6175
+            ],
+            "at": "line:0:0.528",
+            "pop": 0.2
+          },
+          {
+            "id": "w32",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.53,
+              0.473,
+              -0.6175
+            ],
+            "at": "line:0:0.540",
+            "pop": 0.2
+          },
+          {
+            "id": "w33",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.67,
+              0.473,
+              -0.6175
+            ],
+            "at": "line:0:0.552",
+            "pop": 0.2
+          },
+          {
+            "id": "w34",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.81,
+              0.473,
+              -0.6175
+            ],
+            "at": "line:0:0.564",
+            "pop": 0.2
+          },
+          {
+            "id": "w35",
+            "shape": "sphere",
+            "size": [
+              0.065,
+              0.065,
+              0.065
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.95,
+              0.473,
+              -0.6175
+            ],
+            "at": "line:0:0.576",
+            "pop": 0.2
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "WALLPAPER",
+          "x": 540,
+          "y": 400,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.45",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "NO BUYERS",
+          "x": 540,
+          "y": 400,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.45",
+          "amount": 0.05
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1",
+          "dur": 0.4,
+          "amp": 8
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.45",
+          "gain": 0.7
+        },
+        {
+          "type": "tom",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Your plan? Fancy textured wallpaper.",
+          "cap": "Your plan? Fancy textured *wallpaper.*"
+        },
+        {
+          "tts": "Nobody buys it.",
+          "cap": "*Nobody buys it.*"
+        }
+      ]
+    },
+    {
+      "id": "sera",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a10"
+          ],
+          [
+            900,
+            "#1e1a22"
+          ],
+          [
+            1210,
+            "#2a2430"
+          ],
+          [
+            1215,
+            "#0e0c12"
+          ],
+          [
+            1920,
+            "#08070a"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#9fbfff",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffd8a0",
+          "fog": "#141820",
+          "exposure": 0.95
+        },
+        "camera": {
+          "pos": [
+            0.85,
+            2.6,
+            4.9
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.5
+          ],
+          "fov": 46,
+          "to": {
+            "pos": [
+              0.8,
+              2.5,
+              4.6
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.5
+            ],
+            "fov": 46,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "fielding",
+            "x": -0.7,
+            "z": -1.5,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  -0.05,
+                  -1.55
+                ],
+                "dur": 0.8
+              },
+              {
+                "at": 0.85,
+                "anim": "turn",
+                "to": 20,
+                "dur": 0.4
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "tray",
+            "shape": "box",
+            "size": [
+              0.84,
+              0.03,
+              0.5
+            ],
+            "color": "#5a3a22",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0,
+              -0.45
+            ]
+          },
+          {
+            "id": "plant0",
+            "shape": "cone",
+            "size": [
+              0.09,
+              0.22,
+              0.09
+            ],
+            "color": "#4f8a3a",
+            "attach": "bench",
+            "pos": [
+              0.45,
+              0.03,
+              -0.45
+            ],
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.45,
+                  0.88,
+                  -0.45
+                ],
+                "rot": [
+                  0,
+                  0,
+                  -62
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "plant1",
+            "shape": "cone",
+            "size": [
+              0.09,
+              0.22,
+              0.09
+            ],
+            "color": "#4f8a3a",
+            "attach": "bench",
+            "pos": [
+              0.62,
+              0.03,
+              -0.45
+            ],
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:1:0.23",
+                "pos": [
+                  0.62,
+                  0.88,
+                  -0.45
+                ],
+                "rot": [
+                  0,
+                  0,
+                  62
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "plant2",
+            "shape": "cone",
+            "size": [
+              0.09,
+              0.22,
+              0.09
+            ],
+            "color": "#4f8a3a",
+            "attach": "bench",
+            "pos": [
+              0.79,
+              0.03,
+              -0.45
+            ],
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:1:0.31",
+                "pos": [
+                  0.79,
+                  0.88,
+                  -0.45
+                ],
+                "rot": [
+                  0,
+                  0,
+                  -62
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "plant3",
+            "shape": "cone",
+            "size": [
+              0.09,
+              0.22,
+              0.09
+            ],
+            "color": "#4f8a3a",
+            "attach": "bench",
+            "pos": [
+              0.96,
+              0.03,
+              -0.45
+            ],
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:1:0.39",
+                "pos": [
+                  0.96,
+                  0.88,
+                  -0.45
+                ],
+                "rot": [
+                  0,
+                  0,
+                  62
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "post0",
+            "shape": "cylinder",
+            "size": [
+              0.02,
+              0.4,
+              0.02
+            ],
+            "color": "#7a5a3a",
+            "attach": "bench",
+            "pos": [
+              0.32,
+              0.03,
+              -0.66
+            ],
+            "seg": 8
+          },
+          {
+            "id": "post1",
+            "shape": "cylinder",
+            "size": [
+              0.02,
+              0.4,
+              0.02
+            ],
+            "color": "#7a5a3a",
+            "attach": "bench",
+            "pos": [
+              1.08,
+              0.03,
+              -0.66
+            ],
+            "seg": 8
+          },
+          {
+            "id": "post2",
+            "shape": "cylinder",
+            "size": [
+              0.02,
+              0.4,
+              0.02
+            ],
+            "color": "#7a5a3a",
+            "attach": "bench",
+            "pos": [
+              0.32,
+              0.03,
+              -0.24
+            ],
+            "seg": 8
+          },
+          {
+            "id": "post3",
+            "shape": "cylinder",
+            "size": [
+              0.02,
+              0.4,
+              0.02
+            ],
+            "color": "#7a5a3a",
+            "attach": "bench",
+            "pos": [
+              1.08,
+              0.03,
+              -0.24
+            ],
+            "seg": 8
+          },
+          {
+            "id": "roof",
+            "shape": "box",
+            "size": [
+              0.84,
+              0.01,
+              0.5
+            ],
+            "color": "#bcd6e0",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0.88,
+              -0.45
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.7,
+                  1.28,
+                  -0.45
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r00",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.38,
+              0.89,
+              -0.6
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.38,
+                  1.29,
+                  -0.6
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r01",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.54,
+              0.89,
+              -0.6
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.54,
+                  1.29,
+                  -0.6
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r02",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0.89,
+              -0.6
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.7,
+                  1.29,
+                  -0.6
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r03",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.86,
+              0.89,
+              -0.6
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.86,
+                  1.29,
+                  -0.6
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r04",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              1.02,
+              0.89,
+              -0.6
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  1.02,
+                  1.29,
+                  -0.6
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r10",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.38,
+              0.89,
+              -0.45
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.38,
+                  1.29,
+                  -0.45
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r11",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.54,
+              0.89,
+              -0.45
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.54,
+                  1.29,
+                  -0.45
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r12",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0.89,
+              -0.45
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.7,
+                  1.29,
+                  -0.45
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r13",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.86,
+              0.89,
+              -0.45
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.86,
+                  1.29,
+                  -0.45
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r14",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              1.02,
+              0.89,
+              -0.45
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  1.02,
+                  1.29,
+                  -0.45
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r20",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.38,
+              0.89,
+              -0.3
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.38,
+                  1.29,
+                  -0.3
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r21",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.54,
+              0.89,
+              -0.3
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.54,
+                  1.29,
+                  -0.3
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r22",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.7,
+              0.89,
+              -0.3
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.7,
+                  1.29,
+                  -0.3
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r23",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.86,
+              0.89,
+              -0.3
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  0.86,
+                  1.29,
+                  -0.3
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "r24",
+            "shape": "sphere",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              1.02,
+              0.89,
+              -0.3
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.25,
+            "track": [
+              {
+                "at": "line:0:0.2",
+                "pos": [
+                  1.02,
+                  1.29,
+                  -0.3
+                ],
+                "dur": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "GREENHOUSE",
+          "x": 540,
+          "y": 400,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "FLOP AGAIN",
+          "x": 540,
+          "y": 400,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1:0.2"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.2",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Then you try greenhouse insulation.",
+          "cap": "Then you try *greenhouse insulation.*"
+        },
+        {
+          "tts": "That flops too.",
+          "cap": "That *flops* too."
+        }
+      ]
+    },
+    {
+      "id": "yardim",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#0a0c12"
+          ],
+          [
+            700,
+            "#26303c"
+          ],
+          [
+            1150,
+            "#8a8a84"
+          ]
+        ],
+        "glow": [
+          540,
+          960,
+          520,
+          "#d8e0f0",
+          0.45,
+          0.7
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "truck",
+          "x": 520,
+          "y": 1240,
+          "h": 230,
+          "w": 520,
+          "color": "#14161c",
+          "rim": "#d8e0f0",
+          "speed": 25
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Two flops. Then IBM needs help.",
+          "cap": "Two flops. Then *IBM* needs help."
+        }
+      ],
+      "image": {
+        "prompt": "a large plain grey computer cabinet from around 1960 with two round tape reels on its front, standing alone on a wooden shipping pallet in a bare loading bay, cool overcast light, wide shot, plain, unbranded, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "takip",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06080c"
+          ],
+          [
+            1920,
+            "#121a24"
+          ]
+        ],
+        "glow": [
+          540,
+          640,
+          560,
+          "#3a5a80",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "2 FLOPS",
+          "sub": "WALLPAPER · GREENHOUSE",
+          "y": 480,
+          "size": 150,
+          "color": "white",
+          "at": 0.05
+        },
+        {
+          "type": "tag",
+          "text": "IBM 1401",
+          "x": 540,
+          "y": 760,
+          "size": 64,
+          "color": "ice",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "big",
+          "text": "FOLLOW",
+          "y": 960,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "end:-0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": 0.05
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "swish",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "It has a new computer to ship.",
+          "cap": "It has a new *computer* to ship."
+        },
+        {
+          "tts": "Stories like this, every day. Follow.",
+          "cap": "Stories like this, every day. *Follow.*"
+        }
+      ]
+    },
+    {
+      "id": "ibm",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a10"
+          ],
+          [
+            900,
+            "#1e1a22"
+          ],
+          [
+            1210,
+            "#2a2430"
+          ],
+          [
+            1215,
+            "#0e0c12"
+          ],
+          [
+            1920,
+            "#08070a"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb070",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffc87a",
+          "fog": "#16141c",
+          "exposure": 0.9
+        },
+        "camera": {
+          "pos": [
+            0.95,
+            2.6,
+            5.0
+          ],
+          "look": [
+            0.9,
+            1.15,
+            -0.5
+          ],
+          "fov": 46,
+          "to": {
+            "pos": [
+              1.0,
+              2.5,
+              4.7
+            ],
+            "look": [
+              0.9,
+              1.15,
+              -0.5
+            ],
+            "fov": 46,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "fielding",
+            "x": 2.3,
+            "z": -1.55,
+            "yaw": -90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  1.75,
+                  -1.55
+                ],
+                "dur": 0.8
+              },
+              {
+                "at": 0.85,
+                "anim": "turn",
+                "to": -30,
+                "dur": 0.4
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "c_body",
+            "shape": "box",
+            "size": [
+              0.5,
+              0.5,
+              0.32
+            ],
+            "color": "#8f969c",
+            "pos": [
+              0.65,
+              0.0,
+              -0.45
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c_strip",
+            "shape": "box",
+            "size": [
+              0.42,
+              0.08,
+              0.012
+            ],
+            "color": "#2b3a4a",
+            "pos": [
+              0.65,
+              0.36,
+              -0.28800000000000003
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "c_reel0",
+            "shape": "cylinder",
+            "size": [
+              0.15,
+              0.012,
+              0.15
+            ],
+            "color": "#3a3f45",
+            "pos": [
+              0.53,
+              0.17,
+              -0.29000000000000004
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 24,
+            "attach": "bench"
+          },
+          {
+            "id": "c_reel1",
+            "shape": "cylinder",
+            "size": [
+              0.15,
+              0.012,
+              0.15
+            ],
+            "color": "#3a3f45",
+            "pos": [
+              0.77,
+              0.17,
+              -0.29000000000000004
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 24,
+            "attach": "bench"
+          },
+          {
+            "id": "wfront",
+            "shape": "box",
+            "size": [
+              0.6,
+              0.56,
+              0.012
+            ],
+            "color": "#cfe3ea",
+            "attach": "bench",
+            "pos": [
+              0.65,
+              0.7,
+              -0.26
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.65,
+                  0.85,
+                  -0.26
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "wtop",
+            "shape": "box",
+            "size": [
+              0.6,
+              0.012,
+              0.4
+            ],
+            "color": "#cfe3ea",
+            "attach": "bench",
+            "pos": [
+              0.65,
+              1.25,
+              -0.43
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.65,
+                  1.4,
+                  -0.43
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i00",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.44,
+              0.74,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.44,
+                  0.89,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i01",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.58,
+              0.74,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.58,
+                  0.89,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i02",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.72,
+              0.74,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.72,
+                  0.89,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i03",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.86,
+              0.74,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.86,
+                  0.89,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i10",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.44,
+              0.87,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.44,
+                  1.02,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i11",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.58,
+              0.87,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.58,
+                  1.02,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i12",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.72,
+              0.87,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.72,
+                  1.02,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i13",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.86,
+              0.87,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.86,
+                  1.02,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i20",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.44,
+              1.0,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.44,
+                  1.15,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i21",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.58,
+              1.0,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.58,
+                  1.15,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i22",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.72,
+              1.0,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.72,
+                  1.15,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i23",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.86,
+              1.0,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.86,
+                  1.15,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i30",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.44,
+              1.13,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.44,
+                  1.28,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i31",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.58,
+              1.13,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.58,
+                  1.28,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i32",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.72,
+              1.13,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.72,
+                  1.28,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "i33",
+            "shape": "sphere",
+            "size": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "color": "#e8f6fa",
+            "attach": "bench",
+            "pos": [
+              0.86,
+              1.13,
+              -0.254
+            ],
+            "at": "line:0:0.2",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.25",
+                "pos": [
+                  0.86,
+                  1.28,
+                  -0.254
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "crate",
+            "kind": "crate",
+            "size": 1.0,
+            "attach": "bench",
+            "pos": [
+              1.45,
+              0,
+              -0.3
+            ],
+            "at": "line:0:0.7",
+            "pop": 0.35
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "IBM 1401 · SHIPPING",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "WRAP IT",
+          "x": 540,
+          "y": 470,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.3"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.3",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.25"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.7",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Your bubbles protect it on the trip.",
+          "cap": "Your bubbles *protect it* on the trip."
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#1a1a2a"
+          ],
+          [
+            700,
+            "#5a4a5a"
+          ],
+          [
+            1150,
+            "#c89070"
+          ]
+        ],
+        "glow": [
+          540,
+          1000,
+          560,
+          "#ffc890",
+          0.55,
+          0.7
+        ],
+        "mid": {
+          "type": "none"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "BUBBLE WRAP",
+          "sub": "FIELDING & CHAVANNES · 1957",
+          "y": 520,
+          "size": 100,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.3",
+          "y": 780,
+          "footer": "True story · Visuals are illustrative · Images made with AI",
+          "cta": "A true story every day · FOLLOW"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "A failed wallpaper... saved by a computer.",
+          "cap": "A failed wallpaper... *saved by a computer.*"
+        },
+        {
+          "tts": "Follow, and remember that next time...",
+          "cap": "*Follow*, and remember that next time..."
+        }
+      ],
+      "image": {
+        "prompt": "a long roll of plain clear bubble wrap unrolled across a wooden workbench in a quiet garage workshop, warm evening light from a small window, {setting}, wide shot, plain, unbranded, no text, no labels, no numbers"
+      }
+    }
+  ]
+}
