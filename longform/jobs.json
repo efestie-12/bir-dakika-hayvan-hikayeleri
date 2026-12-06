@@ -252,6 +252,10 @@
   {
    "name": "p_x59_first",
    "title": "File:NASA’s X-59 Takes Historic First Flight (AFRC2025-0168-013).jpg"
+  },
+  {
+   "name": "p_787_chase",
+   "title": "File:Boeing 787-8 maiden flight chase view.jpg"
   }
  ],
  "gen": [
@@ -342,6 +346,12 @@
    "model": "flux-1-schnell",
    "steps": 8,
    "prompt": "An empty airport departure lounge at night, rows of seats facing tall windows, a white airliner parked outside under floodlights, reflections on the floor, quiet mood"
+  },
+  {
+   "name": "a_turnaround_r1",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "Two plain white airliners with completely unmarked white fuselages and plain white tails parked side by side at jet bridges at a hub airport in late afternoon, baggage carts and a catering truck beside them, seen from a distance"
   }
  ]
 }
