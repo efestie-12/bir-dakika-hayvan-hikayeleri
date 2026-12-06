@@ -10,19 +10,20 @@ permissions:
 jobs:
   images:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - run: pip install pillow numpy requests
-      - name: Görselleri üret
+      # longform/jobs.json: Commons search sheets, licensed photo downloads (+ licenses.json),
+      # FLUX generation with a hard neuron cap (longform/out/neurons.json). Idempotent: done items are skipped.
+      - name: Görselleri üret / indir
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          BD_IMAGE_STEPS: '8'
-        run: python longform/gen_flux2.py
+        run: python longform/ci_images.py
       - name: Görselleri dala kaydet
         run: |
           git config user.name "github-actions[bot]"

@@ -1,0 +1,179 @@
+{
+ "neuron_cap": 58000,
+ "commons_search": [
+  {
+   "key": "c707",
+   "q": "Boeing 707-120",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "c707b",
+   "q": "Boeing 367-80",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "c747",
+   "q": "Boeing 747-100",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "c747b",
+   "q": "Boeing 747 City of Everett",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "c787",
+   "q": "Boeing 787-8 in flight",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "c787b",
+   "q": "Boeing 787 Dreamliner ZA001",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "ca350",
+   "q": "Airbus A350-900 in flight",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "ca350b",
+   "q": "Airbus A350 XWB F-WXWB",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "cconc",
+   "q": "Concorde in flight",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "cconc_to",
+   "q": "Concorde takeoff",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "cconc_cabin",
+   "q": "Concorde cabin interior",
+   "n": 16,
+   "min_w": 1100
+  },
+  {
+   "key": "cconc_mus",
+   "q": "Concorde Udvar-Hazy",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "cconc_arp",
+   "q": "Concorde arp.jpg",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "cf8",
+   "q": "F-8 Supercritical Wing",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "cschl",
+   "q": "schlieren shock waves T-38",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "cx59",
+   "q": "X-59 QueSST",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "cx59f",
+   "q": "X-59 first flight",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "csc",
+   "q": "Sonic Cruiser",
+   "n": 16,
+   "min_w": 1400
+  },
+  {
+   "key": "cxb1",
+   "q": "Boom XB-1",
+   "n": 16,
+   "min_w": 1400
+  }
+ ],
+ "photos": [],
+ "gen": [
+  {
+   "name": "g_747_gate",
+   "model": "flux-2-klein-9b",
+   "width": 1920,
+   "height": 1088,
+   "prompt": "A Boeing 747-100 jumbo jet in plain white paint with a plain white tail, parked at an airport gate at dusk on a winter evening in 1970, front three-quarter view from ground level showing the raised upper-deck hump behind the cockpit and four engines under the swept wings, mobile boarding stairs at the front door, a few passengers in 1970 winter coats seen from behind climbing the stairs, warm terminal lights, wet apron"
+  },
+  {
+   "name": "g_747_atlantic",
+   "model": "flux-2-klein-9b",
+   "width": 1920,
+   "height": 1088,
+   "prompt": "Air-to-air photograph of a Boeing 747-100 jumbo jet in plain white paint cruising high above scattered clouds over the dark blue Atlantic Ocean in 1970, seen exactly from the side, the raised upper-deck hump behind the cockpit clearly visible, exactly four engines, two under each swept wing, late afternoon sun"
+  },
+  {
+   "name": "g_a350_golden",
+   "model": "flux-2-klein-9b",
+   "width": 1920,
+   "height": 1088,
+   "prompt": "Air-to-air photograph of an Airbus A350-900 twin-engine airliner in plain white paint flying above a sea of golden clouds at sunset, seen from the side and slightly behind, long slender curved wings ending in smoothly blended upturned winglets, exactly two large engines, dark cockpit window surround"
+  },
+  {
+   "name": "a_contrail_sky",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "A single airliner very high in a deep blue sky leaving a long straight white contrail, seen from the ground, low sun, minimal composition with lots of empty sky"
+  },
+  {
+   "name": "a_taxi_queue",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "A long line of white airliners queuing nose to tail on an airport taxiway at dusk waiting for take-off, heat haze, blue taxiway lights, telephoto view from the side"
+  },
+  {
+   "name": "a_cruise_above",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "A white twin-engine airliner cruising above a bright sea of clouds, seen from above and behind, midday sun, calm"
+  },
+  {
+   "name": "a_window_alt",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "View through an airliner cabin window at cruising altitude, deep dark blue sky fading to white haze at the horizon, small ice crystals on the window pane, clouds far below"
+  },
+  {
+   "name": "a_refuel",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "A fuel hose connected under the wing of a white airliner on an airport apron at dawn, fuel truck beside it, one ground worker in a hi-vis vest seen from behind, puddles reflecting the orange sky"
+  },
+  {
+   "name": "a_cabin_seat",
+   "model": "flux-1-schnell",
+   "steps": 8,
+   "prompt": "Inside an airliner cabin at cruise, a passenger seen from behind looking out of the window at sunlit clouds, soft warm light, rows of seats, calm"
+  }
+ ]
+}
