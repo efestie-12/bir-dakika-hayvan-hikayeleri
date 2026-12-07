@@ -1,0 +1,2225 @@
+{
+  "slug": "shot-clock-24-en",
+  "lang": "en",
+  "category": "tarih",
+  "hook": "gizem",
+  "subject": "The NBA's 24-second shot clock: stalling (Pistons 19, Lakers 18 in 1950), Syracuse Nationals' formula 2,880 s / 120 shots, scrimmage test and adoption in 1954",
+  "voice": "guy",
+  "key": "Cm",
+  "visual": "image",
+  "image_style": {
+    "seed": 19542,
+    "subject": "a 1950s basketball player in a plain white sleeveless jersey without numbers or letters, plain white shorts and white canvas high-top sneakers, seen from behind, face not visible",
+    "setting": "early 1950s American indoor gymnasium, old polished wooden court, hazy warm tungsten light, no modern objects"
+  },
+  "youtube_title": "Basketball's shot clock isn't random… so why 24? 🏀",
+  "description": "Every pro game runs on a 24-second clock. But that number was not random: in 1954, one team in Syracuse worked it out because the game had a problem.\n\nCan you guess where 24 comes from before the end?\n\nVisuals are illustrative; the story is true.\nImages made with AI.\n\nSources:\n- https://www.nba.com/news/history-season-review-1954-55\n- https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan\n- https://time.com/3542567/shot-clock-nba\n- https://99percentinvisible.org/episode/episode-77-game-changer/\n- https://nccnews.newhouse.syr.edu/how-syracuse-introduced-the-shot-clock-and-changed-basketball-forever/\n- https://en.wikipedia.org/wiki/Shot_clock\n\n#shorts #truestory #basketball #nba #shotclock",
+  "tags": [
+    "shot clock",
+    "24 second shot clock",
+    "basketball",
+    "NBA history",
+    "Syracuse Nationals",
+    "1954",
+    "basketball rules",
+    "sports history",
+    "Pistons Lakers 19-18",
+    "true story",
+    "amazing but true",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.2,
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#120c08"
+          ],
+          [
+            700,
+            "#3a2a1c"
+          ],
+          [
+            1150,
+            "#a07a52"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          560,
+          "#ffd8a0",
+          0.5,
+          0.8
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1235,
+          "h": 330,
+          "arm": "hold",
+          "color": "#14100c",
+          "rim": "#ffd8a0",
+          "motion": "walk",
+          "speed": 50
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "24 SECONDS",
+          "y": 380,
+          "size": 120,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "WHY 24?",
+          "y": 550,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "tom",
+          "at": 0.45
+        },
+        {
+          "type": "tom",
+          "at": 0.85
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You bring the ball up. Twenty-four seconds to shoot.",
+          "cap": "You bring the ball up. *24 seconds* to shoot."
+        },
+        {
+          "tts": "But why twenty-four?",
+          "cap": "But *why twenty-four?*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "legs and hands only close-up of a player in plain dark grey shorts and plain white sneakers dribbling a plain orange basketball on a polished wooden indoor court, ball mid-bounce, warm arena light, side view, plain, unbranded, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "durgun",
+      "mood": "calm",
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#0c0a10"
+          ],
+          [
+            700,
+            "#2a2430"
+          ],
+          [
+            1150,
+            "#6a5a50"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          520,
+          "#ffd8a0",
+          0.45,
+          0.7
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 380,
+          "y": 1240,
+          "h": 320,
+          "arm": "hold",
+          "color": "#14161c",
+          "rim": "#ffd8a0"
+        },
+        {
+          "type": "person",
+          "x": 560,
+          "y": 1240,
+          "h": 300,
+          "arm": "pocket",
+          "color": "#14161c",
+          "rim": "#ffd8a0"
+        },
+        {
+          "type": "person",
+          "x": 720,
+          "y": 1240,
+          "h": 310,
+          "color": "#14161c",
+          "rim": "#ffd8a0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1950 · NO SHOT CLOCK",
+          "y": 300,
+          "at": 0.1,
+          "dot": "red"
+        },
+        {
+          "type": "big",
+          "text": "19-18",
+          "y": 460,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1:0.3"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1:0.3",
+          "dur": 0.4,
+          "amp": 8
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.3",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Back then, teams just hold the ball.",
+          "cap": "Back then, teams just *hold the ball.*"
+        },
+        {
+          "tts": "One game ends nineteen to eighteen.",
+          "cap": "One game ends *19 to 18.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing still near half court holding a brown leather basketball at his hip while other players in plain dark jerseys wait motionless around him, nobody moving, {setting}, wide shot from behind, no text, no labels, no numbers, no scoreboard"
+      }
+    },
+    {
+      "id": "sahip",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 0.82
+        },
+        "camera": {
+          "pos": [
+            0.6,
+            2.75,
+            5.3
+          ],
+          "look": [
+            0.6,
+            1.15,
+            -0.6
+          ],
+          "fov": 46,
+          "to": {
+            "pos": [
+              0.6,
+              2.65,
+              5.0
+            ],
+            "look": [
+              0.6,
+              1.15,
+              -0.6
+            ],
+            "fov": 46,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "owner",
+            "x": -1.0,
+            "z": -1.5,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  -0.1,
+                  -1.5
+                ],
+                "dur": 0.9
+              },
+              {
+                "at": 0.95,
+                "anim": "turn",
+                "to": 25,
+                "dur": 0.4
+              },
+              {
+                "at": "line:0:0.6",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "ball",
+            "shape": "sphere",
+            "size": [
+              0.24,
+              0.24,
+              0.24
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.5,
+              0,
+              -0.42
+            ],
+            "at": "line:0:0.15",
+            "pop": 0.35
+          },
+          {
+            "id": "sw_base",
+            "shape": "box",
+            "size": [
+              0.12,
+              0.02,
+              0.07
+            ],
+            "color": "#2a2c30",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0,
+              -0.53
+            ]
+          },
+          {
+            "id": "sw_body",
+            "shape": "cylinder",
+            "size": [
+              0.26,
+              0.04,
+              0.26
+            ],
+            "color": "#b8bcc4",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.15,
+              -0.55
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 32
+          },
+          {
+            "id": "sw_face",
+            "shape": "cylinder",
+            "size": [
+              0.225,
+              0.01,
+              0.225
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.15,
+              -0.51
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 32
+          },
+          {
+            "id": "sw_crown",
+            "shape": "cylinder",
+            "size": [
+              0.04,
+              0.035,
+              0.04
+            ],
+            "color": "#9a9ea6",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.28,
+              -0.53
+            ],
+            "seg": 16
+          },
+          {
+            "id": "sw_12",
+            "shape": "box",
+            "size": [
+              0.01,
+              0.022,
+              0.01
+            ],
+            "color": "#2a2c30",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.23500000000000004,
+              -0.497
+            ]
+          },
+          {
+            "id": "sw_tick",
+            "shape": "box",
+            "size": [
+              0.02,
+              0.02,
+              0.01
+            ],
+            "color": "#d0302a",
+            "attach": "bench",
+            "pos": [
+              1.0558,
+              0.0631,
+              -0.497
+            ]
+          },
+          {
+            "id": "sw_hand",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.1,
+              0.01
+            ],
+            "color": "#141414",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.15,
+              -0.495
+            ],
+            "rot": [
+              0,
+              0,
+              -144
+            ]
+          },
+          {
+            "id": "sw_pin",
+            "shape": "cylinder",
+            "size": [
+              0.022,
+              0.012,
+              0.022
+            ],
+            "color": "#141414",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.15,
+              -0.495
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 16
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1954 · SYRACUSE NATIONALS",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "TIME LIMIT",
+          "x": 540,
+          "y": 440,
+          "size": 120,
+          "color": "gold",
+          "at": "line:0:0.62"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.62",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.15"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.62",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You run the Syracuse Nationals and want a time limit.",
+          "cap": "You run the *Syracuse Nationals* and want a *time limit.*"
+        }
+      ]
+    },
+    {
+      "id": "atis",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb070",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff0dc",
+          "fog": "#1e1812",
+          "exposure": 0.8
+        },
+        "camera": {
+          "pos": [
+            0.6,
+            2.7,
+            5.1
+          ],
+          "look": [
+            0.6,
+            1.15,
+            -0.6
+          ],
+          "fov": 46,
+          "to": {
+            "pos": [
+              0.6,
+              2.6,
+              4.8
+            ],
+            "look": [
+              0.6,
+              1.15,
+              -0.6
+            ],
+            "fov": 46,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "owner",
+            "x": -0.1,
+            "z": -1.5,
+            "yaw": 25,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.2",
+                "anim": "turn",
+                "to": 45,
+                "dur": 0.5
+              },
+              {
+                "at": "line:0:0.85",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "pp0",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.01,
+              0.19
+            ],
+            "color": "#e8e2d0",
+            "attach": "bench",
+            "pos": [
+              0.32,
+              0.0,
+              -0.2
+            ],
+            "rot": [
+              0,
+              -6,
+              0
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.3
+          },
+          {
+            "id": "pp1",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.01,
+              0.19
+            ],
+            "color": "#f2ecdc",
+            "attach": "bench",
+            "pos": [
+              0.32,
+              0.01,
+              -0.2
+            ],
+            "rot": [
+              0,
+              4,
+              0
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.3
+          },
+          {
+            "id": "pp2",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.01,
+              0.19
+            ],
+            "color": "#ebe5d4",
+            "attach": "bench",
+            "pos": [
+              0.32,
+              0.02,
+              -0.2
+            ],
+            "rot": [
+              0,
+              -2,
+              0
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.3
+          },
+          {
+            "id": "a0",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.2,
+              0,
+              -0.66
+            ],
+            "at": "line:0:0.42",
+            "pop": 0.25
+          },
+          {
+            "id": "a1",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.32,
+              0,
+              -0.66
+            ],
+            "at": "line:0:0.48",
+            "pop": 0.25
+          },
+          {
+            "id": "a2",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.44,
+              0,
+              -0.66
+            ],
+            "at": "line:0:0.54",
+            "pop": 0.25
+          },
+          {
+            "id": "a3",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.56,
+              0,
+              -0.66
+            ],
+            "at": "line:0:0.60",
+            "pop": 0.25
+          },
+          {
+            "id": "a4",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.68,
+              0,
+              -0.66
+            ],
+            "at": "line:0:0.66",
+            "pop": 0.25
+          },
+          {
+            "id": "a5",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.8,
+              0,
+              -0.66
+            ],
+            "at": "line:0:0.72",
+            "pop": 0.25
+          },
+          {
+            "id": "b0",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#a84a1e",
+            "attach": "bench",
+            "pos": [
+              0.2,
+              0,
+              -0.46
+            ],
+            "at": "line:0:0.80",
+            "pop": 0.25
+          },
+          {
+            "id": "b1",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#a84a1e",
+            "attach": "bench",
+            "pos": [
+              0.32,
+              0,
+              -0.46
+            ],
+            "at": "line:0:0.83",
+            "pop": 0.25
+          },
+          {
+            "id": "b2",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#a84a1e",
+            "attach": "bench",
+            "pos": [
+              0.44,
+              0,
+              -0.46
+            ],
+            "at": "line:0:0.86",
+            "pop": 0.25
+          },
+          {
+            "id": "b3",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#a84a1e",
+            "attach": "bench",
+            "pos": [
+              0.56,
+              0,
+              -0.46
+            ],
+            "at": "line:0:0.89",
+            "pop": 0.25
+          },
+          {
+            "id": "b4",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#a84a1e",
+            "attach": "bench",
+            "pos": [
+              0.68,
+              0,
+              -0.46
+            ],
+            "at": "line:0:0.92",
+            "pop": 0.25
+          },
+          {
+            "id": "b5",
+            "shape": "sphere",
+            "size": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "color": "#a84a1e",
+            "attach": "bench",
+            "pos": [
+              0.8,
+              0,
+              -0.46
+            ],
+            "at": "line:0:0.95",
+            "pop": 0.25
+          },
+          {
+            "id": "sw_base",
+            "shape": "box",
+            "size": [
+              0.12,
+              0.02,
+              0.07
+            ],
+            "color": "#2a2c30",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0,
+              -0.53
+            ]
+          },
+          {
+            "id": "sw_body",
+            "shape": "cylinder",
+            "size": [
+              0.26,
+              0.04,
+              0.26
+            ],
+            "color": "#b8bcc4",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.15,
+              -0.55
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 32
+          },
+          {
+            "id": "sw_face",
+            "shape": "cylinder",
+            "size": [
+              0.225,
+              0.01,
+              0.225
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.15,
+              -0.51
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 32
+          },
+          {
+            "id": "sw_crown",
+            "shape": "cylinder",
+            "size": [
+              0.04,
+              0.035,
+              0.04
+            ],
+            "color": "#9a9ea6",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.28,
+              -0.53
+            ],
+            "seg": 16
+          },
+          {
+            "id": "sw_12",
+            "shape": "box",
+            "size": [
+              0.01,
+              0.022,
+              0.01
+            ],
+            "color": "#2a2c30",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.23500000000000004,
+              -0.497
+            ]
+          },
+          {
+            "id": "sw_tick",
+            "shape": "box",
+            "size": [
+              0.02,
+              0.02,
+              0.01
+            ],
+            "color": "#d0302a",
+            "attach": "bench",
+            "pos": [
+              1.0558,
+              0.0631,
+              -0.497
+            ]
+          },
+          {
+            "id": "sw_hand",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.1,
+              0.01
+            ],
+            "color": "#141414",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.15,
+              -0.495
+            ],
+            "rot": [
+              0,
+              0,
+              -144
+            ]
+          },
+          {
+            "id": "sw_pin",
+            "shape": "cylinder",
+            "size": [
+              0.022,
+              0.012,
+              0.022
+            ],
+            "color": "#141414",
+            "attach": "bench",
+            "pos": [
+              1.0,
+              0.15,
+              -0.495
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 16
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "60 A TEAM",
+          "x": 600,
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.4",
+          "until": "line:0:0.8"
+        },
+        {
+          "type": "big",
+          "text": "120 A GAME",
+          "x": 600,
+          "y": 380,
+          "size": 120,
+          "color": "gold",
+          "at": "line:0:0.8"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.8",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.05"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.42"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.8",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Good games had about sixty shots a team, one hundred twenty total.",
+          "cap": "Good games had about *60 shots a team*, *120 total.*"
+        }
+      ]
+    },
+    {
+      "id": "dakika",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06080c"
+          ],
+          [
+            1920,
+            "#121a24"
+          ]
+        ],
+        "glow": [
+          540,
+          640,
+          560,
+          "#3a5a80",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "counter",
+          "to": 48,
+          "unit": "MIN",
+          "label": "ONE GAME",
+          "y": 470,
+          "size": 150,
+          "color": "white",
+          "dur": 0.8,
+          "at": "line:0:0.05"
+        },
+        {
+          "type": "big",
+          "text": "2,880 SEC",
+          "y": 760,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.45"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.05"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.45",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Forty-eight minutes: two thousand eight hundred eighty seconds.",
+          "cap": "48 minutes: *2,880 seconds.*"
+        }
+      ]
+    },
+    {
+      "id": "bolme",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a10"
+          ],
+          [
+            900,
+            "#1e1a22"
+          ],
+          [
+            1210,
+            "#2a2430"
+          ],
+          [
+            1215,
+            "#0e0c12"
+          ],
+          [
+            1920,
+            "#08070a"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#9fbfff",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffc87a",
+          "fog": "#16141c",
+          "exposure": 0.9
+        },
+        "camera": {
+          "pos": [
+            0.85,
+            2.6,
+            4.9
+          ],
+          "look": [
+            0.85,
+            1.15,
+            -0.5
+          ],
+          "fov": 46,
+          "to": {
+            "pos": [
+              0.85,
+              2.5,
+              4.6
+            ],
+            "look": [
+              0.85,
+              1.15,
+              -0.5
+            ],
+            "fov": 46,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "owner",
+            "x": 1.85,
+            "z": -1.6,
+            "yaw": -30,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:1:0.3",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "c_base",
+            "shape": "box",
+            "size": [
+              0.22,
+              0.03,
+              0.1
+            ],
+            "color": "#2a2c30",
+            "attach": "bench",
+            "pos": [
+              0.75,
+              0,
+              -0.525
+            ]
+          },
+          {
+            "id": "c_body",
+            "shape": "cylinder",
+            "size": [
+              0.56,
+              0.05,
+              0.56
+            ],
+            "color": "#8a8e96",
+            "attach": "bench",
+            "pos": [
+              0.75,
+              0.31000000000000005,
+              -0.55
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 40
+          },
+          {
+            "id": "c_face",
+            "shape": "cylinder",
+            "size": [
+              0.51,
+              0.01,
+              0.51
+            ],
+            "color": "#f2efe6",
+            "attach": "bench",
+            "pos": [
+              0.75,
+              0.31000000000000005,
+              -0.5
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 40
+          },
+          {
+            "id": "c_12",
+            "shape": "box",
+            "size": [
+              0.016,
+              0.04,
+              0.01
+            ],
+            "color": "#2a2c30",
+            "attach": "bench",
+            "pos": [
+              0.75,
+              0.5150000000000001,
+              -0.487
+            ]
+          },
+          {
+            "id": "c_hand",
+            "shape": "box",
+            "size": [
+              0.02,
+              0.22000000000000003,
+              0.01
+            ],
+            "color": "#141414",
+            "attach": "bench",
+            "pos": [
+              0.75,
+              0.31000000000000005,
+              -0.485
+            ],
+            "track": [
+              {
+                "at": "line:0:0.12",
+                "rot": [
+                  0,
+                  0,
+                  -90.0
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.27",
+                "rot": [
+                  0,
+                  0,
+                  -180.0
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.42",
+                "rot": [
+                  0,
+                  0,
+                  -270.0
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.57",
+                "rot": [
+                  0,
+                  0,
+                  -360.0
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:1:0.05",
+                "rot": [
+                  0,
+                  0,
+                  -144
+                ],
+                "dur": 0.45
+              }
+            ]
+          },
+          {
+            "id": "c_pin",
+            "shape": "cylinder",
+            "size": [
+              0.04,
+              0.012,
+              0.04
+            ],
+            "color": "#141414",
+            "attach": "bench",
+            "pos": [
+              0.75,
+              0.31000000000000005,
+              -0.483
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 16
+          },
+          {
+            "id": "c_gold",
+            "shape": "sphere",
+            "size": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "color": "#ffd060",
+            "attach": "bench",
+            "pos": [
+              0.8852,
+              0.0989,
+              -0.485
+            ],
+            "glow": true,
+            "at": "line:1:0.4",
+            "pop": 0.3
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "2,880 / 120",
+          "x": 500,
+          "y": 380,
+          "size": 120,
+          "color": "white",
+          "at": "line:0:0.1",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "= 24",
+          "x": 500,
+          "y": 380,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.07
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.12"
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.42"
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Now divide by one hundred twenty...",
+          "cap": "Now divide by *120...*"
+        },
+        {
+          "tts": "Twenty-four.",
+          "cap": "*Twenty-four.*",
+          "style": "big"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "mood": "drive",
+      "wind": 0.2,
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#1a2230"
+          ],
+          [
+            800,
+            "#5a6a6a"
+          ],
+          [
+            1150,
+            "#d8c8a0"
+          ]
+        ],
+        "glow": [
+          540,
+          920,
+          520,
+          "#ffe0a0",
+          0.45,
+          0.8
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1240,
+          "h": 320,
+          "arm": "wave",
+          "color": "#14161c",
+          "rim": "#ffe0a0"
+        },
+        {
+          "type": "person",
+          "x": 640,
+          "y": 1240,
+          "h": 300,
+          "color": "#14161c",
+          "rim": "#ffe0a0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1954 · SCRIMMAGE IN SYRACUSE",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "WILL IT WORK?",
+          "y": 460,
+          "size": 95,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "FOLLOW",
+          "y": 460,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "line:2"
+        },
+        {
+          "type": "big",
+          "text": "WHOLE LEAGUE",
+          "y": 460,
+          "size": 120,
+          "color": "gold",
+          "at": "line:2:0.4"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "swish",
+          "at": "line:1"
+        },
+        {
+          "type": "impact",
+          "at": "line:2:0.4",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "But will it work?",
+          "cap": "But will it *work?*"
+        },
+        {
+          "tts": "Stories like this, every day. Follow.",
+          "cap": "Stories like this, every day. *Follow.*"
+        },
+        {
+          "tts": "Soon, the whole league adopts it.",
+          "cap": "Soon, the *whole league* adopts it."
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, distant figure seen from behind rising for a jump shot in a small old high school gymnasium during a summer practice game, other players in plain dark jerseys watching, tall windows with golden evening light, {setting}, wide shot from behind, no text, no labels, no numbers, no scoreboard"
+      }
+    },
+    {
+      "id": "sonuc",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a10"
+          ],
+          [
+            900,
+            "#1e1a22"
+          ],
+          [
+            1210,
+            "#2a2430"
+          ],
+          [
+            1215,
+            "#0e0c12"
+          ],
+          [
+            1920,
+            "#08070a"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffd060",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "embers"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffd8a0",
+          "fog": "#141820",
+          "exposure": 0.95
+        },
+        "camera": {
+          "pos": [
+            0.95,
+            2.45,
+            4.4
+          ],
+          "look": [
+            0.95,
+            1.15,
+            -0.5
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.95,
+              2.35,
+              4.1
+            ],
+            "look": [
+              0.95,
+              1.15,
+              -0.5
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [],
+        "props": [
+          {
+            "id": "h_pole",
+            "shape": "cylinder",
+            "size": [
+              0.035,
+              0.62,
+              0.035
+            ],
+            "color": "#3a3f45",
+            "attach": "bench",
+            "pos": [
+              1.4,
+              0,
+              -0.76
+            ],
+            "seg": 12
+          },
+          {
+            "id": "h_board",
+            "shape": "box",
+            "size": [
+              0.36,
+              0.24,
+              0.02
+            ],
+            "color": "#eeeae0",
+            "attach": "bench",
+            "pos": [
+              1.4,
+              0.56,
+              -0.72
+            ]
+          },
+          {
+            "id": "h_sq",
+            "shape": "box",
+            "size": [
+              0.12,
+              0.08,
+              0.01
+            ],
+            "color": "#c03a2a",
+            "attach": "bench",
+            "pos": [
+              1.4,
+              0.6,
+              -0.709
+            ]
+          },
+          {
+            "id": "h_sq2",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.064,
+              0.01
+            ],
+            "color": "#eeeae0",
+            "attach": "bench",
+            "pos": [
+              1.4,
+              0.608,
+              -0.708
+            ]
+          },
+          {
+            "id": "h_rim",
+            "shape": "torus",
+            "size": [
+              0.17,
+              0.014,
+              0.17
+            ],
+            "color": "#d0541e",
+            "attach": "bench",
+            "pos": [
+              1.4,
+              0.6,
+              -0.62
+            ]
+          },
+          {
+            "id": "h_arm",
+            "shape": "box",
+            "size": [
+              0.02,
+              0.012,
+              0.02
+            ],
+            "color": "#d0541e",
+            "attach": "bench",
+            "pos": [
+              1.4,
+              0.6,
+              -0.705
+            ]
+          },
+          {
+            "id": "col_a",
+            "shape": "box",
+            "size": [
+              0.16,
+              0.3,
+              0.16
+            ],
+            "color": "#7a7e86",
+            "attach": "bench",
+            "pos": [
+              0.35,
+              0,
+              -0.62
+            ],
+            "at": "line:0:0.15",
+            "pop": 0.5
+          },
+          {
+            "id": "col_b",
+            "shape": "box",
+            "size": [
+              0.16,
+              0.351,
+              0.16
+            ],
+            "color": "#d9a43a",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0,
+              -0.62
+            ],
+            "at": "line:0:0.45",
+            "pop": 0.6
+          },
+          {
+            "id": "s0",
+            "shape": "sphere",
+            "size": [
+              0.09,
+              0.09,
+              0.09
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.35,
+              0,
+              -0.3
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.08",
+                "pos": [
+                  0.875,
+                  1.87,
+                  -0.5
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.18",
+                "pos": [
+                  1.4,
+                  1.51,
+                  -0.62
+                ],
+                "dur": 0.25
+              },
+              {
+                "at": "line:0:0.24",
+                "pos": [
+                  1.4,
+                  0.85,
+                  -0.52
+                ],
+                "dur": 0.3
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "shape": "sphere",
+            "size": [
+              0.09,
+              0.09,
+              0.09
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0,
+              -0.3
+            ],
+            "at": "line:0:0.35",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:0:0.38",
+                "pos": [
+                  0.975,
+                  1.87,
+                  -0.5
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:0:0.48",
+                "pos": [
+                  1.4,
+                  1.51,
+                  -0.62
+                ],
+                "dur": 0.25
+              },
+              {
+                "at": "line:0:0.54",
+                "pos": [
+                  1.4,
+                  0.85,
+                  -0.52
+                ],
+                "dur": 0.3
+              }
+            ]
+          },
+          {
+            "id": "s2",
+            "shape": "sphere",
+            "size": [
+              0.09,
+              0.09,
+              0.09
+            ],
+            "color": "#c8622a",
+            "attach": "bench",
+            "pos": [
+              0.45,
+              0,
+              -0.3
+            ],
+            "at": "line:1:0.0",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.03",
+                "pos": [
+                  0.925,
+                  1.87,
+                  -0.5
+                ],
+                "dur": 0.35
+              },
+              {
+                "at": "line:1:0.13",
+                "pos": [
+                  1.4,
+                  1.51,
+                  -0.62
+                ],
+                "dur": 0.25
+              },
+              {
+                "at": "line:1:0.19",
+                "pos": [
+                  1.4,
+                  0.85,
+                  -0.52
+                ],
+                "dur": 0.3
+              }
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "+14 POINTS",
+          "x": 480,
+          "y": 380,
+          "size": 120,
+          "color": "gold",
+          "at": "line:0:0.5",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "MORE FANS",
+          "x": 480,
+          "y": 380,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.5",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.1"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.5",
+          "gain": 0.7
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.4"
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.2"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Scoring jumps nearly fourteen points a game.",
+          "cap": "Scoring jumps nearly *14 points* a game."
+        },
+        {
+          "tts": "Crowds grow.",
+          "cap": "*Crowds grow.*"
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#1a1a2a"
+          ],
+          [
+            700,
+            "#5a4a5a"
+          ],
+          [
+            1150,
+            "#c89070"
+          ]
+        ],
+        "glow": [
+          540,
+          1000,
+          560,
+          "#ffc890",
+          0.55,
+          0.7
+        ],
+        "mid": {
+          "type": "none"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "SHOT CLOCK",
+          "sub": "SYRACUSE · 1954",
+          "y": 520,
+          "size": 105,
+          "at": 0.3
+        },
+        {
+          "type": "outro",
+          "at": "line:0:0.35",
+          "y": 780,
+          "footer": "True story · Visuals are illustrative · Images made with AI",
+          "cta": "A true story every day · FOLLOW"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Follow... and next time, you bring the ball up.",
+          "cap": "*Follow...* and next time, you bring the ball up."
+        }
+      ],
+      "image": {
+        "prompt": "a single plain orange basketball resting on the center circle of an empty polished wooden court, one warm spotlight from above, dark empty stands in haze, {setting}, low wide shot, plain, unbranded, no text, no labels, no numbers, no scoreboard"
+      }
+    }
+  ]
+}
