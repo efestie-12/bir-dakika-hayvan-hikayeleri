@@ -1,0 +1,2966 @@
+{
+  "slug": "windshield-wiper-anderson-en",
+  "lang": "en",
+  "category": "bilim",
+  "hook": "gizem",
+  "subject": "Mary Anderson's windshield wiper: a New York streetcar ride in winter, U.S. patent 743,801 (1903), turned down by a Canadian firm, patent expired 1920",
+  "voice": "guy",
+  "key": "Bm",
+  "visual": "image",
+  "image_style": {
+    "seed": 19031,
+    "subject": "a woman in a long dark green wool coat, a wide-brimmed dark felt hat and brown leather gloves, seen from behind, face not visible",
+    "setting": "early 1900s winter, falling snow, cold blue-grey overcast light, no modern objects"
+  },
+  "youtube_title": "Drivers couldn't see… so why was her fix turned down? 🌧️",
+  "description": "Every time it rains, you use her idea without thinking. It started with a cold ride on a New York streetcar in the snow.\n\nWould you have bought her idea in 1905?\n\nVisuals are illustrative; the story is true.\nImages made with AI.\n\nSources:\n- https://www.invent.org/blog/inventors/mary-anderson-windshield-wipers\n- https://lemelson.mit.edu/resources/mary-anderson\n- https://encyclopediaofalabama.org/?p=16382\n- https://www.history.com/this-day-in-history/november-10/mary-anderson-patents-windshield-wiper\n- https://popsci.com/technology/windshield-wiper-history-mary-anderson\n- https://en.wikipedia.org/wiki/Mary_Anderson_(inventor)\n\n#shorts #truestory #inventions #windshieldwiper #history",
+  "tags": [
+    "windshield wiper",
+    "windshield wiper history",
+    "Mary Anderson",
+    "Mary Anderson inventor",
+    "1903",
+    "streetcar",
+    "New York",
+    "Alabama",
+    "inventions",
+    "women inventors",
+    "science history",
+    "true story",
+    "amazing but true",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#05070d"
+          ],
+          [
+            700,
+            "#141c2a"
+          ],
+          [
+            1150,
+            "#3a4656"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          520,
+          "#9fb8d8",
+          0.45,
+          0.7
+        ]
+      },
+      "fx": [
+        "rain"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "truck",
+          "x": 520,
+          "y": 1240,
+          "h": 200,
+          "w": 460,
+          "color": "#10131a",
+          "rim": "#9fb8d8",
+          "speed": 30
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SWISH",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "NOT WORTH IT?",
+          "y": 550,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "swish",
+          "at": 0.4
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You flick on your wipers in the rain.",
+          "cap": "You flick on your *wipers* in the rain."
+        },
+        {
+          "tts": "But one company said they weren't worth selling.",
+          "cap": "But one company said they *weren't worth selling.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "view from inside a parked car through a rain-covered windshield, one plain black wiper blade mid-sweep leaving a clear arc in the raindrops, blurred grey trees outside, soft overcast daylight, plain, unbranded, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "tramvay",
+      "mood": "calm",
+      "wind": 0.5,
+      "backdrop": {
+        "preset": "snow_village",
+        "sky": [
+          [
+            -200,
+            "#2a3442"
+          ],
+          [
+            700,
+            "#6a7888"
+          ],
+          [
+            1150,
+            "#b8c4d0"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          520,
+          "#ffe0b0",
+          0.4,
+          0.7
+        ]
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "lamp",
+          "x": 760,
+          "y": 1240,
+          "h": 300
+        },
+        {
+          "type": "person",
+          "x": 250,
+          "y": 1240,
+          "h": 300,
+          "hat": "hat",
+          "coat": true,
+          "color": "#1a1c22",
+          "rim": "#ffe0b0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "NEW YORK CITY · WINTER",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.1
+        }
+      ],
+      "lines": [
+        {
+          "tts": "You're Mary Anderson, on a snowy New York streetcar.",
+          "cap": "You're *Mary Anderson*, on a snowy *New York streetcar.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing in falling snow beside an old wooden electric streetcar with warm lit windows and no signs, cobblestones under snow, {setting}, wide shot from behind, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "surucu",
+      "mood": "build",
+      "wind": 0.7,
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#0a0c12"
+          ],
+          [
+            700,
+            "#26303c"
+          ],
+          [
+            1150,
+            "#8a8a84"
+          ]
+        ],
+        "glow": [
+          540,
+          960,
+          520,
+          "#d8e0f0",
+          0.45,
+          0.7
+        ]
+      },
+      "fx": [
+        "blizzard"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pany": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1235,
+          "h": 320,
+          "arm": "point",
+          "coat": true,
+          "color": "#14161c",
+          "rim": "#d8e0f0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "BY HAND",
+          "y": 420,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.5"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.5",
+          "dur": 0.4,
+          "amp": 8
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.45"
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.7"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "The driver keeps clearing the glass by hand.",
+          "cap": "The driver keeps clearing the glass *by hand.*"
+        }
+      ],
+      "image": {
+        "prompt": "close-up of the snow-crusted front window of an old wooden electric streetcar seen from outside, one gloved hand wiping a small clear patch through the sleet, {setting}, hands only close-up, no text, no labels, no numbers, no signs"
+      }
+    },
+    {
+      "id": "tasarim",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 0.82
+        },
+        "camera": {
+          "pos": [
+            0.5,
+            2.55,
+            4.7
+          ],
+          "look": [
+            0.5,
+            1.2,
+            -0.6
+          ],
+          "fov": 46,
+          "to": {
+            "pos": [
+              0.5,
+              2.45,
+              4.4
+            ],
+            "look": [
+              0.5,
+              1.2,
+              -0.6
+            ],
+            "fov": 46,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "mary",
+            "x": -1.0,
+            "z": -1.5,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  -0.35,
+                  -1.5
+                ],
+                "dur": 0.9
+              },
+              {
+                "at": 0.95,
+                "anim": "turn",
+                "to": 25,
+                "dur": 0.4
+              },
+              {
+                "at": "line:0:0.55",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "glass",
+            "shape": "box",
+            "size": [
+              0.72,
+              0.46,
+              0.015
+            ],
+            "color": "#9fc0d8",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.03,
+              -0.55
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "fr_b",
+            "shape": "box",
+            "size": [
+              0.78,
+              0.03,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0,
+              -0.55
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "fr_t",
+            "shape": "box",
+            "size": [
+              0.78,
+              0.03,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.49,
+              -0.55
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "fr_l",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.49,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.22499999999999998,
+              0.0,
+              -0.55
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "fr_r",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.49,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.975,
+              0.0,
+              -0.55
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn0",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.487,
+              0.117,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn1",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.697,
+              0.088,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn2",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.623,
+              0.199,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn3",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.317,
+              0.253,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn4",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.304,
+              0.225,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn5",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.325,
+              0.094,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn6",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.552,
+              0.374,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn7",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.359,
+              0.145,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn8",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.682,
+              0.42,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn9",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.649,
+              0.211,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn10",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.905,
+              0.078,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn11",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.829,
+              0.17,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn12",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.372,
+              0.105,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "sn13",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.477,
+              0.37,
+              -0.538
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.35
+          },
+          {
+            "id": "arm",
+            "shape": "cylinder",
+            "size": [
+              0.018,
+              0.4,
+              0.018
+            ],
+            "color": "#b8bcc4",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.045,
+              -0.528
+            ],
+            "rot": [
+              0,
+              0,
+              -62
+            ],
+            "seg": 12,
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.78",
+                "rot": [
+                  0,
+                  0,
+                  30
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "blade",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.34,
+              0.012
+            ],
+            "color": "#1c1e22",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.045,
+              -0.516
+            ],
+            "rot": [
+              0,
+              0,
+              -62
+            ],
+            "at": "line:0:0.5",
+            "pop": 0.3,
+            "track": [
+              {
+                "at": "line:0:0.78",
+                "rot": [
+                  0,
+                  0,
+                  30
+                ],
+                "dur": 0.5
+              }
+            ]
+          },
+          {
+            "id": "hub",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.03,
+              0.05
+            ],
+            "color": "#3a3f45",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.03,
+              -0.508
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 16,
+            "at": "line:0:0.5",
+            "pop": 0.3
+          },
+          {
+            "id": "car_body",
+            "shape": "box",
+            "size": [
+              0.22,
+              0.06,
+              0.11
+            ],
+            "color": "#7a2e22",
+            "attach": "bench",
+            "pos": [
+              1.05,
+              0.025,
+              -0.2
+            ]
+          },
+          {
+            "id": "car_cab",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.06,
+              0.1
+            ],
+            "color": "#5a2018",
+            "attach": "bench",
+            "pos": [
+              1.02,
+              0.085,
+              -0.2
+            ]
+          },
+          {
+            "id": "car_ws",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.05,
+              0.09
+            ],
+            "color": "#9fc0d8",
+            "attach": "bench",
+            "pos": [
+              1.072,
+              0.09,
+              -0.2
+            ]
+          },
+          {
+            "id": "car_wip",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.045,
+              0.012
+            ],
+            "color": "#e3be66",
+            "attach": "bench",
+            "pos": [
+              1.078,
+              0.092,
+              -0.19
+            ],
+            "rot": [
+              38,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "car_w0",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.02,
+              0.05
+            ],
+            "color": "#1a1a1c",
+            "attach": "bench",
+            "pos": [
+              0.98,
+              0.0,
+              -0.26
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 14
+          },
+          {
+            "id": "car_w1",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.02,
+              0.05
+            ],
+            "color": "#1a1a1c",
+            "attach": "bench",
+            "pos": [
+              1.12,
+              0.0,
+              -0.26
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 14
+          },
+          {
+            "id": "car_w2",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.02,
+              0.05
+            ],
+            "color": "#1a1a1c",
+            "attach": "bench",
+            "pos": [
+              0.98,
+              0.0,
+              -0.14
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 14
+          },
+          {
+            "id": "car_w3",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.02,
+              0.05
+            ],
+            "color": "#1a1a1c",
+            "attach": "bench",
+            "pos": [
+              1.12,
+              0.0,
+              -0.14
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 14
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "RUBBER",
+          "x": 540,
+          "y": 400,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:0:0.62"
+        },
+        {
+          "type": "big",
+          "text": "+ ARM",
+          "x": 540,
+          "y": 400,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.62"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.62",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.1"
+        },
+        {
+          "type": "tom",
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "whoosh",
+          "at": "line:0:0.78"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Back home, you design a rubber blade on a swinging arm.",
+          "cap": "Back home, you design a *rubber blade* on a *swinging arm.*"
+        }
+      ]
+    },
+    {
+      "id": "kol",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb070",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff0dc",
+          "fog": "#1e1812",
+          "exposure": 0.8
+        },
+        "camera": {
+          "pos": [
+            0.4,
+            2.45,
+            4.4
+          ],
+          "look": [
+            0.4,
+            1.2,
+            -0.5
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.45,
+              2.35,
+              4.1
+            ],
+            "look": [
+              0.4,
+              1.2,
+              -0.5
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "mary",
+            "x": -0.35,
+            "z": -1.5,
+            "yaw": 25,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.2",
+                "anim": "turn",
+                "to": 50,
+                "dur": 0.5
+              },
+              {
+                "at": "line:0:0.7",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "glass",
+            "shape": "box",
+            "size": [
+              0.72,
+              0.46,
+              0.015
+            ],
+            "color": "#9fc0d8",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.03,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_b",
+            "shape": "box",
+            "size": [
+              0.78,
+              0.03,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_t",
+            "shape": "box",
+            "size": [
+              0.78,
+              0.03,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.49,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_l",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.49,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.22499999999999998,
+              0.0,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_r",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.49,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.975,
+              0.0,
+              -0.55
+            ]
+          },
+          {
+            "id": "sn0",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.425,
+              0.426,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.433",
+                "pos": [
+                  0.425,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn1",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.361,
+              0.328,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.383",
+                "pos": [
+                  0.361,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn2",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.335,
+              0.154,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.363",
+                "pos": [
+                  0.335,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn3",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.919,
+              0.14,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.819",
+                "pos": [
+                  0.919,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn4",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.691,
+              0.234,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.641",
+                "pos": [
+                  0.691,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn5",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.57,
+              0.248,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.547",
+                "pos": [
+                  0.57,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn6",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.403,
+              0.376,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.416",
+                "pos": [
+                  0.403,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn7",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.337,
+              0.149,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.365",
+                "pos": [
+                  0.337,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn8",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.293,
+              0.161,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.33",
+                "pos": [
+                  0.293,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn9",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.541,
+              0.403,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.524",
+                "pos": [
+                  0.541,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn10",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.523,
+              0.103,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.51",
+                "pos": [
+                  0.523,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn11",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.445,
+              0.437,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.449",
+                "pos": [
+                  0.445,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn12",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.32,
+              0.296,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.351",
+                "pos": [
+                  0.32,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "sn13",
+            "shape": "sphere",
+            "size": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "color": "#f4f8fc",
+            "attach": "bench",
+            "pos": [
+              0.521,
+              0.311,
+              -0.538
+            ],
+            "track": [
+              {
+                "at": "line:0:0.508",
+                "pos": [
+                  0.521,
+                  0.92,
+                  -0.75
+                ],
+                "dur": 0.25
+              }
+            ]
+          },
+          {
+            "id": "arm",
+            "shape": "cylinder",
+            "size": [
+              0.018,
+              0.4,
+              0.018
+            ],
+            "color": "#b8bcc4",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.045,
+              -0.528
+            ],
+            "rot": [
+              0,
+              0,
+              -62
+            ],
+            "seg": 12,
+            "track": [
+              {
+                "at": "line:0:0.3",
+                "rot": [
+                  0,
+                  0,
+                  62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.42",
+                "rot": [
+                  0,
+                  0,
+                  -62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.54",
+                "rot": [
+                  0,
+                  0,
+                  62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.66",
+                "rot": [
+                  0,
+                  0,
+                  -62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.78",
+                "rot": [
+                  0,
+                  0,
+                  62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.9",
+                "rot": [
+                  0,
+                  0,
+                  -62
+                ],
+                "dur": 0.32
+              }
+            ]
+          },
+          {
+            "id": "blade",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.34,
+              0.012
+            ],
+            "color": "#1c1e22",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.045,
+              -0.516
+            ],
+            "rot": [
+              0,
+              0,
+              -62
+            ],
+            "track": [
+              {
+                "at": "line:0:0.3",
+                "rot": [
+                  0,
+                  0,
+                  62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.42",
+                "rot": [
+                  0,
+                  0,
+                  -62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.54",
+                "rot": [
+                  0,
+                  0,
+                  62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.66",
+                "rot": [
+                  0,
+                  0,
+                  -62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.78",
+                "rot": [
+                  0,
+                  0,
+                  62
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.9",
+                "rot": [
+                  0,
+                  0,
+                  -62
+                ],
+                "dur": 0.32
+              }
+            ]
+          },
+          {
+            "id": "hub",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.03,
+              0.05
+            ],
+            "color": "#3a3f45",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.03,
+              -0.508
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 16
+          },
+          {
+            "id": "lev_base",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.04,
+              0.1
+            ],
+            "color": "#3a3f45",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0,
+              -0.25
+            ]
+          },
+          {
+            "id": "lever",
+            "shape": "cylinder",
+            "size": [
+              0.022,
+              0.28,
+              0.022
+            ],
+            "color": "#8a5a32",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.04,
+              -0.25
+            ],
+            "rot": [
+              0,
+              0,
+              28
+            ],
+            "seg": 10,
+            "track": [
+              {
+                "at": "line:0:0.3",
+                "rot": [
+                  0,
+                  0,
+                  -27.900000000000002
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.42",
+                "rot": [
+                  0,
+                  0,
+                  27.900000000000002
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.54",
+                "rot": [
+                  0,
+                  0,
+                  -27.900000000000002
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.66",
+                "rot": [
+                  0,
+                  0,
+                  27.900000000000002
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.78",
+                "rot": [
+                  0,
+                  0,
+                  -27.900000000000002
+                ],
+                "dur": 0.32
+              },
+              {
+                "at": "line:0:0.9",
+                "rot": [
+                  0,
+                  0,
+                  27.900000000000002
+                ],
+                "dur": 0.32
+              }
+            ]
+          },
+          {
+            "id": "rod",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.012,
+              0.27
+            ],
+            "color": "#7a7068",
+            "attach": "bench",
+            "pos": [
+              0.6,
+              0.035,
+              -0.4
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "FROM INSIDE",
+          "x": 540,
+          "y": 400,
+          "size": 120,
+          "color": "gold",
+          "at": "line:0:0.3"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.3",
+          "dur": 0.3,
+          "amp": 6
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.42"
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.54"
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.66"
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.78"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "A lever inside the car sweeps it across the glass.",
+          "cap": "A *lever inside* the car sweeps it *across the glass.*"
+        }
+      ]
+    },
+    {
+      "id": "patent",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a10"
+          ],
+          [
+            900,
+            "#1e1a22"
+          ],
+          [
+            1210,
+            "#2a2430"
+          ],
+          [
+            1215,
+            "#0e0c12"
+          ],
+          [
+            1920,
+            "#08070a"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffd060",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffd8a0",
+          "fog": "#141820",
+          "exposure": 0.95
+        },
+        "camera": {
+          "pos": [
+            0.6,
+            2.5,
+            4.6
+          ],
+          "look": [
+            0.6,
+            1.15,
+            -0.5
+          ],
+          "fov": 46,
+          "to": {
+            "pos": [
+              0.6,
+              2.4,
+              4.3
+            ],
+            "look": [
+              0.6,
+              1.15,
+              -0.5
+            ],
+            "fov": 46,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "mary",
+            "x": -0.6,
+            "z": -1.5,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0,
+                "anim": "walk",
+                "to": [
+                  0.0,
+                  -1.55
+                ],
+                "dur": 0.9
+              },
+              {
+                "at": 0.95,
+                "anim": "turn",
+                "to": 20,
+                "dur": 0.4
+              },
+              {
+                "at": "line:0:0.6",
+                "anim": "wave",
+                "dur": 1.2
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "glass",
+            "shape": "box",
+            "size": [
+              0.72,
+              0.46,
+              0.015
+            ],
+            "color": "#9fc0d8",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.03,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_b",
+            "shape": "box",
+            "size": [
+              0.78,
+              0.03,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_t",
+            "shape": "box",
+            "size": [
+              0.78,
+              0.03,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.49,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_l",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.49,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.17500000000000004,
+              0.0,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_r",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.49,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.925,
+              0.0,
+              -0.55
+            ]
+          },
+          {
+            "id": "arm",
+            "shape": "cylinder",
+            "size": [
+              0.018,
+              0.4,
+              0.018
+            ],
+            "color": "#b8bcc4",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.045,
+              -0.528
+            ],
+            "rot": [
+              0,
+              0,
+              30
+            ],
+            "seg": 12
+          },
+          {
+            "id": "blade",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.34,
+              0.012
+            ],
+            "color": "#1c1e22",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.045,
+              -0.516
+            ],
+            "rot": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "id": "hub",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.03,
+              0.05
+            ],
+            "color": "#3a3f45",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.03,
+              -0.508
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 16
+          },
+          {
+            "id": "seal",
+            "shape": "cylinder",
+            "size": [
+              0.16,
+              0.02,
+              0.16
+            ],
+            "color": "#d9a43a",
+            "attach": "bench",
+            "pos": [
+              1.08,
+              0,
+              -0.3
+            ],
+            "seg": 28,
+            "at": "line:0:0.55",
+            "pop": 0.4
+          },
+          {
+            "id": "seal_r",
+            "shape": "torus",
+            "size": [
+              0.16,
+              0.02,
+              0.16
+            ],
+            "color": "#a87a28",
+            "attach": "bench",
+            "pos": [
+              1.08,
+              0.02,
+              -0.3
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 28,
+            "at": "line:0:0.55",
+            "pop": 0.4
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "NOVEMBER 1903 · U.S. PATENT",
+          "y": 300,
+          "at": 0.1,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "PATENTED",
+          "x": 740,
+          "y": 640,
+          "size": 105,
+          "color": "gold",
+          "at": "line:0:0.55"
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:0:0.55",
+          "dur": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:0:0.55",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.55",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "In nineteen oh three, you patent your window cleaning device.",
+          "cap": "In 1903, you *patent* your window cleaning device."
+        }
+      ]
+    },
+    {
+      "id": "ret",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06080c"
+          ],
+          [
+            1920,
+            "#121a24"
+          ]
+        ],
+        "glow": [
+          540,
+          640,
+          560,
+          "#3a5a80",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1905 · A CANADIAN FIRM REPLIES",
+          "y": 300,
+          "at": 0.1,
+          "dot": "red"
+        },
+        {
+          "type": "big",
+          "text": "NO",
+          "sub": "COMMERCIAL VALUE",
+          "y": 520,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "big",
+          "text": "FOLLOW",
+          "y": 900,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "end:-0.1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.5",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": 0.1
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.5",
+          "gain": 0.8
+        },
+        {
+          "type": "swish",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "A Canadian firm replies: no commercial value.",
+          "cap": "A Canadian firm replies: *no commercial value.*"
+        },
+        {
+          "tts": "Stories like this, every day. Follow.",
+          "cap": "Stories like this, every day. *Follow.*"
+        }
+      ]
+    },
+    {
+      "id": "sure",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a10"
+          ],
+          [
+            900,
+            "#1e1a22"
+          ],
+          [
+            1210,
+            "#2a2430"
+          ],
+          [
+            1215,
+            "#0e0c12"
+          ],
+          [
+            1920,
+            "#08070a"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#9fbfff",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#9fb8ff",
+          "fog": "#15121e",
+          "exposure": 0.85
+        },
+        "camera": {
+          "pos": [
+            0.95,
+            2.5,
+            4.5
+          ],
+          "look": [
+            0.85,
+            1.15,
+            -0.5
+          ],
+          "fov": 46,
+          "to": {
+            "pos": [
+              1.0,
+              2.45,
+              4.15
+            ],
+            "look": [
+              0.85,
+              1.15,
+              -0.5
+            ],
+            "fov": 46,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "mary",
+            "x": 1.45,
+            "z": -1.6,
+            "yaw": -30,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:1:0.15",
+                "anim": "turn",
+                "to": 150,
+                "dur": 0.8
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "glass",
+            "shape": "box",
+            "size": [
+              0.72,
+              0.46,
+              0.015
+            ],
+            "color": "#9fc0d8",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.03,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_b",
+            "shape": "box",
+            "size": [
+              0.78,
+              0.03,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_t",
+            "shape": "box",
+            "size": [
+              0.78,
+              0.03,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.49,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_l",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.49,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.17500000000000004,
+              0.0,
+              -0.55
+            ]
+          },
+          {
+            "id": "fr_r",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.49,
+              0.05
+            ],
+            "color": "#4a3424",
+            "attach": "bench",
+            "pos": [
+              0.925,
+              0.0,
+              -0.55
+            ]
+          },
+          {
+            "id": "arm",
+            "shape": "cylinder",
+            "size": [
+              0.018,
+              0.4,
+              0.018
+            ],
+            "color": "#b8bcc4",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.045,
+              -0.528
+            ],
+            "rot": [
+              0,
+              0,
+              -62
+            ],
+            "seg": 12
+          },
+          {
+            "id": "blade",
+            "shape": "box",
+            "size": [
+              0.03,
+              0.34,
+              0.012
+            ],
+            "color": "#1c1e22",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.045,
+              -0.516
+            ],
+            "rot": [
+              0,
+              0,
+              -62
+            ]
+          },
+          {
+            "id": "hub",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.03,
+              0.05
+            ],
+            "color": "#3a3f45",
+            "attach": "bench",
+            "pos": [
+              0.55,
+              0.03,
+              -0.508
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 16
+          },
+          {
+            "id": "car_body",
+            "shape": "box",
+            "size": [
+              0.22,
+              0.06,
+              0.11
+            ],
+            "color": "#7a2e22",
+            "attach": "bench",
+            "pos": [
+              1.12,
+              0.025,
+              -0.22
+            ]
+          },
+          {
+            "id": "car_cab",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.06,
+              0.1
+            ],
+            "color": "#5a2018",
+            "attach": "bench",
+            "pos": [
+              1.09,
+              0.085,
+              -0.22
+            ]
+          },
+          {
+            "id": "car_ws",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.05,
+              0.09
+            ],
+            "color": "#9fc0d8",
+            "attach": "bench",
+            "pos": [
+              1.1420000000000001,
+              0.09,
+              -0.22
+            ]
+          },
+          {
+            "id": "car_wip",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.045,
+              0.012
+            ],
+            "color": "#e3be66",
+            "attach": "bench",
+            "pos": [
+              1.1480000000000001,
+              0.092,
+              -0.21
+            ],
+            "rot": [
+              38,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "car_w0",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.02,
+              0.05
+            ],
+            "color": "#1a1a1c",
+            "attach": "bench",
+            "pos": [
+              1.05,
+              0.0,
+              -0.28
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 14
+          },
+          {
+            "id": "car_w1",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.02,
+              0.05
+            ],
+            "color": "#1a1a1c",
+            "attach": "bench",
+            "pos": [
+              1.1900000000000002,
+              0.0,
+              -0.28
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 14
+          },
+          {
+            "id": "car_w2",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.02,
+              0.05
+            ],
+            "color": "#1a1a1c",
+            "attach": "bench",
+            "pos": [
+              1.05,
+              0.0,
+              -0.16
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 14
+          },
+          {
+            "id": "car_w3",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.02,
+              0.05
+            ],
+            "color": "#1a1a1c",
+            "attach": "bench",
+            "pos": [
+              1.1900000000000002,
+              0.0,
+              -0.16
+            ],
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "seg": 14
+          },
+          {
+            "id": "seal",
+            "shape": "cylinder",
+            "size": [
+              0.16,
+              0.02,
+              0.16
+            ],
+            "color": "#8a7a5a",
+            "attach": "bench",
+            "pos": [
+              1.08,
+              0,
+              -0.55
+            ],
+            "seg": 28,
+            "track": [
+              {
+                "at": "line:0:0.3",
+                "pos": [
+                  1.08,
+                  0.7999999999999999,
+                  -0.55
+                ],
+                "dur": 0.6
+              }
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1920 · PATENT EXPIRES",
+          "y": 300,
+          "at": 0.1,
+          "dot": "red"
+        },
+        {
+          "type": "big",
+          "text": "NO PROFIT",
+          "x": 420,
+          "y": 470,
+          "size": 110,
+          "color": "gold",
+          "at": "line:1:0.3"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.3",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.3",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Your patent runs out.",
+          "cap": "Your patent *runs out.*"
+        },
+        {
+          "tts": "You never profit from it.",
+          "cap": "You *never profit* from it."
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "ocean_dusk",
+        "sky": [
+          [
+            -200,
+            "#1a2230"
+          ],
+          [
+            700,
+            "#4a5a6c"
+          ],
+          [
+            1130,
+            "#b8c4d0"
+          ]
+        ],
+        "glow": [
+          540,
+          1000,
+          520,
+          "#e8eef4",
+          0.4,
+          0.6
+        ]
+      },
+      "fx": [
+        "rain"
+      ],
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "MARY ANDERSON",
+          "sub": "WINDOW CLEANING DEVICE · 1903",
+          "y": 520,
+          "size": 85,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.3",
+          "y": 780,
+          "footer": "True story · Visuals are illustrative · Images made with AI",
+          "cta": "A true story every day · FOLLOW"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "The idea they turned down... is right in front of you.",
+          "cap": "The idea they turned down... is *right in front of you.*"
+        },
+        {
+          "tts": "Follow, and next time it rains...",
+          "cap": "*Follow*, and next time it rains..."
+        }
+      ],
+      "image": {
+        "prompt": "close-up from outside of one plain black windshield wiper resting at the bottom of a rain-beaded windshield, drops sliding down the glass, soft overcast light, shallow depth of field, plain, unbranded, no text, no labels, no numbers"
+      }
+    }
+  ]
+}
