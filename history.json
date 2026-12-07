@@ -3858,6 +3858,74 @@
     "images": 5
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "sari-kirmizi-kart",
+   "date": "2026-12-07",
+   "slot": "manual",
+   "title": "Hakem sarı kartı çıkarıyor… ama bu fikir sahada doğmadı 🟨",
+   "category": "bilim",
+   "hook": "gizli-kimlik",
+   "subject": "Sarı ve kırmızı kartın doğuşu, Ken Aston, 1966 Wembley → 1970 Meksika",
+   "hook_text": "\"Hakem düdüğü çalıyor, cebinden sarı kartı çıkarıyor.\" / \"Ama bu kart... sahada doğmadı.\"",
+   "topic": "Sarı ve kırmızı kartın doğuşu: 1966 Dünya Kupası'nda Wembley'deki İngiltere-Arjantin çeyrek finalinde İspanyolca bilmeyen Alman hakemin Arjantin kaptanını oyundan atması, kaptanın anlamayıp dakikalarca çıkmaması, iki İngiliz oyuncunun ceza aldığını bilmemesi; hakemlerden sorumlu Ken Aston'ın maç dönüşü Londra'da bir trafik ışığında sarı=yavaşla, kırmızı=dur fikrini sahaya taşıması; kartların ilk kez 1970 Meksika'da kullanılması, o turnuvada kırmızı kart çıkmaması, ilkinin 1974'te gelmesi; 2006'da tek turnuvada 28 kırmızı kart. Charlton'ların gazeteden öğrenmesi, Kensington sokak adı, Rattín'in kaç dakika kaldığı, ilk sarı kartın kime çıktığı (Asatiani/Lovchev) ve kartları eşinin kesmesi çelişkili/tek kaynaklı olduğu için kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman): gizli-kimlik soğuk açılış (hakemin sarı kart çıkarma eylemi 'SARI KART!' / bu kart sahada doğmadı, görsel) → 1966 Wembley İngiltere-Arjantin chip, sen Ken Aston'sın, hakem Alman ve İspanyolca bilmiyor (görsel) → 3D-1 dungeon: saha maketi, iki manken, kaptan çıkmıyor (gizli ipucu: tezgâh köşesinde minik trafik ışığı) → veri: big 'DAKİKALARCA' / 'KİM CEZALI?' → yol: kelimesiz işaret lazım, ikinci kanca 'cevap maç dönüşü önüne çıkıyor' (görsel) → 3D-2 workshop: trafik ışığında sarı sonra kırmızı yanıyor → 3D-3 workshop: sarı ve kırmızı kart ayaklıklarda beliriyor → 1970 Meksika chip, 'peki kaç kırmızı?' + takip çağrısı (görsel) → imza veri: bars 1970: 0 / 2006: 28 kırmızı kart → kancaya dönüş + döngü: kart trafik ışığında doğdu, takip et ve bak: hakem düdüğü çalıyor... (görsel)",
+   "sources": [
+    "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+    "https://www.history.com/articles/yellow-red-cards-1966-world-cup",
+    "https://www.irishtimes.com/sport/our-kid-gets-booked-1.168848",
+    "https://thesefootballtimes.co/2018/02/02/the-dirty-look-and-the-traffic-lights-that-gave-birth-to-yellow-and-red-cards/",
+    "https://www.guinnessworldrecords.com/world-records/482316-first-player-to-receive-a-red-card-at-the-fifa-world-cup",
+    "https://www.guinnessworldrecords.com/world-records/83737-most-expulsions-in-a-single-football-soccer-fifa-world-cup"
+   ],
+   "style": {
+    "backdrops": [
+     "mountain_dawn",
+     "plain_warm",
+     "plain_dark",
+     "night_city",
+     "desert_sunset"
+    ],
+    "actors": [
+     "person",
+     "truck",
+     "lamp"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "bars",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "motes",
+     "rain"
+    ],
+    "moods": [
+     "tension",
+     "build",
+     "tension",
+     "tension",
+     "build",
+     "drive",
+     "drive",
+     "warm",
+     "data",
+     "resolve"
+    ],
+    "key": "Cm",
+    "voice": "ahmet",
+    "scenes": 10,
+    "opening_backdrop": "mountain_dawn",
+    "hook_overlay": [
+     "SARI KART!",
+     "SAHADA DOĞMADI"
+    ],
+    "visual": "image",
+    "images": 5
+   },
+   "status": "hazırlandı"
   }
  ]
 }

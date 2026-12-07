@@ -1,0 +1,1472 @@
+{
+  "slug": "sari-kirmizi-kart",
+  "category": "bilim",
+  "hook": "gizli-kimlik",
+  "subject": "Sarı ve kırmızı kartın doğuşu, Ken Aston, 1966 Wembley → 1970 Meksika",
+  "voice": "karma",
+  "key": "Cm",
+  "visual": "image",
+  "image_style": {
+    "seed": 19661,
+    "subject": "a football referee in a plain black long-sleeved shirt with a white collar and black shorts, seen from behind, face not visible",
+    "setting": "mid-1960s football stadium in England, overcast afternoon, no modern objects"
+  },
+  "youtube_title": "Hakem sarı kartı çıkarıyor… ama bu fikir sahada doğmadı 🟨",
+  "description": "Hakemin cebindeki iki renkli kart, bugün her maçta karşımızda. Ama bu fikir bir maçın değil, bir kavşağın içinde doğdu.\n\nSen olsan dil bilmeyen oyuncuya cezayı nasıl anlatırdın?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820\n- https://www.history.com/articles/yellow-red-cards-1966-world-cup\n- https://www.irishtimes.com/sport/our-kid-gets-booked-1.168848\n- https://thesefootballtimes.co/2018/02/02/the-dirty-look-and-the-traffic-lights-that-gave-birth-to-yellow-and-red-cards/\n- https://www.guinnessworldrecords.com/world-records/482316-first-player-to-receive-a-red-card-at-the-fifa-world-cup\n- https://www.guinnessworldrecords.com/world-records/83737-most-expulsions-in-a-single-football-soccer-fifa-world-cup\n\n#shorts #gerçekhikaye #sarıkart #kırmızıkart #futbol",
+  "tags": [
+    "sarı kart",
+    "kırmızı kart",
+    "Ken Aston",
+    "hakem",
+    "futbol kuralları",
+    "1966 Dünya Kupası",
+    "1970 Dünya Kupası",
+    "Wembley",
+    "trafik ışığı",
+    "icatlar",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Aston": "Astın"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#1a2030"
+          ],
+          [
+            700,
+            "#4a5466"
+          ],
+          [
+            1150,
+            "#8a929c"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          560,
+          "#e6e8ee",
+          0.45,
+          0.8
+        ],
+        "far": {
+          "color": "#3a4450"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#24361e"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 520,
+          "y": 1235,
+          "h": 330,
+          "arm": "wave",
+          "color": "#14181e",
+          "rim": "#f4d23a"
+        },
+        {
+          "type": "person",
+          "x": 760,
+          "y": 1235,
+          "h": 300,
+          "arm": "pocket",
+          "color": "#1c2430",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": -25
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SARI KART!",
+          "y": 380,
+          "size": 120,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "SAHADA DOĞMADI",
+          "y": 550,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Hakem düdüğü çalıyor, cebinden sarı kartı çıkarıyor.",
+          "cap": "Hakem düdüğü çalıyor, cebinden *sarı kartı* çıkarıyor."
+        },
+        {
+          "tts": "Ama bu kart... sahada doğmadı.",
+          "cap": "Ama bu kart... *sahada doğmadı.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "a football referee in a plain black shirt seen from behind, one arm raised high holding up a plain blank yellow card, grass pitch and blurred distant players, overcast daylight, medium wide shot from behind, plain, unbranded, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "wembley",
+      "mood": "build",
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#20242c"
+          ],
+          [
+            800,
+            "#555c66"
+          ],
+          [
+            1150,
+            "#9aa0a6"
+          ]
+        ],
+        "glow": [
+          540,
+          920,
+          520,
+          "#d8dce4",
+          0.4,
+          0.8
+        ],
+        "far": {
+          "color": "#454c56"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#2a3c22"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 380,
+          "y": 1240,
+          "h": 270,
+          "color": "#1c2430",
+          "rim": "#e0e4ea"
+        },
+        {
+          "type": "person",
+          "x": 520,
+          "y": 1240,
+          "h": 290,
+          "hat": "cap",
+          "color": "#1c2430",
+          "rim": "#e0e4ea"
+        },
+        {
+          "type": "person",
+          "x": 660,
+          "y": 1240,
+          "h": 280,
+          "color": "#1c2430",
+          "rim": "#e0e4ea"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1966 · WEMBLEY · İNGİLTERE–ARJANTİN",
+          "y": 300
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1:0.6",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sen Ken Aston'sın, hakemlerin başındasın.",
+          "cap": "Sen *Ken Aston*'sın, *hakemlerin başındasın.*"
+        },
+        {
+          "tts": "Çeyrek finalde hakem Alman; İspanyolca bilmiyor.",
+          "cap": "Çeyrek finalde hakem *Alman*; *İspanyolca bilmiyor.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject} standing in the middle of a muddy grass pitch between two groups of players in plain dark and plain light jerseys, packed stands in the hazy background, {setting}, wide shot from behind at eye level, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "cikmiyor",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffc890",
+          "fog": "#16141c",
+          "exposure": 0.95
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.8,
+            7.0
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.8,
+              3.75,
+              6.8
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "hakem",
+            "x": -0.1,
+            "z": -2.3,
+            "yaw": 90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0.2,
+                "anim": "wave",
+                "dur": 1.2
+              },
+              {
+                "at": "line:1:0.1",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          },
+          {
+            "id": "kaptan",
+            "x": 1.0,
+            "z": -2.3,
+            "yaw": -90,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:1:0.4",
+                "anim": "turn",
+                "to": -20,
+                "dur": 0.5
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "saha",
+            "shape": "box",
+            "size": [
+              1.0,
+              0.03,
+              0.6
+            ],
+            "color": "#2a5a26",
+            "pos": [
+              0.62,
+              0,
+              -0.42
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "orta",
+            "shape": "box",
+            "size": [
+              0.012,
+              0.01,
+              0.6
+            ],
+            "color": "#f2f2ea",
+            "pos": [
+              0.62,
+              0.03,
+              -0.42
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "p_hakem",
+            "shape": "cylinder",
+            "size": [
+              0.06,
+              0.12,
+              0.06
+            ],
+            "color": "#111114",
+            "pos": [
+              0.52,
+              0.03,
+              -0.38
+            ],
+            "attach": "bench",
+            "seg": 16
+          },
+          {
+            "id": "p_kaptan",
+            "shape": "cylinder",
+            "size": [
+              0.06,
+              0.12,
+              0.06
+            ],
+            "color": "#7fb2e0",
+            "pos": [
+              0.74,
+              0.03,
+              -0.38
+            ],
+            "attach": "bench",
+            "seg": 16
+          },
+          {
+            "id": "tl_govde",
+            "shape": "box",
+            "size": [
+              0.05,
+              0.13,
+              0.04
+            ],
+            "color": "#1a1a1c",
+            "pos": [
+              0.12,
+              0,
+              -0.74
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "tl_k",
+            "shape": "sphere",
+            "size": [
+              0.026,
+              0.026,
+              0.026
+            ],
+            "color": "#7a1e1a",
+            "pos": [
+              0.12,
+              0.095,
+              -0.715
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "tl_s",
+            "shape": "sphere",
+            "size": [
+              0.026,
+              0.026,
+              0.026
+            ],
+            "color": "#8a6a1a",
+            "pos": [
+              0.12,
+              0.055,
+              -0.715
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "tl_y",
+            "shape": "sphere",
+            "size": [
+              0.026,
+              0.026,
+              0.026
+            ],
+            "color": "#1e5a2a",
+            "pos": [
+              0.12,
+              0.015,
+              -0.715
+            ],
+            "attach": "bench"
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "DIŞARI!",
+          "x": 560,
+          "y": 400,
+          "size": 150,
+          "color": "white",
+          "at": "line:0:0.3",
+          "until": "line:1:0.1"
+        },
+        {
+          "type": "big",
+          "text": "ANLAMIYOR",
+          "x": 560,
+          "y": 400,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1:0.1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.1",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.1",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Arjantin kaptanını oyundan atıyor.",
+          "cap": "Arjantin kaptanını *oyundan atıyor.*"
+        },
+        {
+          "tts": "Kaptan anlamıyor, çıkmıyor.",
+          "cap": "Kaptan *anlamıyor*, *çıkmıyor.*"
+        }
+      ]
+    },
+    {
+      "id": "kimcezali",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06080c"
+          ],
+          [
+            1920,
+            "#161a24"
+          ]
+        ],
+        "glow": [
+          540,
+          720,
+          520,
+          "#3a3248",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "DAKİKALARCA",
+          "y": 440,
+          "size": 120,
+          "color": "white",
+          "at": 0.1,
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "KİM CEZALI?",
+          "y": 440,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Dakikalarca tartışıyorlar.",
+          "cap": "*Dakikalarca* tartışıyorlar."
+        },
+        {
+          "tts": "İki İngiliz oyuncu da ceza aldığını bilmiyor.",
+          "cap": "İki İngiliz oyuncu da ceza aldığını *bilmiyor.*"
+        }
+      ]
+    },
+    {
+      "id": "yol",
+      "mood": "build",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#0a0c16"
+          ],
+          [
+            800,
+            "#2a2a3a"
+          ],
+          [
+            1150,
+            "#6a4a3a"
+          ]
+        ],
+        "glow": [
+          540,
+          1000,
+          520,
+          "#ffb04a",
+          0.5,
+          0.7
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "truck",
+          "x": 560,
+          "y": 1240,
+          "h": 170,
+          "w": 320,
+          "rim": "#ffb04a",
+          "speed": 20
+        },
+        {
+          "type": "lamp",
+          "x": 860,
+          "y": 1240,
+          "h": 300
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "LONDRA · MAÇ DÖNÜŞÜ",
+          "y": 300,
+          "dot": "gold"
+        }
+      ],
+      "fx": [
+        "rain"
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kelimesiz bir işaret lazım.",
+          "cap": "*Kelimesiz* bir işaret lazım."
+        },
+        {
+          "tts": "Cevap, maçtan dönerken önüne çıkıyor.",
+          "cap": "Cevap, maçtan dönerken *önüne çıkıyor.*"
+        }
+      ],
+      "image": {
+        "prompt": "a man in a dark suit and short neat hair seen from behind sitting at the wheel of a 1960s car, through the rain-speckled windscreen a single traffic light glows amber at a quiet London road junction at dusk, wet asphalt reflections, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "isik",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0c0a0a"
+          ],
+          [
+            900,
+            "#261a14"
+          ],
+          [
+            1210,
+            "#34241a"
+          ],
+          [
+            1215,
+            "#100a08"
+          ],
+          [
+            1920,
+            "#090605"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ff9a5a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 0.8
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.8,
+            7.0
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.8,
+              3.75,
+              6.8
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "aston",
+            "x": 1.0,
+            "z": -2.3,
+            "yaw": -40,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:1:0.3",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "tl_direk",
+            "shape": "cylinder",
+            "size": [
+              0.05,
+              0.42,
+              0.05
+            ],
+            "color": "#2a2a2e",
+            "pos": [
+              0.55,
+              0,
+              -0.45
+            ],
+            "attach": "bench",
+            "seg": 16
+          },
+          {
+            "id": "tl_kutu",
+            "shape": "box",
+            "size": [
+              0.2,
+              0.46,
+              0.16
+            ],
+            "color": "#18181a",
+            "pos": [
+              0.55,
+              0.42,
+              -0.45
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "k_sonuk",
+            "shape": "sphere",
+            "size": [
+              0.11,
+              0.11,
+              0.11
+            ],
+            "color": "#4a1612",
+            "pos": [
+              0.55,
+              0.72,
+              -0.36
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "s_sonuk",
+            "shape": "sphere",
+            "size": [
+              0.11,
+              0.11,
+              0.11
+            ],
+            "color": "#4a3a10",
+            "pos": [
+              0.55,
+              0.58,
+              -0.36
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "y_sonuk",
+            "shape": "sphere",
+            "size": [
+              0.11,
+              0.11,
+              0.11
+            ],
+            "color": "#123a1a",
+            "pos": [
+              0.55,
+              0.44,
+              -0.36
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "s_yanik",
+            "shape": "sphere",
+            "size": [
+              0.115,
+              0.115,
+              0.115
+            ],
+            "color": "#ffb52a",
+            "pos": [
+              0.55,
+              0.578,
+              -0.355
+            ],
+            "attach": "bench",
+            "glow": true,
+            "at": "line:0:0.55",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.15",
+                "pos": [
+                  0.55,
+                  1.498,
+                  -0.45
+                ],
+                "dur": 0.05
+              }
+            ]
+          },
+          {
+            "id": "k_yanik",
+            "shape": "sphere",
+            "size": [
+              0.115,
+              0.115,
+              0.115
+            ],
+            "color": "#ff3a2a",
+            "pos": [
+              0.55,
+              0.718,
+              -0.355
+            ],
+            "attach": "bench",
+            "glow": true,
+            "at": "line:1:0.15",
+            "pop": 0.2
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SARI: YAVAŞLA",
+          "x": 560,
+          "y": 400,
+          "size": 100,
+          "color": "gold",
+          "at": "line:0:0.55",
+          "until": "line:1:0.15"
+        },
+        {
+          "type": "big",
+          "text": "KIRMIZI: DUR",
+          "x": 560,
+          "y": 400,
+          "size": 100,
+          "color": "red",
+          "at": "line:1:0.15"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.15",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.55"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.15",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Trafik ışığında duruyorsun. Sarı: yavaşla.",
+          "cap": "*Trafik ışığında* duruyorsun. *Sarı:* yavaşla."
+        },
+        {
+          "tts": "Kırmızı: dur.",
+          "cap": "*Kırmızı:* dur."
+        }
+      ]
+    },
+    {
+      "id": "kartlar",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffe08a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#fff0dc",
+          "fog": "#1e1812",
+          "exposure": 0.78
+        },
+        "camera": {
+          "pos": [
+            0.8,
+            3.8,
+            7.0
+          ],
+          "look": [
+            0.8,
+            1.1,
+            -0.6
+          ],
+          "fov": 44,
+          "to": {
+            "pos": [
+              0.8,
+              3.75,
+              6.8
+            ],
+            "look": [
+              0.8,
+              1.1,
+              -0.6
+            ],
+            "fov": 44,
+            "at": 0.0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "aston2",
+            "x": 0.2,
+            "z": -2.3,
+            "yaw": 15,
+            "outfit": "none",
+            "do": [
+              {
+                "at": "line:0:0.5",
+                "anim": "wave",
+                "dur": 1.0
+              },
+              {
+                "at": "line:1:0.3",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "ayak_s",
+            "shape": "box",
+            "size": [
+              0.32,
+              0.04,
+              0.1
+            ],
+            "color": "#4a2e1a",
+            "pos": [
+              0.5,
+              0,
+              -0.4
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "kart_s",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.38,
+              0.014
+            ],
+            "color": "#ffd21a",
+            "pos": [
+              0.5,
+              0.04,
+              -0.4
+            ],
+            "attach": "bench",
+            "at": "line:0:0.45",
+            "pop": 0.3
+          },
+          {
+            "id": "ayak_k",
+            "shape": "box",
+            "size": [
+              0.32,
+              0.04,
+              0.1
+            ],
+            "color": "#4a2e1a",
+            "pos": [
+              0.95,
+              0,
+              -0.4
+            ],
+            "attach": "bench"
+          },
+          {
+            "id": "kart_k",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.38,
+              0.014
+            ],
+            "color": "#e01e16",
+            "pos": [
+              0.95,
+              0.04,
+              -0.4
+            ],
+            "attach": "bench",
+            "at": "line:1:0.25",
+            "pop": 0.3
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SARI: UYARI",
+          "x": 560,
+          "y": 400,
+          "size": 120,
+          "color": "gold",
+          "at": "line:0:0.45",
+          "until": "line:1:0.25"
+        },
+        {
+          "type": "big",
+          "text": "KIRMIZI: ÇIK",
+          "x": 560,
+          "y": 400,
+          "size": 120,
+          "color": "red",
+          "at": "line:1:0.25"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.25",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.45"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.25",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sahaya taşıyorsun: sarı kart, uyarı.",
+          "cap": "*Sahaya* taşıyorsun: *sarı kart*, uyarı."
+        },
+        {
+          "tts": "Kırmızı kart, çık.",
+          "cap": "*Kırmızı kart*, çık."
+        }
+      ]
+    },
+    {
+      "id": "meksika",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "desert_sunset",
+        "sky": [
+          [
+            -200,
+            "#2a3a5a"
+          ],
+          [
+            700,
+            "#c89a6a"
+          ],
+          [
+            1150,
+            "#f0d0a0"
+          ]
+        ],
+        "glow": [
+          540,
+          880,
+          520,
+          "#ffe0a0",
+          0.5,
+          0.8
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1230,
+          "h": 300,
+          "arm": "wave",
+          "color": "#1c1410",
+          "rim": "#ffe0a0"
+        },
+        {
+          "type": "person",
+          "x": 640,
+          "y": 1230,
+          "h": 280,
+          "color": "#1c1410",
+          "rim": "#ffe0a0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1970 · MEKSİKA · DÜNYA KUPASI",
+          "y": 300,
+          "dot": "gold"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 600,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "end:-0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "İlk kez Meksika'da çıkıyorlar. Peki kaç kırmızı?",
+          "cap": "İlk kez *Meksika*'da çıkıyorlar. Peki kaç *kırmızı?*"
+        },
+        {
+          "tts": "Bunun gibi hikâyeler için takip et.",
+          "cap": "Bunun gibi hikâyeler için *takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject} seen from behind as a distant figure in the middle of a sun-drenched grass pitch inside a huge oval concrete stadium bowl, bright midday sun, hard shadows, 1970 Mexico, wide shot from high in the stands, no text, no labels, no numbers"
+      }
+    },
+    {
+      "id": "sayi",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#0a0608"
+          ],
+          [
+            1920,
+            "#1e1014"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          560,
+          "#5a2024",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.06
+        ]
+      },
+      "overlays": [
+        {
+          "type": "bars",
+          "title": "KIRMIZI KART",
+          "unit": "kart",
+          "max": 28,
+          "icon": "none",
+          "y0": 640,
+          "gap": 220,
+          "items": [
+            {
+              "name": "1970",
+              "value": 0,
+              "color": "grey",
+              "at": 0.2
+            },
+            {
+              "name": "2006",
+              "value": 28,
+              "color": "red",
+              "at": "line:1"
+            }
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": 0.3
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.3",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Hiç. İlki dört yıl sonra.",
+          "cap": "*Hiç.* İlki *dört yıl sonra.*"
+        },
+        {
+          "tts": "İki bin altıda ise tek turnuvada, yirmi sekiz kırmızı.",
+          "cap": "2006'da ise tek turnuvada, *28 kırmızı.*"
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#08080c"
+          ],
+          [
+            1920,
+            "#1a1418"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          560,
+          "#d8a040",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "KEN ASTON",
+          "sub": "1966 · SARI VE KIRMIZI KART",
+          "y": 520,
+          "size": 130,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.4",
+          "y": 780,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Yani bu kart sahada değil, bir trafik ışığında doğdu.",
+          "cap": "Yani bu kart sahada değil, bir *trafik ışığında* doğdu.",
+          "style": "big"
+        },
+        {
+          "tts": "Takip et ve bak: hakem düdüğü çalıyor...",
+          "cap": "*Takip et* ve bak: hakem düdüğü çalıyor..."
+        }
+      ],
+      "image": {
+        "prompt": "{subject} seen from behind holding up a plain blank red card at arm's length, a blurred traffic light glowing red far in the background beyond the stadium wall at dusk, soft floodlight glow, medium wide shot, plain, unbranded, no text, no labels, no numbers"
+      }
+    }
+  ]
+}
