@@ -731,6 +731,100 @@ def check_scene3d(r, story, scenes):
                     r.e(f'{kw}.rot: [x, y, z] derece olmalı.')
 
 
+RE_COVER_TR = re.compile(r"[A-ZÇĞİÖŞÜÂÎÛ0-9 \n?!.,:;'\"’‘“”\-–—…·&%+/()]*")
+RE_COVER_EN = re.compile(r"[A-Z0-9 \n?!.,:;'\"’‘“”\-–—…·&%+/()]*")
+
+
+def check_cover(r, story):
+    """İsteğe bağlı üst düzey "cover" (scripts/make_cover.py) şeması. Alan yoksa hiçbir şey yapmaz."""
+    if 'cover' not in story:
+        return
+    cv = story['cover']
+    if not isinstance(cv, dict):
+        r.e('"cover" nesne olmalı ({"title": ..., "accent": ..., ...}).')
+        return
+    try:
+        from make_cover import COVER_KEYS, COVER_TYPES, TITLE_MAX_LINES, TITLE_LINE_CHARS, SUB_MAX, LABEL_MAX, PAIR_MAX
+    except Exception as ex:  # kapak betiği yoksa/bozuksa yalnız uyar
+        r.w(f'cover: scripts/make_cover.py yüklenemedi ({type(ex).__name__}); şema denetlenmedi.')
+        return
+    en = is_en(story)
+    rx, lang = (RE_COVER_EN, 'İngilizce') if en else (RE_COVER_TR, 'Türkçe')
+    unk = set(cv) - set(COVER_KEYS)
+    if unk:
+        r.e(f'cover: tanınmayan alan(lar): {", ".join(sorted(unk))} (geçerli: {", ".join(COVER_KEYS)}).')
+    title = cv.get('title')
+    lines = []
+    if title is not None:
+        if not isinstance(title, str) or not title.strip():
+            r.e('cover.title boş olmayan metin olmalı (satırlar "\\n" ile).')
+        else:
+            lines = [ln for ln in title.split('\n') if ln.strip()]
+            if len(lines) > TITLE_MAX_LINES:
+                r.e(f'cover.title en çok {TITLE_MAX_LINES} satır olmalı (şu an {len(lines)}).')
+            long_ = [ln for ln in lines if len(ln.strip()) > TITLE_LINE_CHARS]
+            if long_:
+                r.w(f'cover.title satırı {TITLE_LINE_CHARS} karakteri aşıyor ("{long_[0].strip()}"); yazı küçülür.')
+            up = title.upper() if en else title.replace('i', 'İ').replace('ı', 'I').upper()
+            if title != up:
+                r.w('cover.title BÜYÜK HARF olmalı.')
+            bad = sorted(set(re.sub(rx, '', up)))
+            if bad:
+                r.w(f'cover.title içinde {lang} kapak yazısına uymayan karakter(ler): {" ".join(bad)}.')
+    acc = cv.get('accent')
+    if acc is not None:
+        if not isinstance(acc, str) or not acc.strip():
+            r.e('cover.accent boş olmayan metin olmalı.')
+        elif lines:
+            flat = re.sub(r'\s+', ' ', ' '.join(lines))
+            if re.sub(r'\s+', ' ', acc).strip() not in flat:
+                r.e(f'cover.accent ("{acc}") cover.title içinde geçmiyor.')
+    sub = cv.get('sub')
+    if sub is not None:
+        if not isinstance(sub, str) or not sub.strip():
+            r.e('cover.sub boş olmayan metin olmalı.')
+        else:
+            if len(sub) > SUB_MAX:
+                r.w(f'cover.sub {SUB_MAX} karakteri aşıyor ({len(sub)}); yazı küçülür.')
+            up = sub.upper() if en else sub.replace('i', 'İ').replace('ı', 'I').upper()
+            bad = sorted(set(re.sub(rx, '', up)))
+            if bad:
+                r.w(f'cover.sub içinde {lang} kapak yazısına uymayan karakter(ler): {" ".join(bad)}.')
+    bg = cv.get('bg')
+    if bg is not None:
+        if not (isinstance(bg, str) and re.fullmatch(r'#[0-9a-fA-F]{6}', bg)):
+            r.e('cover.bg "#rrggbb" olmalı.')
+        else:
+            c = [int(bg[i:i + 2], 16) for i in (1, 3, 5)]
+            if (0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]) / 255 < 0.72:
+                r.w(f'cover.bg ({bg}) koyu; kapak zemini açık/pastel olmalı (yazı koyu).')
+
+    def fig(where, f, label):
+        if not isinstance(f, dict):
+            r.e(f'{where}: nesne olmalı ({{"type": ...}}).')
+            return
+        if f.get('type') not in COVER_TYPES:
+            r.e(f'{where}.type "{f.get("type")}" tanınmıyor ({", ".join(COVER_TYPES)}).')
+        if 'color' in f and not (isinstance(f['color'], str) and re.fullmatch(r'#[0-9a-fA-F]{6}', f['color'])):
+            r.e(f'{where}.color "#rrggbb" olmalı.')
+        if label and 'label' in f:
+            if not isinstance(f['label'], str) or not f['label'].strip():
+                r.e(f'{where}.label boş olmayan metin olmalı.')
+            elif len(f['label']) > LABEL_MAX:
+                r.w(f'{where}.label {LABEL_MAX} karakteri aşıyor ("{f["label"]}"); yazı küçülür.')
+    if cv.get('left') is not None:
+        fig('cover.left', cv['left'], False)
+    pair = cv.get('pair')
+    if pair is not None:
+        if not isinstance(pair, list) or not (1 <= len(pair) <= PAIR_MAX):
+            r.e(f'cover.pair 1-{PAIR_MAX} öğelik liste olmalı.')
+        else:
+            for i, p in enumerate(pair):
+                fig(f'cover.pair[{i}]', p, True)
+    if 'qmark' in cv and not isinstance(cv['qmark'], bool):
+        r.e('cover.qmark true/false olmalı.')
+
+
 def validate(path):
     r = Report()
     try:
@@ -897,6 +991,8 @@ def validate(path):
         check_format(r, story, scenes)
         check_images(r, story, scenes)
         check_scene3d(r, story, scenes)
+        if 'cover' in story:
+            check_cover(r, story)
     except Exception as ex:  # doğrulayıcının kendi hatası günün videosunu durdurmasın
         r.w(f'Format kontrolleri tamamlanamadı ({type(ex).__name__}: {ex}).')
     return r, est

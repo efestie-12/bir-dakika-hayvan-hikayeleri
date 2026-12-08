@@ -3926,6 +3926,74 @@
     "images": 5
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "market-arabasi-goldman",
+   "date": "2026-12-08",
+   "slot": "manual",
+   "title": "Market arabası ilk çıktığında… müşteriler ondan uzak durdu 🛒",
+   "category": "tuhaf-olay",
+   "hook": "tek-karar",
+   "subject": "Market arabasının doğuşu: Sylvan Goldman'ın katlanır sandalyeli arabası ve tutulan mankenler, Oklahoma City, 1936-1937 → Orla Watson'ın iç içe geçen arabası (1940'lar)",
+   "hook_text": "\"Markette arabanı itiyorsun, ellerin boş.\" / \"Ama ilk müşteriler... bu arabayı istemedi.\"",
+   "topic": "Market arabasının doğuşu: 1936-1937'de Oklahoma City'de market sahibi Sylvan Goldman'ın, ağırlaşan el sepetleri yüzünden alışverişi erken bitiren müşteriler için katlanır sandalye çerçevesine tekerlek ve iki sepet takması; erkeklerin arabayı kendine yakıştırmaması, kadınların bebek arabasına benzetmesi; Goldman'ın para verip manken/oyuncu tutarak arabayı mağazada ittirmesi ve müşterilerin onları taklit etmesi; 1940'larda Orla Watson'ın arkaya açılan kapakla iç içe geçen arabası. Fred Young, yedi yıllık bekleme listesi, patent tarihleri/davası, tek/çift sandalye ayrıntısı ve iç içe arabanın kesin yılı (1940/1946) tek kaynaklı/çelişkili olduğu için kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman): tek-karar soğuk açılış (market arabası itme eylemi 'ARABAYI İT' / ilk müşteriler istemedi, görsel) → 1930'lar Oklahoma City chip, sen Goldman'sın, ağır sepet alışverişi bitiriyor (görsel) → 3D-1 workshop: katlanır sandalyeye tekerlek + iki sepet → 3D-2 dungeon: iki manken arabaya sırt çeviriyor (gizli ipucu: tezgâh köşesinde bozuk para destesi) → ikinci kanca 'çözüm arabada değil, insanlarda' (görsel) → 3D-3 workshop: minyatür market, altın piyon-mankenler minik arabaları itiyor, gri müşteriler izliyor → taklit + takip çağrısı (görsel) → imza veri: route zaman çizelgesi 1936 / 1937 / 1940'lar + İÇ İÇE → kancaya dönüş + döngü: arabayı sevdiren para verilen mankenlerdi, o rol sende, takip et: markette arabanı itiyorsun... (görsel)",
+   "sources": [
+    "https://www.smithsonianmag.com/history/industrious-grocer-1930s-wanted-make-easier-customers-buy-more-just-needed-push-180987633/",
+    "https://www.history.com/articles/shopping-cart-inventor-sylvan-goldman-supermarkets",
+    "https://www.okhistory.org/publications/enc/entry?entry=GO004",
+    "https://99percentinvisible.org/article/shopping-around-folding-basket-carriers-became-modern-nesting-carts/",
+    "https://www.snopes.com/fact-check/turning-cart-wheels/",
+    "https://en.wikipedia.org/wiki/Shopping_cart"
+   ],
+   "style": {
+    "backdrops": [
+     "night_city",
+     "station_dusk",
+     "plain_warm",
+     "desert_sunset",
+     "plain_dark",
+     "forest_dawn"
+    ],
+    "actors": [
+     "person",
+     "rock",
+     "lamp"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "route",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "motes",
+     "dust"
+    ],
+    "moods": [
+     "tension",
+     "build",
+     "drive",
+     "tension",
+     "tension",
+     "drive",
+     "warm",
+     "data",
+     "resolve"
+    ],
+    "key": "Am",
+    "voice": "emel",
+    "scenes": 9,
+    "opening_backdrop": "night_city",
+    "hook_overlay": [
+     "ARABAYI İT",
+     "İSTEMEDİLER"
+    ],
+    "visual": "image",
+    "images": 5
+   },
+   "status": "hazırlandı"
   }
  ]
 }
