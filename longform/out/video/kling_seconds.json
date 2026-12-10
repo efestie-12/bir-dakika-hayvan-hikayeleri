@@ -1,7 +1,7 @@
 {
  "cap_s": 140,
- "used_s": 94,
- "est_usd": 10.53,
+ "used_s": 104,
+ "est_usd": 11.65,
  "image_format": "plain",
  "attempts": [
   {
@@ -101,6 +101,17 @@
    "at": "2026-12-10T12:17:29Z",
    "http": 504,
    "seconds_wall": 300.0,
+   "errors": [
+    "Upstream service unavailable"
+   ]
+  },
+  {
+   "name": "k04_ascent_edge_of_space_r1",
+   "seconds": 10,
+   "image_format": "plain",
+   "at": "2026-12-10T12:23:23Z",
+   "http": 504,
+   "seconds_wall": 300.1,
    "errors": [
     "Upstream service unavailable"
    ]

@@ -1,0 +1,11 @@
+{
+ "http": 504,
+ "seconds": 300.1,
+ "errors": [
+  "Upstream service unavailable"
+ ],
+ "image_format": "plain",
+ "chain_from": "k03_ascent_stratosphere",
+ "image_from": null,
+ "state": null
+}
