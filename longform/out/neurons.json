@@ -1,6 +1,6 @@
 {
  "cap": 67334,
- "used_est": 7333.84,
+ "used_est": 30899.739999999987,
  "items": [
   {
    "name": "g_747_gate",
@@ -145,6 +145,177 @@
    "est": 96.0,
    "ok": true,
    "at": "2026-12-06T12:32:07Z"
+  },
+  {
+   "name": "se_platform_wide",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:37:03Z"
+  },
+  {
+   "name": "se_climber_close",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:37:15Z"
+  },
+  {
+   "name": "se_geo_station",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:37:24Z"
+  },
+  {
+   "name": "se_debris",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:37:33Z"
+  },
+  {
+   "name": "se_platform_storm",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:37:43Z"
+  },
+  {
+   "name": "se_platform_low",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:37:56Z"
+  },
+  {
+   "name": "se_platform_sunset",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:38:07Z"
+  },
+  {
+   "name": "se_tower_1895",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:38:20Z"
+  },
+  {
+   "name": "se_cable_from_orbit",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:38:33Z"
+  },
+  {
+   "name": "se_drafting_table",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-10T11:38:41Z"
+  },
+  {
+   "name": "se_tropical_peak",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-10T11:38:43Z"
+  },
+  {
+   "name": "se_counterweight",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:38:48Z"
+  },
+  {
+   "name": "se_steel_spool",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:38:56Z"
+  },
+  {
+   "name": "se_fibres",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:39:05Z"
+  },
+  {
+   "name": "se_cnt_lab",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:39:13Z"
+  },
+  {
+   "name": "se_cabin_window",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:39:22Z"
+  },
+  {
+   "name": "se_rocket_launch",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:39:32Z"
+  },
+  {
+   "name": "se_ao_erosion",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-10T11:39:43Z"
+  },
+  {
+   "name": "se_ribbon_below",
+   "model": "flux-1-schnell",
+   "w": 1024,
+   "h": 1024,
+   "est": 96.0,
+   "ok": true,
+   "at": "2026-12-10T11:39:45Z"
   }
  ]
 }
