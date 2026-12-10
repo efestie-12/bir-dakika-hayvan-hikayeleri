@@ -1,0 +1,139 @@
+# Cloudflare video modeli testi: Claude KULLANMAZ. Tek bir kısa klip üretir (varsayılan Seedance 2.0 mini,
+# dikey 9:16, 5 sn, 720p, ses ve filigran kapalı), mp4 + json özetini Telegram'a gönderir ve artifact olarak saklar.
+# ÜCRETLİDİR: model sayfasına göre seedance-2.0-mini 720p ≈ 0,09 USD/sn (5 sn ≈ 0,45 USD), 480p ≈ 0,04 USD/sn.
+# Elle çalıştır: Actions -> Video modeli testi -> Run workflow.
+name: Video modeli testi
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: 'Cloudflare model adı (sağlayıcı/model)'
+        type: string
+        default: 'bytedance/seedance-2.0-mini'
+      prompt:
+        description: 'İngilizce prompt (boş = betikteki varsayılan kibrit sahnesi)'
+        type: string
+        default: ''
+      duration:
+        description: 'Süre, saniye (seedance-2.0-mini: 4-12)'
+        type: string
+        default: '5'
+      resolution:
+        description: 'Çözünürlük'
+        type: choice
+        options: ['720p', '480p']
+        default: '720p'
+
+permissions:
+  contents: read
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Europe/Istanbul
+      PYTHONUNBUFFERED: '1'
+      MODEL: ${{ inputs.model }}
+      PROMPT: ${{ inputs.prompt }}
+      DURATION: ${{ inputs.duration }}
+      RESOLUTION: ${{ inputs.resolution }}
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Girdileri doğrula
+        run: |
+          if ! [[ "$MODEL" =~ ^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$ ]]; then
+            echo "Geçersiz model adı (sağlayıcı/model biçiminde olmalı)." >&2; exit 1
+          fi
+          if ! [[ "$DURATION" =~ ^[0-9]{1,2}$ ]] || [ "$DURATION" -lt 1 ] || [ "$DURATION" -gt 15 ]; then
+            echo "Geçersiz süre: 1-15 arası tam sayı olmalı." >&2; exit 1
+          fi
+          if ! [[ "$RESOLUTION" =~ ^[0-9]{3,4}p$ ]]; then
+            echo "Geçersiz çözünürlük." >&2; exit 1
+          fi
+          NAME="$(echo "${MODEL##*/}" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9._-]/-/g')"
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+          echo "Model: $MODEL · $DURATION sn · $RESOLUTION · çıktı: out/video-test/$NAME.mp4"
+
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: ffmpeg kur (ffprobe ile çıktı denetimi)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffprobe -version | head -1
+
+      - name: Klibi üret
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -o pipefail
+          python scripts/video_test.py --model "$MODEL" --prompt "$PROMPT" --duration "$DURATION" \
+            --resolution "$RESOLUTION" --max-wait 480 | tee "$RUNNER_TEMP/video.log"
+
+      - name: Artifact olarak sakla (3 gün)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-test-${{ env.NAME }}
+          path: |
+            out/video-test/*.mp4
+            out/video-test/*.json
+          if-no-files-found: warn
+          retention-days: 3
+
+      - name: Telegram'a gönder
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Telegram secret'ları tanımlı değil; gönderim atlandı (dosyalar artifact'ta)."
+            exit 0
+          fi
+          python - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, 'scripts')
+          from deliver_telegram import call, size_mb  # aynı Telegram istemcisi (token yazdırılmaz)
+          tok, chat = os.environ['TELEGRAM_BOT_TOKEN'].strip(), os.environ['TELEGRAM_CHAT_ID'].strip()
+          name, model = os.environ.get('NAME') or 'video', os.environ.get('MODEL', '')
+          mp4, js = f'out/video-test/{name}.mp4', f'out/video-test/{name}.json'
+          rep = {}
+          if os.path.isfile(js):
+              try:
+                  rep = json.load(open(js, encoding='utf-8'))
+              except Exception:
+                  rep = {}
+          inp = (rep.get('request') or {}).get('input') or {}
+          note = (f"🎞 Video testi · {model} · {inp.get('duration', os.environ['DURATION'])} sn · "
+                  f"{inp.get('resolution', os.environ['RESOLUTION'])} · {inp.get('aspect_ratio', '9:16')}")
+          if rep.get('total_seconds') is not None:
+              note += f" · üretim {rep['total_seconds']} sn"
+          if rep.get('estimated_cost_usd') is not None:
+              note += f" · tahmini ≈ {rep['estimated_cost_usd']} USD (doküman fiyatı)"
+          if rep.get('cost_related_headers'):
+              note += f"\nbaşlıklar: {json.dumps(rep['cost_related_headers'], ensure_ascii=False)[:300]}"
+          if rep.get('error'):
+              note += f"\n❌ HATA: HTTP {rep['error'].get('http_status')} · {rep['error'].get('message', '')[:300]}"
+          if os.path.isfile(mp4) and size_mb(mp4) < 49:
+              call(tok, 'sendVideo', {'chat_id': chat, 'caption': note[:1024], 'supports_streaming': 'true'},
+                   files={'video': mp4})
+              print(f'video gönderildi ({size_mb(mp4):.1f} MB)')
+          elif os.path.isfile(mp4):
+              note += f'\n(video {size_mb(mp4):.1f} MB, Telegram sınırını aşıyor: artifact\'ta)'
+          if os.path.isfile(js):
+              call(tok, 'sendDocument', {'chat_id': chat, 'caption': note[:1024]}, files={'document': js})
+              print('json özeti gönderildi')
+          elif not os.path.isfile(mp4):
+              call(tok, 'sendMessage', {'chat_id': chat, 'text': note[:4000]})
+          PY
