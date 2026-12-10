@@ -1,7 +1,7 @@
 {
  "cap_s": 140,
- "used_s": 26,
- "est_usd": 2.91,
+ "used_s": 36,
+ "est_usd": 4.03,
  "image_format": "plain",
  "attempts": [
   {
@@ -31,6 +31,16 @@
    "at": "2026-12-10T11:48:52Z",
    "http": 200,
    "seconds_wall": 110.6,
+   "errors": [],
+   "ok": true
+  },
+  {
+   "name": "k00_platform_establish_r1",
+   "seconds": 10,
+   "image_format": "plain",
+   "at": "2026-12-10T11:52:52Z",
+   "http": 200,
+   "seconds_wall": 196.1,
    "errors": [],
    "ok": true
   }

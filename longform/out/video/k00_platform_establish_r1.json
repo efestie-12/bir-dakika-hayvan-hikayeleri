@@ -1,0 +1,10 @@
+{
+ "http": 200,
+ "seconds": 196.1,
+ "errors": [],
+ "image_format": "plain",
+ "chain_from": null,
+ "image_from": "gen/se_platform_wide_r1.png",
+ "state": "Completed",
+ "downloaded_bytes": 25825620
+}
