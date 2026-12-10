@@ -528,7 +528,7 @@
         "prompt": "{subject}, rust-orange crust spreading across the ice where the water meets the cold air, low golden sun, {setting}, medium wide shot from the side, deserted landscape"
       },
       "video": {
-        "prompt": "{subject}, rust-orange crust slowly spreading across the ice where the water meets the cold air, low golden sun glowing, light wind-blown snow, static camera, realistic",
+        "prompt": "a rust-red stream slowly trickling down the white glacier ice slope and spreading into a pool at the bottom, the color deepening to rust, low golden light, light wind-blown snow, static camera, realistic",
         "resolution": "720p",
         "first_frame": true,
         "camera_fixed": true
