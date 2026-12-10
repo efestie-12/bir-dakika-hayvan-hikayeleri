@@ -343,10 +343,10 @@
         }
       ],
       "image": {
-        "prompt": "close view of a thin trickle of perfectly clear water seeping out from a crack at the base of blue glacier ice, turning orange-red a short distance downstream on the frozen ground, {setting}, macro-like low angle"
+        "prompt": "a thin trickle of colorless, perfectly transparent water seeping out of a crack at the base of blue glacier ice, the water is clear as glass right at the crack, a little further along the frozen ground the same trickle turns orange-red, low macro angle, {setting}, no text"
       },
       "video": {
-        "prompt": "thin trickle of perfectly clear water seeping from a crack at the base of blue glacier ice, flowing slowly over the frozen ground and turning orange-red a short distance downstream, static camera, macro, realistic",
+        "prompt": "a thin trickle of clear colorless water flows slowly out of the crack in the ice and across the frozen ground, turning orange-red only farther from the crack, static camera, macro, realistic",
         "resolution": "720p",
         "first_frame": true,
         "camera_fixed": true
@@ -486,11 +486,13 @@
       },
       "overlays": [
         {
-          "type": "title",
+          "type": "big",
           "text": "KAN ŞELALESİ",
           "sub": "1911 · TAYLOR BUZULU",
           "y": 470,
-          "size": 90,
+          "size": 100,
+          "color": "gold",
+          "stroke": 11,
           "at": 0.4
         },
         {
