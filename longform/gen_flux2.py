@@ -12,7 +12,7 @@ ok = 0
 for j in JOBS:
     if os.path.exists(os.path.join(OUT, j['name'] + '.png')):
         print(f"{j['name']}: zaten var, atlandı"); continue
-    fields = {'prompt': (None, j['prompt'] + SUFFIX), 'width': (None, str(j.get('width', 1024))),
+    fields = {'prompt': (None, j['prompt'] + j.get('suffix', SUFFIX)), 'width': (None, str(j.get('width', 1024))),
               'height': (None, str(j.get('height', 576)))}
     if 'steps' in j:
         fields['steps'] = (None, str(j['steps']))
