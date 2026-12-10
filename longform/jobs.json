@@ -617,6 +617,15 @@
    "go": true,
    "width": 1920,
    "height": 1088
+  },
+  {
+   "name": "se_geo_station_r2",
+   "model": "flux-2-klein-9b",
+   "prompt": "Very distant view in deep space: a small compact grey industrial station clamped around a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, in the upper third of the frame, plain white radiator panels, no text, no flags, no emblems. The ribbon hangs straight down from the station to exactly one Earth: a single small complete blue-and-white sphere at the bottom centre of the frame, no bigger than a coin, with black space all around it. No horizon, no curved planet edge, no moons. Steady stars, hard sunlight from the left. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": true,
+   "width": 1920,
+   "height": 1088
   }
  ]
 }

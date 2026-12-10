@@ -23,7 +23,7 @@
  {
   "name": "k00_platform_establish",
   "model": "klingai/kling-v3",
-  "go": false,
+  "go": true,
   "input": {
    "prompt": "Photorealistic documentary aerial footage, natural light, realistic scale, real-world engineering, subtle film grain. Slow aerial drone approach over the ocean towards a colossal floating anchor station the size of a small city, over a kilometre wide, built like a real offshore megastructure: a hexagonal floating island of weathered grey steel and concrete with three stepped deck levels, tall harbour cranes, two helipads, rows of dark solar panels, low white service buildings, painted yellow safety lines without any readable text, and warm white navigation lights along its edges; at its exact centre rises a massive smooth tower of pale grey reinforced concrete, about three hundred metres tall, round like a giant tapering chimney with a wide flared base and no lattice and no derrick, that holds the tether anchor, with a climber loading bay at its base; a large cargo ship, tugboats and rows of trucks and containers on the deck look tiny next to it; calm open equatorial ocean in every direction, no land in sight. a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, rises from the top of the central tower straight up into the clear sky and out of the top of the frame. a boxy white-and-grey industrial climber vehicle the size of a shipping container, clamped to the ribbon by pairs of dark roller wheels on both faces, with a flat dark receiver panel underneath and two small amber marker lights, no text or markings waits in the loading bay at the foot of the tower. The camera glides slowly forward and gently lower, keeping the whole platform in view, and ends about one hundred and fifty metres from the central tower with the tower, the ribbon and the climber centred in the frame. The platform stays at sea level; nothing takes off. Clear late-morning tropical light, the sun high and to the left, soft natural shadows. One continuous unbroken shot, no cuts, no scene changes, no transitions.",
    "negative_prompt": "cut, jump cut, scene change, transition, fade, teleport, sudden change of altitude, time-lapse jump, clouds above the Earth, clouds in space, second Earth, duplicate planet, two horizons, upside-down horizon, flipping camera, morphing vehicle, changing vehicle shape, multiple climbers, broken ribbon, multiple ribbons, laser beam, glowing beam, neon, glowing dome, sci-fi city, floating structures, fantasy, video game render, cartoon, oil rig, drilling derrick, flare stack, text, letters, numbers, logo, watermark, flag, emblem, people's faces",
@@ -122,7 +122,7 @@
    "aspect_ratio": "16:9",
    "sound": "off"
   },
-  "image_from": "gen/se_geo_station_r1.png"
+  "image_from": "gen/se_geo_station_r2.png"
  },
  {
   "name": "k08_debris",

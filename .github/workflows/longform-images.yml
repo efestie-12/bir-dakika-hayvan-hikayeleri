@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install pillow numpy requests
+      - run: pip install pillow numpy requests imageio-ffmpeg
       # longform/jobs.json: Commons search sheets, licensed photo downloads (+ licenses.json),
       # FLUX generation with a hard neuron cap (longform/out/neurons.json). Idempotent: done items are skipped.
       - name: Görselleri üret / indir

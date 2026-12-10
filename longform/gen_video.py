@@ -15,8 +15,13 @@ Safety rules (episode 2, "Why Not Just Build an Elevator to Space?"):
   * At most MAX_REQUESTS generation requests per workflow run. Jobs run sequentially, so a chained job can use a
     clip produced earlier in the same run (only if it also has "go": true).
 """
-import base64, json, os, subprocess, sys, time
+import base64, json, os, shutil, subprocess, sys, time
 import requests
+
+try:
+    FFMPEG = shutil.which('ffmpeg') or __import__('imageio_ffmpeg').get_ffmpeg_exe()
+except Exception:
+    FFMPEG = 'ffmpeg'
 
 ACC, TOK = os.environ.get('CLOUDFLARE_ACCOUNT_ID'), os.environ.get('CLOUDFLARE_API_TOKEN')
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -42,13 +47,13 @@ def jsave(p, o):
 
 
 def last_frame(mp4, dst):
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-sseof', '-0.25', '-i', mp4, '-update', '1', '-q:v', '2', dst],
+    subprocess.run([FFMPEG, '-y', '-loglevel', 'error', '-sseof', '-0.25', '-i', mp4, '-update', '1', '-q:v', '2', dst],
                    check=True)
     return dst
 
 
 def to_jpeg(src, dst):
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-q:v', '2', dst], check=True)
+    subprocess.run([FFMPEG, '-y', '-loglevel', 'error', '-i', src, '-q:v', '2', dst], check=True)
     return dst
 
 
@@ -120,7 +125,7 @@ def main():
                 if not os.path.exists(src):
                     log(f'{name}: start still {j["image_from"]} not available yet - skipped'); continue
                 start_img = to_jpeg(src, os.path.join(OUT, name + '_start.jpg'))
-        except subprocess.CalledProcessError:
+        except (subprocess.CalledProcessError, OSError):
             log(f'{name}: could not prepare the start image - skipped'); continue
         is_kling = j['model'].startswith('klingai')
         dur = int(inp.get('duration', 10))
