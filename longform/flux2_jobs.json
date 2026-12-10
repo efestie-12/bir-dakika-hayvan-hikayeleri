@@ -437,5 +437,14 @@
   "height": 1024,
   "prompt": "A brass armillary sphere gyroscope with several nested rings spinning at different angles on a small ornate stand, and a small glowing blue Earth floating at its center.",
   "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), polished gold brass with glowing turquoise highlights, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
+ },
+ {
+  "name": "avatar_v5_hourglass2",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A silver-framed hourglass with four slim polished silver columns and plain smooth round silver end caps, no engravings, no stamps, no hallmarks, no plaques. The upper glass bulb is filled with stars and a swirling purple galaxy, and the thin stream falling into the lower bulb turns into tiny colorful planets piling up at the bottom.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), purple and deep blue glow contrasting with polished silver, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
  }
 ]
