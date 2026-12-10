@@ -1,0 +1,10 @@
+{
+ "http": 200,
+ "seconds": 110.6,
+ "errors": [],
+ "image_format": "datauri",
+ "chain_from": null,
+ "image_from": "gen/se_debris.png",
+ "state": "Completed",
+ "downloaded_bytes": 10283337
+}

@@ -1,0 +1,10 @@
+{
+ "http": 200,
+ "seconds": 107.2,
+ "errors": [],
+ "image_format": "datauri",
+ "chain_from": null,
+ "image_from": "gen/se_climber_close.png",
+ "state": "Completed",
+ "downloaded_bytes": 10287706
+}
