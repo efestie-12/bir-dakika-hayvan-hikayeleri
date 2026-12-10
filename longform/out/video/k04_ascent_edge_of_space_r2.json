@@ -1,0 +1,10 @@
+{
+ "http": 200,
+ "seconds": 189.4,
+ "errors": [],
+ "image_format": "plain",
+ "chain_from": "k03_ascent_stratosphere",
+ "image_from": null,
+ "state": "Completed",
+ "downloaded_bytes": 8683077
+}
