@@ -1,0 +1,10 @@
+{
+ "http": 200,
+ "seconds": 118.7,
+ "errors": [],
+ "image_format": "plain",
+ "chain_from": null,
+ "image_from": "gen/se_climber_close.png",
+ "state": "Completed",
+ "downloaded_bytes": 9051406
+}

@@ -1,7 +1,7 @@
 {
  "cap_s": 140,
- "used_s": 36,
- "est_usd": 4.03,
+ "used_s": 54,
+ "est_usd": 6.05,
  "image_format": "plain",
  "attempts": [
   {
@@ -41,6 +41,26 @@
    "at": "2026-12-10T11:52:52Z",
    "http": 200,
    "seconds_wall": 196.1,
+   "errors": [],
+   "ok": true
+  },
+  {
+   "name": "k01_ascent_lift_off",
+   "seconds": 10,
+   "image_format": "plain",
+   "at": "2026-12-10T11:57:45Z",
+   "http": 200,
+   "seconds_wall": 141.7,
+   "errors": [],
+   "ok": true
+  },
+  {
+   "name": "k06_climber_closeup_r1",
+   "seconds": 8,
+   "image_format": "plain",
+   "at": "2026-12-10T12:00:16Z",
+   "http": 200,
+   "seconds_wall": 118.7,
    "errors": [],
    "ok": true
   }

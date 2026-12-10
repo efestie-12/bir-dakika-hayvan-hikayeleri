@@ -1,0 +1,10 @@
+{
+ "http": 200,
+ "seconds": 141.7,
+ "errors": [],
+ "image_format": "plain",
+ "chain_from": "k00_platform_establish_r1",
+ "image_from": null,
+ "state": "Completed",
+ "downloaded_bytes": 25178835
+}
