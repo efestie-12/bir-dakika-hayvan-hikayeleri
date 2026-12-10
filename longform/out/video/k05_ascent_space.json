@@ -1,0 +1,10 @@
+{
+ "http": 200,
+ "seconds": 111.0,
+ "errors": [],
+ "image_format": "plain",
+ "chain_from": "k04_ascent_edge_of_space_r2",
+ "image_from": null,
+ "state": "Completed",
+ "downloaded_bytes": 12926612
+}

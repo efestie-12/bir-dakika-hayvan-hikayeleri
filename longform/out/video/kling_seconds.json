@@ -1,7 +1,7 @@
 {
  "cap_s": 160,
- "used_s": 112,
- "est_usd": 12.54,
+ "used_s": 120,
+ "est_usd": 13.44,
  "image_format": "plain",
  "attempts": [
   {
@@ -123,6 +123,16 @@
    "at": "2026-12-10T12:34:16Z",
    "http": 200,
    "seconds_wall": 189.4,
+   "errors": [],
+   "ok": true
+  },
+  {
+   "name": "k05_ascent_space",
+   "seconds": 8,
+   "image_format": "plain",
+   "at": "2026-12-10T12:38:38Z",
+   "http": 200,
+   "seconds_wall": 111.0,
    "errors": [],
    "ok": true
   }
