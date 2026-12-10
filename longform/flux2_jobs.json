@@ -293,5 +293,68 @@
   "height": 1024,
   "prompt": "A realistic blue Earth globe with white clouds in the center of the frame, encircled by one single wide flat ring, tilted like the rings of Saturn, built from interlocking polished steel and brass gears and mechanical links, like a clockwork orrery; warm orange light glows between the gear teeth. On the front of the ring, a small rocket with a bright orange flame, and on the far side a small white jet airliner, both clearly separate. Only one ring, not crossed.",
   "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v4_pilot",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "An empty jet fighter pilot flight helmet in three-quarter view, no person inside, polished chrome and gold details. The dark tinted visor reflects a bright sky with clouds and a jet aircraft flying. The right half of the helmet is shown as an engineering cutaway revealing mechanical internals: small gears, wires, tubes and glowing orange circuitry.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v4_qcable",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A large three-dimensional question mark whose curved body is a thick bent space elevator cable made of braided chrome and gold metal segments, with warm orange light leaking out through the seams between the segments. The dot below is a separate small clear glass sphere with a tiny glowing blue Earth inside.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v4_qwing",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A large three-dimensional question mark built from aircraft parts: its curved hook is a polished aluminium airplane wing joined to a section of riveted aircraft fuselage, warm orange light glowing through the panel seams and gaps. The dot below is a separate small round jet engine inlet seen from the front, with a ring of titanium fan blades.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v4_nozzle",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A single large bell-shaped rocket engine nozzle in three-quarter view, polished chrome and gold metal, the right half shown as an engineering cutaway revealing intricate pipes, valves and cooling channels glowing warm orange. A bright blue-and-orange flame blasts out of the bottom of the nozzle.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v4_glove",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "One astronaut spacesuit glove, a mechanical gauntlet with articulated metal finger joints in chrome and gold, the back half shown as an engineering cutaway with small gears, wires and glowing orange circuitry. The open palm faces up and holds a small glowing blue Earth globe. A normal hand with exactly five fingers.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v4_telescope",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A single weathered metal and glass space telescope tube pointing up diagonally, the left half shown as an engineering cutaway revealing mirrors, gears and glowing orange circuitry. Inside the large front lens a colorful spiral galaxy glows. Polished chrome and gold fittings.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v4_capsule",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A classic cone-shaped space capsule in three-quarter view, polished chrome and gold hull with a scorched heat shield at its base, the right half shown as an engineering cutaway revealing the cockpit structure, gears, wires and a glowing warm orange interior. A thin blue arc of the Earth glows behind it.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
  }
 ]
