@@ -10,6 +10,8 @@ SUFFIX = ' Realistic color photograph, natural light, no text, no letters, no nu
 JOBS = json.load(open(os.path.join(os.path.dirname(__file__), 'flux2_jobs.json')))
 ok = 0
 for j in JOBS:
+    if os.path.exists(os.path.join(OUT, j['name'] + '.png')):
+        print(f"{j['name']}: zaten var, atlandı"); continue
     fields = {'prompt': (None, j['prompt'] + SUFFIX), 'width': (None, str(j.get('width', 1024))),
               'height': (None, str(j.get('height', 576)))}
     if 'steps' in j:

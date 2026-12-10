@@ -1,6 +1,32 @@
 [
-  {"name": "k9_747_climb", "model": "flux-2-klein-9b", "prompt": "A Boeing 747-100 jumbo jet in plain white paint climbing over the Atlantic Ocean at golden hour, showing its distinctive upper-deck hump behind the cockpit and four engines under swept wings, wide side view, 1970"},
-  {"name": "k9_747_gate", "model": "flux-2-klein-9b", "prompt": "A Boeing 747-100 jumbo jet in plain white paint parked at an airport gate at dusk in 1970, front three-quarter view showing the upper-deck hump and four engines, passengers boarding by mobile stairs, warm terminal lights"},
-  {"name": "k9_a350_cruise", "model": "flux-2-klein-9b", "prompt": "An Airbus A350-900 in plain white paint cruising above a sea of clouds at sunset, showing its curved blended winglets, two large engines and the distinctive dark-framed cockpit windows, wide side view"},
-  {"name": "dev_747_climb", "model": "flux-2-dev", "steps": 20, "prompt": "A Boeing 747-100 jumbo jet in plain white paint climbing over the Atlantic Ocean at golden hour, showing its distinctive upper-deck hump behind the cockpit and four engines under swept wings, wide side view, 1970"}
+ {
+  "name": "thumb_se_dev_a",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1920,
+  "height": 1088,
+  "prompt": "Photorealistic cinematic view from high orbit, far above Earth's atmosphere. In the right third of the frame a colossal space elevator rises vertically from the planet into the stars: a wide, flat, dark engineered ribbon cable with subtle metallic reflections, and a large boxy cargo climber with solar panels and small amber warning lights gripping the ribbon in the sharp foreground. Below, the curved Earth fills the lower part of the frame with swirling white cloud systems over a deep blue ocean and a thin glowing blue atmosphere line along the horizon; the ribbon continues down through the atmosphere toward the surface. The upper part is black space with dense stars and a faint Milky Way band. The left half of the frame stays uncluttered: dark starry space above the Earth's curve. The sun is rising at the edge of the Earth behind the ribbon, creating a dramatic golden lens flare and rim light on the climber. Epic scale, slightly exaggerated vivid colors and contrast, ultra detailed, sharp focus."
+ },
+ {
+  "name": "thumb_se_dev_b",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1920,
+  "height": 1088,
+  "prompt": "Photorealistic cinematic view from high orbit, far above Earth's atmosphere. In the right third of the frame a colossal space elevator rises vertically from the planet into the stars: a wide, flat, dark engineered ribbon cable with subtle metallic reflections, and a large boxy cargo climber with solar panels and small amber warning lights gripping the ribbon in the sharp foreground. Below, the curved Earth fills the lower part of the frame with swirling white cloud systems over a deep blue ocean and a thin glowing blue atmosphere line along the horizon; the ribbon continues down through the atmosphere toward the surface. The upper part is black space with dense stars and a faint Milky Way band. The left half of the frame stays uncluttered: dark starry space above the Earth's curve. Low camera angle looking up along the ribbon, the climber looming large, a bright crescent of sunlight on the Earth's horizon, deep shadows. Epic scale, slightly exaggerated vivid colors and contrast, ultra detailed, sharp focus."
+ },
+ {
+  "name": "thumb_se_k9_a",
+  "model": "flux-2-klein-9b",
+  "width": 1920,
+  "height": 1088,
+  "prompt": "Photorealistic cinematic view from high orbit, far above Earth's atmosphere. In the right third of the frame a colossal space elevator rises vertically from the planet into the stars: a wide, flat, dark engineered ribbon cable with subtle metallic reflections, and a large boxy cargo climber with solar panels and small amber warning lights gripping the ribbon in the sharp foreground. Below, the curved Earth fills the lower part of the frame with swirling white cloud systems over a deep blue ocean and a thin glowing blue atmosphere line along the horizon; the ribbon continues down through the atmosphere toward the surface. The upper part is black space with dense stars and a faint Milky Way band. The left half of the frame stays uncluttered: dark starry space above the Earth's curve. The sun is rising at the edge of the Earth behind the ribbon, creating a dramatic golden lens flare and rim light on the climber. Epic scale, slightly exaggerated vivid colors and contrast, ultra detailed, sharp focus."
+ },
+ {
+  "name": "thumb_se_k9_b",
+  "model": "flux-2-klein-9b",
+  "width": 1920,
+  "height": 1088,
+  "prompt": "Photorealistic cinematic view from high orbit, far above Earth's atmosphere. In the right third of the frame a colossal space elevator rises vertically from the planet into the stars: a wide, flat, dark engineered ribbon cable with subtle metallic reflections, and a large boxy cargo climber with solar panels and small amber warning lights gripping the ribbon in the sharp foreground. Below, the curved Earth fills the lower part of the frame with swirling white cloud systems over a deep blue ocean and a thin glowing blue atmosphere line along the horizon; the ribbon continues down through the atmosphere toward the surface. The upper part is black space with dense stars and a faint Milky Way band. The left half of the frame stays uncluttered: dark starry space above the Earth's curve. Night side of the Earth with glowing city lights and lightning in storm clouds far below, a thin sunrise arc on the horizon. Epic scale, slightly exaggerated vivid colors and contrast, ultra detailed, sharp focus."
+ }
 ]
