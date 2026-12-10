@@ -518,5 +518,77 @@
   "refs": [
    "ref_v3_helmet_512.png"
   ]
+ },
+ {
+  "name": "avatar_v7_sunset",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same chrome-silver shell, same right half cutaway with gears and glowing orange circuitry, same three-quarter angle. Visor reflection unchanged: the blue Earth and a thin rising rocket trail on the gold visor, nothing else in the visor. Make the helmet slightly smaller and centered, with more space around it. Only replace the plain dark background with the curved Earth horizon low at the bottom of the frame with a glowing orange-red sunset line along the atmosphere, dark space with stars above.",
+  "suffix": " The background fills the whole square edge to edge, stays softer and darker than the helmet so the helmet's outline stands out clearly as the main subject. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v7_night",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same chrome-silver shell, same right half cutaway with gears and glowing orange circuitry, same three-quarter angle. Visor reflection unchanged: the blue Earth and a thin rising rocket trail on the gold visor, nothing else in the visor. Make the helmet slightly smaller and centered, with more space around it. Only replace the plain dark background with the night side of the Earth low at the bottom of the frame with city lights as tiny gold dots and a thin blue atmosphere line, and soft green aurora curtains glowing along one side of the horizon, dark starry space above.",
+  "suffix": " The background fills the whole square edge to edge, stays softer and darker than the helmet so the helmet's outline stands out clearly as the main subject. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v7_earthrise",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same chrome-silver shell, same right half cutaway with gears and glowing orange circuitry, same three-quarter angle. Visor reflection unchanged: the blue Earth and a thin rising rocket trail on the gold visor, nothing else in the visor. Make the helmet slightly smaller and centered, with more space around it. Only replace the plain dark background with an Earthrise scene: grey cratered lunar surface along the bottom of the frame, the blue and white Earth rising above the lunar horizon behind the helmet, black space.",
+  "suffix": " The background fills the whole square edge to edge, stays softer and darker than the helmet so the helmet's outline stands out clearly as the main subject. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v7_iceneb",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same chrome-silver shell, same right half cutaway with gears and glowing orange circuitry, same three-quarter angle. Visor reflection unchanged: the blue Earth and a thin rising rocket trail on the gold visor, nothing else in the visor. Make the helmet slightly smaller and centered, with more space around it. Only replace the plain dark background with a turquoise and blue nebula with soft star dust, and a small distant pale blue ice planet in one corner.",
+  "suffix": " The background fills the whole square edge to edge, stays softer and darker than the helmet so the helmet's outline stands out clearly as the main subject. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v7_pinkneb",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same chrome-silver shell, same right half cutaway with gears and glowing orange circuitry, same three-quarter angle. Visor reflection unchanged: the blue Earth and a thin rising rocket trail on the gold visor, nothing else in the visor. Make the helmet slightly smaller and centered, with more space around it. Only replace the plain dark background with an orange, pink and purple nebula with star dust, and a small distant ringed planet with a tiny moon in one corner.",
+  "suffix": " The background fills the whole square edge to edge, stays softer and darker than the helmet so the helmet's outline stands out clearly as the main subject. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v7_milkyway",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same chrome-silver shell, same right half cutaway with gears and glowing orange circuitry, same three-quarter angle. Visor reflection unchanged: the blue Earth and a thin rising rocket trail on the gold visor, nothing else in the visor. Make the helmet slightly smaller and centered, with more space around it. Only replace the plain dark background with the Milky Way galaxy band crossing diagonally behind the helmet, dense stars, and a thin curve of the blue Earth along the bottom edge of the frame.",
+  "suffix": " The background fills the whole square edge to edge, stays softer and darker than the helmet so the helmet's outline stands out clearly as the main subject. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
  }
 ]
