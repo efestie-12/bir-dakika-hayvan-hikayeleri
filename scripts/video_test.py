@@ -117,7 +117,22 @@ def find_video_url(js):
                 v = v.get('url') or v.get('uri')
             if isinstance(v, str) and re.match(r'^https?://', v):
                 cands.append(v)
-    return cands[0] if cands else None
+    if cands:
+        return cands[0]
+    # yedek: yanıtın herhangi bir yerinde .mp4 / video içeren bir adres (api.cloudflare.com hariç)
+    def walk(o):
+        if isinstance(o, dict):
+            for v in o.values():
+                yield from walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                yield from walk(v)
+        elif isinstance(o, str) and re.match(r'^https?://', o):
+            yield o
+    for u in walk(js):
+        if '.mp4' in u.lower() or 'video' in u.lower():
+            return u
+    return None
 
 
 def get_state(js):
@@ -350,6 +365,7 @@ def main(argv=None):
             elif not polls:
                 cands, job = [], None
             if not cands:
+                log('  yanıt yapısı: ' + scrub(json.dumps(shape(js), ensure_ascii=False))[:1500])
                 return fail(report, path_json, code, f'yanıtta video adresi yok ve yoklama adresi/iş kimliği '
                             f'bulunamadı (state={state!r})', raw)
             if time.time() + a.poll_every > deadline:
