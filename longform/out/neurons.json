@@ -1,6 +1,6 @@
 {
  "cap": 67334,
- "used_est": 30899.739999999987,
+ "used_est": 41717.959999999985,
  "items": [
   {
    "name": "g_747_gate",
@@ -316,6 +316,69 @@
    "est": 96.0,
    "ok": true,
    "at": "2026-12-10T11:39:45Z"
+  },
+  {
+   "name": "se_platform_wide_r1",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:41:36Z"
+  },
+  {
+   "name": "se_geo_station_r1",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:41:48Z"
+  },
+  {
+   "name": "se_platform_storm_r1",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:41:57Z"
+  },
+  {
+   "name": "se_platform_low_r1",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:42:11Z"
+  },
+  {
+   "name": "se_platform_sunset_r1",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:42:23Z"
+  },
+  {
+   "name": "se_counterweight_r1",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:42:36Z"
+  },
+  {
+   "name": "se_cabin_window_r1",
+   "model": "flux-2-klein-9b",
+   "w": 1920,
+   "h": 1088,
+   "est": 1545.5,
+   "ok": true,
+   "at": "2026-12-10T11:42:47Z"
   }
  ]
 }
