@@ -73,7 +73,7 @@
   "chain_from": "k02_ascent_clouds"
  },
  {
-  "name": "k04_ascent_edge_of_space",
+  "name": "k04_ascent_edge_of_space_r1",
   "model": "klingai/kling-v3",
   "go": true,
   "input": {
@@ -96,7 +96,7 @@
    "aspect_ratio": "16:9",
    "sound": "off"
   },
-  "chain_from": "k04_ascent_edge_of_space"
+  "chain_from": "k04_ascent_edge_of_space_r1"
  },
  {
   "name": "k06_climber_closeup_r1",
