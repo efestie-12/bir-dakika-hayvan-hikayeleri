@@ -1,0 +1,14 @@
+voice...
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +0%; 12 istek, 0 onbellek)
+  total 30.8s
+images: 5/5 (cloudflare 5)
+clips: 3/3 sahnede klip · API çağrısı 0 · tahmini 0.00 USD bu çalıştırmada (tüm klipler ≈ 1.89 USD) · 24 fps
+rendering 5 scenes @ 24 fps...
+  done ipucu · klip 116 farklı kare / 116 video karesi · tekrar 0 (son kare dondurma 0, ara tekrar 0)
+  done kesif
+  done acilis · klip 129 farklı kare / 129 video karesi · tekrar 0 (son kare dondurma 0, ara tekrar 0)
+  done derin
+  done cozum · klip 232 farklı kare / 232 video karesi · tekrar 0 (son kare dondurma 0, ara tekrar 0)
+music...
+kare kontrolü (kan-selalesi-klip.mp4): 738 kare @ 24.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 1 · en uzun durağan 1 kare (~0.0 sn) · tek kare tekrarı 1
+done -> out/kan-selalesi-klip.mp4  (132s)
