@@ -590,5 +590,32 @@
   "refs": [
    "ref_v3_helmet_512.png"
   ]
+ },
+ {
+  "name": "banner_a",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 2560,
+  "height": 1440,
+  "prompt": "Wide space banner. Top of the image: the Milky Way band arcs across a deep navy-black sky full of stars. Bottom of the image: the curved blue Earth with a thin glowing blue atmosphere line and a soft orange-gold sunrise glow on the horizon. Floating in a neat horizontal row across the vertical middle of the image, like a collage of separate photorealistic engineering models, each partly shown as a cutaway revealing glowing orange internal circuitry and parts: at the far left a plain white jet airliner seen from the side with two engines under its wings, part of its fuselage cut away; left of center a miniature floating ocean platform on a patch of blue sea with one thin space elevator cable rising perfectly vertically from it and a small climber pod on the cable; right of center a rocket lifting off with bright flame and white smoke; at the far right a satellite with spread solar panels. All objects are medium sized and stay inside the middle horizontal band of the image. The center of the image between the platform and the rocket is left empty, plain dark space, reserved for a title. ",
+  "suffix": " Photorealistic 3D render, cinematic, ultra detailed, deep navy-black space with warm orange-gold accents and blue Earth light, faint engineering blueprint line drawings (thin circles, orbit curves, schematic lines, no writing) overlaid on the background. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
+ },
+ {
+  "name": "banner_b",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 2560,
+  "height": 1440,
+  "prompt": "Wide space banner. The Milky Way crosses the upper sky diagonally with dense stars; the lower part of the image is the night side of the Earth with a thin blue atmosphere arc and a golden sunrise flare at the right end of the horizon. Floating in a neat horizontal row across the vertical middle of the image, like a collage of separate photorealistic engineering models, each partly shown as a cutaway revealing glowing orange internal circuitry and parts: at the far left a plain white jet airliner seen from the side with two engines under its wings, part of its fuselage cut away; left of center a miniature floating ocean platform on a patch of blue sea with one thin space elevator cable rising perfectly vertically from it and a small climber pod on the cable; right of center a rocket lifting off with bright flame and white smoke; at the far right a satellite with spread solar panels. All objects are medium sized and stay inside the middle horizontal band of the image. The center of the image between the platform and the rocket is left empty, plain dark space, reserved for a title. Prominent faint gold and blue blueprint drawings behind the objects.",
+  "suffix": " Photorealistic 3D render, cinematic, ultra detailed, deep navy-black space with warm orange-gold accents and blue Earth light, faint engineering blueprint line drawings (thin circles, orbit curves, schematic lines, no writing) overlaid on the background. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
+ },
+ {
+  "name": "banner_c",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 2048,
+  "height": 576,
+  "prompt": "Ultra-wide panoramic space banner strip. Upper edge: stars and a faint Milky Way glow. Lower edge: the thin curve of the blue Earth's atmosphere glowing along the bottom. Floating in a neat horizontal row across the vertical middle of the image, like a collage of separate photorealistic engineering models, each partly shown as a cutaway revealing glowing orange internal circuitry and parts: at the far left a plain white jet airliner seen from the side with two engines under its wings, part of its fuselage cut away; left of center a miniature floating ocean platform on a patch of blue sea with one thin space elevator cable rising perfectly vertically from it and a small climber pod on the cable; right of center a rocket lifting off with bright flame and white smoke; at the far right a satellite with spread solar panels. All objects are medium sized and stay inside the middle horizontal band of the image. The center of the image between the platform and the rocket is left empty, plain dark space, reserved for a title. ",
+  "suffix": " Photorealistic 3D render, cinematic, ultra detailed, deep navy-black space with warm orange-gold accents and blue Earth light, faint engineering blueprint line drawings (thin circles, orbit curves, schematic lines, no writing) overlaid on the background. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
  }
 ]
