@@ -498,5 +498,55 @@
   "object_name": "Top of Atmosphere",
   "pageid": 1722627,
   "short_url": "https://commons.wikimedia.org/?curid=1722627"
+ },
+ "nasa_blue_marble": {
+  "title": "File:The_Earth_seen_from_Apollo_17.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "size": [
+   3000,
+   3002
+  ],
+  "orig_size": [
+   3000,
+   3002
+  ],
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+  "credit": "https://web.archive.org/web/20160112123725/http://grin.hq.nasa.gov/ABSTRACTS/GPN-2000-001138.html (image link); see also https://www.nasa.gov/multimedia/imagegallery/image_feature_329.html",
+  "attribution_required": "false",
+  "usage_terms": "Public domain",
+  "restrictions": "",
+  "date": "7 December 1972date QS:P571,+1972-12-07T00:00:00Z/11",
+  "description": "\"The Blue Marble\" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It shows Africa, Antarctica, and the Arabian Peninsula.",
+  "object_name": "The Blue Marble label QS:Lar,\"الگُلَّة (البلية) الزرقاء\"label QS:Len,\"The Blue Marble\"",
+  "pageid": 43894484,
+  "short_url": "https://commons.wikimedia.org/?curid=43894484"
+ },
+ "nasa_lightning": {
+  "title": "File:Earth Observation (iss073e0532039).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Earth_Observation_(iss073e0532039).jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Earth_Observation_%28iss073e0532039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "size": [
+   3840,
+   2560
+  ],
+  "orig_size": [
+   4128,
+   2752
+  ],
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "NASA Johnson Space Center / Nichole Ayers",
+  "credit": "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: iss073e0532039.",
+  "attribution_required": "false",
+  "usage_terms": "Public domain",
+  "restrictions": "",
+  "date": "Taken on 1 July 2025",
+  "description": "iss073e0532039 (July 1, 2025) --- NASA astronaut Nichole Ayers captured this image of lightning orbiting aboard the International Space Station more than 250 miles above Milan, Italy. Storm observations from space station help scientists study Earth’s upper atmosphere, which can improve weather models and protect communication systems and aircraft.",
+  "object_name": "Earth Observation (iss073e0532039)",
+  "pageid": 180089924,
+  "short_url": "https://commons.wikimedia.org/?curid=180089924"
  }
 }
