@@ -1,5 +1,5 @@
 {
- "cap_s": 140,
+ "cap_s": 160,
  "used_s": 112,
  "est_usd": 12.54,
  "image_format": "plain",
@@ -127,5 +127,6 @@
    "ok": true
   }
  ],
- "note": "data URI was accepted (HTTP 200) but evidently ignored: k00/k06/k08 frame 0 did not match the start still (text-to-video). Cloudflare schema: image_input = base64 reference image -> plain base64 from now on."
+ "note": "data URI was accepted (HTTP 200) but evidently ignored: k00/k06/k08 frame 0 did not match the start still (text-to-video). Cloudflare schema: image_input = base64 reference image -> plain base64 from now on.",
+ "note2": "cap raised 140->160 by the user on 2026-12-10; the two HTTP 504 attempts (20 s) were not billed per the Cloudflare dashboard"
 }

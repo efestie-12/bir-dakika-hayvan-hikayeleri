@@ -30,7 +30,7 @@ os.makedirs(OUT, exist_ok=True)
 LEDGER = os.path.join(OUT, 'kling_seconds.json')
 STOP = os.path.join(OUT, 'STOP.json')
 MAX_REQUESTS = 6
-KLING_CAP_S = 140          # total requested seconds across all attempts (episode 2), ~ $15.68 at $0.112/s
+KLING_CAP_S = 160          # raised from 140 by the user (504s were not billed); ~ $6.27 more max at $0.112/s
 PRICE_PER_S = 0.112
 
 
