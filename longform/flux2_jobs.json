@@ -28,5 +28,21 @@
   "width": 1920,
   "height": 1088,
   "prompt": "Photorealistic cinematic view from high orbit, far above Earth's atmosphere. In the right third of the frame a colossal space elevator rises vertically from the planet into the stars: a wide, flat, dark engineered ribbon cable with subtle metallic reflections, and a large boxy cargo climber with solar panels and small amber warning lights gripping the ribbon in the sharp foreground. Below, the curved Earth fills the lower part of the frame with swirling white cloud systems over a deep blue ocean and a thin glowing blue atmosphere line along the horizon; the ribbon continues down through the atmosphere toward the surface. The upper part is black space with dense stars and a faint Milky Way band. The left half of the frame stays uncluttered: dark starry space above the Earth's curve. Night side of the Earth with glowing city lights and lightning in storm clouds far below, a thin sunrise arc on the horizon. Epic scale, slightly exaggerated vivid colors and contrast, ultra detailed, sharp focus."
+ },
+ {
+  "name": "thumb_se_dev_c",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1920,
+  "height": 1088,
+  "prompt": "Photorealistic cinematic view from high orbit, far above Earth's atmosphere. A colossal space elevator: a wide, flat, dark engineered ribbon cable with subtle metallic reflections, running perfectly straight and vertical in the right third of the frame. The camera is further back and slightly above, so the ribbon is clearly seen continuing far BELOW the climber, plunging straight down through the thin glowing blue atmosphere line toward the cloud-covered Earth surface, getting thinner with distance until it disappears into the clouds. A large boxy cargo climber with solar panels and small amber warning lights grips the ribbon in the upper-right part of the frame, sharply detailed. The curved Earth fills the lower half with swirling white cloud systems over a deep blue ocean. The sun rises at the Earth's horizon behind the ribbon with a dramatic golden lens flare. The sky is black space packed with thousands of bright stars and a vivid Milky Way band across the upper frame. The left half of the frame stays uncluttered. Epic scale, slightly exaggerated vivid colors and contrast, ultra detailed, sharp focus, a single straight ribbon, no second cable."
+ },
+ {
+  "name": "thumb_se_dev_d",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1920,
+  "height": 1088,
+  "prompt": "Photorealistic cinematic view from high orbit, far above Earth's atmosphere. A colossal space elevator: a wide, flat, dark engineered ribbon cable with subtle metallic reflections, running perfectly straight and vertical in the right third of the frame. The camera is further back and slightly above, so the ribbon is clearly seen continuing far BELOW the climber, plunging straight down through the thin glowing blue atmosphere line toward the cloud-covered Earth surface, getting thinner with distance until it disappears into the clouds. A large boxy cargo climber with solar panels and small amber warning lights grips the ribbon in the upper-right part of the frame, sharply detailed. The curved Earth fills the lower half with swirling white cloud systems over a deep blue ocean. A thin bright crescent of sunrise glows along the Earth's horizon to the left of the ribbon, with a soft golden glow. The sky is black space packed with thousands of bright stars and a vivid Milky Way band across the upper frame. The left half of the frame stays uncluttered. Epic scale, slightly exaggerated vivid colors and contrast, ultra detailed, sharp focus, a single straight ribbon, no second cable."
  }
 ]
