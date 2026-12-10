@@ -134,5 +134,77 @@
   "height": 1024,
   "prompt": "The night side of the Earth seen from space, a thin glowing electric-blue atmosphere arc across the bottom of the frame. One single continuous glowing trail climbs in a smooth arc from the lower left to the upper right through the center of the frame: it begins as the bright white contrail of a small jet airliner just above the horizon, continues upward as the fiery orange exhaust of a small rocket in the middle of the frame, and ends at a small satellite with solar panels at the upper right. All three objects sit directly on the same one line. Black space, a few stars, clean and uncluttered.",
   "suffix": " Cinematic space art, full-bleed image from edge to edge with no border, no frame, no panel, no vignette box, square composition with the main subject in the center, deep black space, very high contrast, vivid glowing highlights, sharp focus, bold simple shapes readable as a small icon. No text, no letters, no numbers, no logos, no watermark, no signature."
+ },
+ {
+  "name": "avatar_v2_a",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Use the reference image only for the style and layout: a round 3D metallic emblem badge, but make a new, much more colorful and vivid version. The circular badge fills the entire square image edge to edge, its outer rim touching all four sides of the frame, no background visible outside it. Thick polished silver outer rim with a thin gold inner ring. Upper half of the badge, large, sharp and neatly arranged close together in glossy 3D relief: a realistic blue Earth globe with white clouds, a white rocket lifting off with a bright orange flame, a white jet airliner, a thin space elevator cable rising from the Earth with a small climber pod on it, and a satellite dish antenna; glowing curved orbit lines sweep around them over a deep navy blue starry space background. Lower half of the badge: a smooth, completely blank, empty raised metallic plate, with nothing written on it. ",
+  "suffix": " Premium 3D rendered emblem, crisp edges, high contrast, rich saturated colors, readable as a small icon. No text, no letters, no numbers, no words, no logos, no watermark.",
+  "refs": [
+   "ref_avatar_current_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v2_b",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Use the reference image only for the style and layout: a round 3D metallic emblem badge, but make a new, much more colorful and vivid version. The circular badge fills the entire square image edge to edge, its outer rim touching all four sides of the frame, no background visible outside it. Bright polished gold outer rim with engraved details and a silver inner ring. The Earth globe sits large in the center of the upper half, the rocket climbs on its left trailing orange fire, the jet airliner flies across on the right, the satellite dish on top. Upper half of the badge, large, sharp and neatly arranged close together in glossy 3D relief: a realistic blue Earth globe with white clouds, a white rocket lifting off with a bright orange flame, a white jet airliner, a thin space elevator cable rising from the Earth with a small climber pod on it, and a satellite dish antenna; glowing curved orbit lines sweep around them over a deep navy blue starry space background. Lower half of the badge: a smooth, completely blank, empty raised metallic plate, with nothing written on it. ",
+  "suffix": " Premium 3D rendered emblem, crisp edges, high contrast, rich saturated colors, readable as a small icon. No text, no letters, no numbers, no words, no logos, no watermark.",
+  "refs": [
+   "ref_avatar_current_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v2_c",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Use the reference image only for the style and layout: a round 3D metallic emblem badge, but make a new, much more colorful and vivid version. The circular badge fills the entire square image edge to edge, its outer rim touching all four sides of the frame, no background visible outside it. Shiny chrome silver rim with small gold rivets and an electric blue glowing inner edge, like an enamel and metal mission patch. Upper half of the badge, large, sharp and neatly arranged close together in glossy 3D relief: a realistic blue Earth globe with white clouds, a white rocket lifting off with a bright orange flame, a white jet airliner, a thin space elevator cable rising from the Earth with a small climber pod on it, and a satellite dish antenna; glowing curved orbit lines sweep around them over a deep navy blue starry space background. Lower half of the badge: a smooth, completely blank, empty raised metallic plate, with nothing written on it. ",
+  "suffix": " Premium 3D rendered emblem, crisp edges, high contrast, rich saturated colors, readable as a small icon. No text, no letters, no numbers, no words, no logos, no watermark.",
+  "refs": [
+   "ref_avatar_current_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v2_d",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Use the reference image only for the style and layout: a round 3D metallic emblem badge, but make a new, much more colorful and vivid version. The circular badge fills the entire square image edge to edge, its outer rim touching all four sides of the frame, no background visible outside it. Silver and gold two-tone beveled rim. The rocket is the biggest element, rising diagonally through the center of the upper half with a long bright orange flame, curving orbit rings around the Earth behind it, the jet airliner and satellite dish on either side, the space elevator cable running vertically behind. Upper half of the badge, large, sharp and neatly arranged close together in glossy 3D relief: a realistic blue Earth globe with white clouds, a white rocket lifting off with a bright orange flame, a white jet airliner, a thin space elevator cable rising from the Earth with a small climber pod on it, and a satellite dish antenna; glowing curved orbit lines sweep around them over a deep navy blue starry space background. Lower half of the badge: a smooth, completely blank, empty raised metallic plate, with nothing written on it. ",
+  "suffix": " Premium 3D rendered emblem, crisp edges, high contrast, rich saturated colors, readable as a small icon. No text, no letters, no numbers, no words, no logos, no watermark.",
+  "refs": [
+   "ref_avatar_current_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v2_t1",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Use the reference image only for the style and layout: a round 3D metallic emblem badge, but make a new, much more colorful and vivid version. The circular badge fills the entire square image edge to edge, its outer rim touching all four sides of the frame, no background visible outside it. Thick polished silver outer rim with a thin gold inner ring. Upper half of the badge, large, sharp and neatly arranged close together in glossy 3D relief: a realistic blue Earth globe with white clouds, a white rocket lifting off with a bright orange flame, a white jet airliner, a thin space elevator cable rising from the Earth with a small climber pod on it, and a satellite dish antenna; glowing curved orbit lines sweep around them over a deep navy blue starry space background. Lower half of the badge: large bold embossed raised metallic silver letters with a gold edge, in two centered lines, first line \"WHY NOT\", second line \"JUST...?\".",
+  "suffix": " Premium 3D rendered emblem, crisp edges, high contrast, rich saturated colors, readable as a small icon. The only text in the image is WHY NOT JUST...? spelled exactly, no other text, no watermark.",
+  "refs": [
+   "ref_avatar_current_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v2_t2",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Use the reference image only for the style and layout: a round 3D metallic emblem badge, but make a new, much more colorful and vivid version. The circular badge fills the entire square image edge to edge, its outer rim touching all four sides of the frame, no background visible outside it. Bright polished gold outer rim with a silver inner ring. Upper half of the badge, large, sharp and neatly arranged close together in glossy 3D relief: a realistic blue Earth globe with white clouds, a white rocket lifting off with a bright orange flame, a white jet airliner, a thin space elevator cable rising from the Earth with a small climber pod on it, and a satellite dish antenna; glowing curved orbit lines sweep around them over a deep navy blue starry space background. Lower half of the badge: large bold embossed raised gold letters with a dark outline, in two centered lines, first line \"WHY NOT\", second line \"JUST...?\".",
+  "suffix": " Premium 3D rendered emblem, crisp edges, high contrast, rich saturated colors, readable as a small icon. The only text in the image is WHY NOT JUST...? spelled exactly, no other text, no watermark.",
+  "refs": [
+   "ref_avatar_current_512.png"
+  ]
  }
 ]

@@ -14,6 +14,8 @@ for j in JOBS:
         print(f"{j['name']}: zaten var, atlandı"); continue
     fields = {'prompt': (None, j['prompt'] + j.get('suffix', SUFFIX)), 'width': (None, str(j.get('width', 1024))),
               'height': (None, str(j.get('height', 576)))}
+    for i, ref in enumerate(j.get('refs', [])):  # reference images (input_image_0..3), paths relative to longform/
+        fields[f'input_image_{i}'] = (os.path.basename(ref), open(os.path.join(os.path.dirname(__file__), ref), 'rb'), 'image/png')
     if 'steps' in j:
         fields['steps'] = (None, str(j['steps']))
     r = requests.post(BASE + j['model'], headers={'Authorization': f'Bearer {TOK}'}, files=fields, timeout=180)
