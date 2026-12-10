@@ -365,5 +365,77 @@
   "height": 1024,
   "prompt": "Exactly one empty astronaut spacesuit glove and nothing else, no human skin, no other hand, no arm: a mechanical gauntlet with articulated chrome and gold finger joints and a short metal wrist ring, the back of the glove shown as an engineering cutaway with small gears, wires and glowing orange circuitry. The glove is seen from the side, its five fingers gently curled upward, cradling a small glowing blue Earth globe resting in the palm.",
   "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v5_abacus",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A brass-framed abacus seen from the front, its beads are small realistic planets threaded on polished brass rods: the blue Earth, red Mars, ringed Saturn and the grey cratered Moon, a few beads per rod. The frame has engraved brass corners and small gears.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm polished brass contrasting with glowing cool blue highlights, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
+ },
+ {
+  "name": "avatar_v5_satellite",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "An artificial satellite in orbit, two large unfolded solar panel wings glowing bright cyan, its boxy gold-foil body shown half as an engineering cutaway revealing electronics and glowing cyan circuitry, a dish antenna on top. The blue curve of the Earth glows behind it.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), vivid cyan and teal glow contrasting with gold foil and chrome, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
+ },
+ {
+  "name": "avatar_v5_station",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A rotating ring-shaped space station, a large torus habitat seen at an angle, connected by spokes to a central hub; one section of the ring is cut away to reveal green gardens, trees and warm little lights inside.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), icy blue and fresh green glow contrasting with white and chrome metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
+ },
+ {
+  "name": "avatar_v5_blackhole",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A black hole with a brilliant swirling accretion disk of magenta, pink and orange light, the bright ring of light bending over the top of the dark center, and a small sleek spacecraft flying across in front of the disk.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), dramatic magenta, pink and violet glow with a touch of orange, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
+ },
+ {
+  "name": "avatar_v5_hourglass",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A silver-framed hourglass with ornate engineering details. The upper glass bulb is filled with stars and a swirling galaxy, and the stream falling into the lower bulb turns into tiny colorful planets piling up at the bottom.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), purple and deep blue glow contrasting with polished silver, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
+ },
+ {
+  "name": "avatar_v5_rover",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A generic six-wheeled planetary exploration rover on red Martian ground under a dusty red sky, with a camera mast and solar panel; the side of its body is shown half as an engineering cutaway revealing wiring, gears and glowing circuits.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), Mars red and rust tones with a glowing red-orange highlight against the dark sky, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
+ },
+ {
+  "name": "avatar_v5_jet",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A sleek supersonic delta-wing passenger airliner seen from slightly above and to the side, plain unpainted chrome and white with no markings; a section of the fuselage is shown as an engineering cutaway revealing rows of passenger seats and the engines.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), icy blue glow and chrome reflections, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
+ },
+ {
+  "name": "avatar_v5_gyro",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A brass armillary sphere gyroscope with several nested rings spinning at different angles on a small ornate stand, and a small glowing blue Earth floating at its center.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), polished gold brass with glowing turquoise highlights, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
  }
 ]
