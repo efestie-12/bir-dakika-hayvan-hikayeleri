@@ -334,12 +334,12 @@
       ],
       "lines": [
         {
-          "tts": "Oysa su, buzun altından berrak çıkar.",
-          "cap": "Oysa su, buzun altından *berrak* çıkar."
-        },
-        {
           "tts": "Kırmızı, dışarıda belirir.",
           "cap": "Kırmızı, *dışarıda* belirir."
+        },
+        {
+          "tts": "Su ise buzun altından berrak çıkar.",
+          "cap": "Su ise buzun altından *berrak* çıkar."
         }
       ],
       "image": {
