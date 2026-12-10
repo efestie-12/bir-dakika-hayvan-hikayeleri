@@ -446,5 +446,77 @@
   "height": 1024,
   "prompt": "A silver-framed hourglass with four slim polished silver columns and plain smooth round silver end caps, no engravings, no stamps, no hallmarks, no plaques. The upper glass bulb is filled with stars and a swirling purple galaxy, and the thin stream falling into the lower bulb turns into tiny colorful planets piling up at the bottom.",
   "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), purple and deep blue glow contrasting with polished silver, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no brand, no watermark."
+ },
+ {
+  "name": "avatar_v6_earthdawn",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same position and size in the frame, same gold visor reflecting the blue Earth and a launching rocket, same right half cutaway with gears and glowing orange circuitry, same chrome-silver shell. Only replace the plain dark background behind it with a huge curved Earth horizon low behind the helmet at the bottom of the frame, a thin glowing blue atmosphere line with a golden dawn sunrise glow on the horizon, and black space with stars above.",
+  "suffix": " The background fills the whole square edge to edge, stays darker and softer than the helmet so the helmet's edges stand out clearly as the main subject, not cluttered. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v6_moonrocket",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same position and size in the frame, same gold visor reflecting the blue Earth and a launching rocket, same right half cutaway with gears and glowing orange circuitry, same chrome-silver shell. Only replace the plain dark background behind it with deep starry space: a large grey cratered Moon on the upper left, and far away a small Earth with a tiny rocket rising from it leaving a bright orange fire trail.",
+  "suffix": " The background fills the whole square edge to edge, stays darker and softer than the helmet so the helmet's edges stand out clearly as the main subject, not cluttered. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v6_orbits",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same position and size in the frame, same gold visor reflecting the blue Earth and a launching rocket, same right half cutaway with gears and glowing orange circuitry, same chrome-silver shell. Only replace the plain dark background behind it with black starry space with several thin glowing light-blue orbit lines circling around the helmet, with a few small satellites and one small space station riding on the orbit lines.",
+  "suffix": " The background fills the whole square edge to edge, stays darker and softer than the helmet so the helmet's edges stand out clearly as the main subject, not cluttered. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v6_nebula",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same position and size in the frame, same gold visor reflecting the blue Earth and a launching rocket, same right half cutaway with gears and glowing orange circuitry, same chrome-silver shell. Only replace the plain dark background behind it with a colorful blue and violet nebula with glowing galaxy light and star dust, and a distant ringed planet like Saturn in the upper right.",
+  "suffix": " The background fills the whole square edge to edge, stays darker and softer than the helmet so the helmet's edges stand out clearly as the main subject, not cluttered. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v6_blueprint",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same position and size in the frame, same gold visor reflecting the blue Earth and a launching rocket, same right half cutaway with gears and glowing orange circuitry, same chrome-silver shell. Only replace the plain dark background behind it with a clearly visible engineering blueprint layer on deep navy: thin gold and light blue technical line drawings of rocket cross-sections, orbit curves, circles and gear outlines, purely graphic lines with no writing at all.",
+  "suffix": " The background fills the whole square edge to edge, stays darker and softer than the helmet so the helmet's edges stand out clearly as the main subject, not cluttered. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
+ },
+ {
+  "name": "avatar_v6_mixed",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Keep the exact same astronaut helmet from the reference image: same design, same position and size in the frame, same gold visor reflecting the blue Earth and a launching rocket, same right half cutaway with gears and glowing orange circuitry, same chrome-silver shell. Only replace the plain dark background behind it with the curved blue Earth horizon along the bottom of the frame, and in the upper corners a white jet contrail and an orange rocket exhaust trail crossing diagonally behind the helmet, black space with stars.",
+  "suffix": " The background fills the whole square edge to edge, stays darker and softer than the helmet so the helmet's edges stand out clearly as the main subject, not cluttered. Photorealistic 3D render. No text, no letters, no numbers, no logo, no watermark.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
  }
 ]
