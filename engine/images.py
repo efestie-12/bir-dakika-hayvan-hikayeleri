@@ -14,6 +14,8 @@ Ortam değişkenleri:
   BD_IMAGE_BUDGET_S      toplam süre bütçesi (varsayılan 420 sn)
   BD_IMAGE_MAX           video başına üretilen görsel tavanı (varsayılan 30)
   BD_IMAGE_STEPS         Cloudflare adım sayısı (varsayılan 4, en fazla 8)
+  BD_IMAGE_CACHE_ONLY=1  yalnız önbellek (work/<slug>/images/): eksik görsel üretilmez, sahne çizilir
+                         (aşamalı iş akışlarında görseller assets dalından geri yüklenir; API çağrısı yok)
 
 Güvenlik: token ve tam URL hiçbir zaman yazdırılmaz; hatalarda yalnız sağlayıcı adı ve HTTP kodu basılır.
 """
@@ -257,6 +259,9 @@ def _ensure(story, workdir):
         prov, cached = None, False
         if os.path.exists(path):
             prov, cached = index.get(os.path.basename(path), 'önbellek'), True
+        elif _env('BD_IMAGE_CACHE_ONLY', '0') == '1':
+            print(f'  images: sahne[{i}] {sc.get("id")} önbellekte yok ({os.path.basename(path)}); '
+                  'BD_IMAGE_CACHE_ONLY=1 -> üretilmedi, çizilecek', flush=True)
         elif time.time() >= deadline:
             print(f'  images: süre bütçesi ({budget:.0f} sn) doldu; sahne[{i}] çizilecek', flush=True)
         elif len([f for f in os.listdir(idir) if f.endswith('.jpg')]) >= maxn:

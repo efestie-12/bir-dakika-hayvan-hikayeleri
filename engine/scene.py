@@ -6,6 +6,8 @@ Scene spec keys:
   overlays [..], lines [{tts, cap, style}]
   image {prompt, seed, focus, actors} + _image_path (engine/images.py) -> backdrop yerine yapay zekâ görseli
   scene3d {...} + _3d_dir (engine/scene3d.py) -> backdrop/actors yerine 3D kare dizisi
+  video {prompt, duration, resolution, first_frame} + _clip_path (engine/clips.py) -> görselin yerine hareketli
+        yapay zekâ klibi (aynı kart yerleşimi ve karartma; klip okunamazsa görsel/çizim)
 """
 import math
 import numpy as np
@@ -55,11 +57,25 @@ class Scene:
         self.ctx = OV.Ctx(self.dur, ls, ld)
         img_path = spec.get('_image_path')   # engine/images.py doldurur (yalnız "visual": "image")
         d3 = spec.get('_3d_dir')              # engine/scene3d.py doldurur (yalnız "scene3d" sahneleri)
+        self.clip = None
+        if spec.get('_clip_path') and not d3:  # engine/clips.py doldurur (yalnız "video" sahneleri)
+            try:
+                from . import clips as CL
+                self.clip = CL.ClipLayer(spec['_clip_path'], (spec.get('image') or {}).get('focus') or [0.5, 0.45])
+            except Exception as ex:
+                print(f'  clips: {spec.get("id")}: klip açılamadı ({type(ex).__name__}); görsel/çizim kullanılacak',
+                      flush=True)
+                self.clip = None
         if d3:
             from . import scene3d as S3
             self.layers = [('d', S3.frame_layer(d3, spec.get('_3d_n'), (WW, WH)), 0.0)]
             bspec = None                          # backdrop/actors yalnız yedek; 3D kare tüm katmanı kaplar
             actor_specs = []
+        elif self.clip is not None:
+            im_spec = spec.get('image') or {}
+            self.layers = [('d', self.clip, 0.9)]   # images.layer ile aynı paralaks katsayısı
+            bspec = None
+            actor_specs = spec.get('actors', []) if im_spec.get('actors') else []
         elif img_path:
             from . import images as IM
             im_spec = spec.get('image') or {}

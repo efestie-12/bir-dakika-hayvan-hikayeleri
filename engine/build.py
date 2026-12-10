@@ -5,28 +5,37 @@
 "visual": "image" olan hikâyelerde sahne görselleri seslendirmeden sonra engine/images.py ile hazırlanır
 (work/<slug>/images/ önbelleği; --stills ve tam render aynı dosyaları kullanır).
 "scene3d" alanlı sahneler engine/scene3d.py ile Chromium'da çizilir (work/<slug>/3d/ önbelleği; BD_3D=0 kapatır).
+"video" alanlı sahneler engine/clips.py ile yapay zekâ klibi oynatır (work/<slug>/clips/ önbelleği; varsayılan
+BD_CLIPS=cache: API çağrısı yok, yalnız önbellek; BD_CLIPS=1 eksikleri üretir; --no-clips / --no-images kapatır).
+Çıkış fps'i: "video" sahnesi olan hikâyede 24 (Seedance klibinin kendi fps'i; kare kare eşleşir, takılma yok),
+diğer hikâyelerde eskisi gibi 30 (story "fps": 24|30 geçersiz kılar). Render sonunda tekrarlanan kare kontrolü yazılır.
 """
 import argparse, json, os, shutil, subprocess, sys, time
 from multiprocessing import Pool
 
-FPS = 30
+FPS = 30   # varsayılan; "video" sahnesi olan hikâyeler engine.clips.story_fps ile 24 alır
 
 
 def _render_scene(args):
-    spec, info, seed, path = args
+    spec, info, seed, path = args[:4]
+    fps = args[4] if len(args) > 4 else FPS
     from .scene import Scene, finish
     sc = Scene(spec, info, seed)
-    n = int(round(info['dur'] * FPS))
+    n = int(round(info['dur'] * fps))
     tmp = path + '.tmp.mp4'
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920',
-                           '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '22',
-                           '-pix_fmt', 'yuv420p', '-r', str(FPS), tmp], stdin=subprocess.PIPE)
+                           '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '22',
+                           '-pix_fmt', 'yuv420p', '-r', str(fps), tmp], stdin=subprocess.PIPE)
     for i in range(n):
-        ff.stdin.write(finish(sc.frame(i / FPS), i).tobytes())
+        ff.stdin.write(finish(sc.frame(i / fps), i).tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
         raise RuntimeError(f'ffmpeg failed for {spec["id"]}')
     os.replace(tmp, path)
+    if getattr(sc, 'clip', None) is not None:
+        note = sc.clip.summary()
+        sc.clip.close()
+        return f'{spec["id"]} · {note}'
     return spec['id']
 
 
@@ -49,9 +58,12 @@ def main(argv=None):
     ap.add_argument('--voice', default=None)
     ap.add_argument('--no-compress', action='store_true')
     ap.add_argument('--no-images', action='store_true', help='yapay zekâ görsellerini kapat, yedek çizimi kullan')
+    ap.add_argument('--no-clips', action='store_true', help='yapay zekâ kliplerini kapat (görsel + kamera hareketi)')
     a = ap.parse_args(argv)
     if a.no_images:
         os.environ['BD_IMAGES'] = '0'
+    if a.no_clips:
+        os.environ['BD_CLIPS'] = '0'
 
     from .voice import dryrun_enabled
     if dryrun_enabled() and not a.stills:
@@ -72,6 +84,9 @@ def main(argv=None):
 
     from .images import ensure_images
     ensure_images(story, work)   # "visual": "image" değilse hiçbir şey yapmaz; hata vermez
+    from .clips import ensure_clips, story_fps, frame_check
+    fps = story_fps(story)       # "video" sahnesi yoksa 30 (eskisi gibi)
+    ensure_clips(story, work, infos, fps)   # "video" sahnesi yoksa hiçbir şey yapmaz; hata vermez
     times = [float(x) for x in a.stills.split(',')] if a.stills else None
     from .scene3d import ensure_3d
     ensure_3d(story, work, infos, times)   # "scene3d" sahnesi yoksa hiçbir şey yapmaz; hata vermez
@@ -90,8 +105,9 @@ def main(argv=None):
     sdir = os.path.join(work, 'scenes')
     shutil.rmtree(sdir, ignore_errors=True)
     os.makedirs(sdir)
-    jobs = [(sp, inf, i + 1, os.path.join(sdir, f'{i:02d}.mp4')) for i, (sp, inf) in enumerate(zip(story['scenes'], infos))]
-    print(f'rendering {len(jobs)} scenes...', flush=True)
+    jobs = [(sp, inf, i + 1, os.path.join(sdir, f'{i:02d}.mp4'), fps)
+            for i, (sp, inf) in enumerate(zip(story['scenes'], infos))]
+    print(f'rendering {len(jobs)} scenes @ {fps} fps...', flush=True)
     with Pool(a.workers) as pool:
         for sid in pool.imap_unordered(_render_scene, jobs):
             print('  done', sid, flush=True)
@@ -110,6 +126,7 @@ def main(argv=None):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vid, '-i', mix, '-map', '0:v', '-map', '1:a',
                     '-c:v', 'libx264', '-preset', 'slow', '-crf', crf, '-pix_fmt', 'yuv420p', '-c:a', 'aac',
                     '-b:a', '192k', '-shortest', '-movflags', '+faststart', a.out], check=True)
+    frame_check(a.out, label=os.path.basename(a.out))   # yalnız rapor; videoyu değiştirmez
     print(f'done -> {a.out}  ({time.time() - t0:.0f}s)')
 
 

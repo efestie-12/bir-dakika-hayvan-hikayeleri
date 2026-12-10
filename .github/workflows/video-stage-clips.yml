@@ -1,0 +1,156 @@
+# Aşamalı video · 2/3 KLİPLER: Claude KULLANMAZ. Telegram YOK. ÜCRETLİDİR.
+# Aşama 1'in görsellerini "assets" dalından geri yükler (FLUX çağrısı YOK), yalnız `scenes` girdisindeki
+# "video" alanlı sahnelerin Seedance 2.0 mini kliplerini üretir (ilk kare = sahnenin FLUX görseli).
+# assets dalına: assets/<slug>/clips/ (mp4 + cost.json / cost-<run>.json maliyet özeti + report.json),
+#                assets/<slug>/sheets/clip_<sahne>.jpg (saniyede 1 kare) ve stills.jpg (klip sahne içinde).
+# Önbellekte (assets dalında) aynı prompt+görsel+çözünürlük+süre klibi varsa API'ye çağrı yapılmaz.
+# Fiyat (model sayfası): 720p ≈ 0,09 USD/sn, 480p ≈ 0,04 USD/sn. dry_run: yalnız plan + tahmini maliyet.
+name: Video aşama 2 - klipler
+
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: 'story.json yolu (stories/<slug>/story.json ya da examples/<slug>/story.json)'
+        type: string
+        default: 'stories/kan-selalesi/story.json'
+      scenes:
+        description: 'Virgülle sahne id listesi (ör. acilis,kesif) ya da all'
+        type: string
+        default: 'all'
+      resolution:
+        description: 'Klip çözünürlüğü'
+        type: choice
+        options: ['720p', '480p']
+        default: '720p'
+      dry_run:
+        description: 'Yalnız plan ve maliyet tahmini (API çağrısı yok)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TR_VOICE_DIR: /home/runner/tts
+      TZ: Europe/Istanbul
+      PYTHONUNBUFFERED: '1'
+      STORY: ${{ inputs.story }}
+      SCENES: ${{ inputs.scenes }}
+      RESOLUTION: ${{ inputs.resolution }}
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Girdileri doğrula
+        run: |
+          if ! [[ "$STORY" =~ ^(examples|stories)/[a-z0-9-]+/story\.json$ ]]; then
+            echo "Geçersiz yol: stories/<slug>/story.json ya da examples/<slug>/story.json olmalı." >&2; exit 1
+          fi
+          test -f "$STORY" || { echo "Bulunamadı: $STORY" >&2; exit 1; }
+          SCENES="$(echo "$SCENES" | tr -d ' ')"
+          if ! [[ "$SCENES" =~ ^(all|[a-z0-9_-]+(,[a-z0-9_-]+)*)$ ]]; then
+            echo "Geçersiz scenes: virgülle ayrılmış sahne id'leri (a-z, 0-9, _ -) ya da all." >&2; exit 1
+          fi
+          if ! [[ "$RESOLUTION" =~ ^(480p|720p)$ ]]; then echo "Geçersiz çözünürlük." >&2; exit 1; fi
+          if ! [[ "$DRY_RUN" =~ ^(true|false)$ ]]; then echo "Geçersiz dry_run." >&2; exit 1; fi
+          SLUG="$(basename "$(dirname "$STORY")")"
+          { echo "SLUG=$SLUG"; echo "SCENES=$SCENES"; } >> "$GITHUB_ENV"
+          echo "Hikâye: $STORY · sahneler: $SCENES · $RESOLUTION · dry_run=$DRY_RUN"
+
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: ffmpeg kur
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - name: Python paketlerini kur
+        run: pip install -r requirements.txt
+
+      - name: Ses modeli önbelleği
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/tts
+          key: voice-v1
+
+      - name: Türkçe Piper seslerini indir (yedek; önbellekte yoksa)
+        run: for v in fahrettin dfki fettah; do bash scripts/fetch_voice.sh "$v" >/dev/null; done
+
+      - name: Görselleri ve önceki klipleri assets dalından geri yükle
+        run: |
+          bash scripts/assets_branch.sh restore "$SLUG" images "work/$SLUG/images"
+          bash scripts/assets_branch.sh restore "$SLUG" clips "work/$SLUG/clips"
+          ls "work/$SLUG/images"/*.jpg >/dev/null 2>&1 || echo "UYARI: geri yüklenen görsel yok (önce aşama 1'i çalıştırın)"
+
+      - name: Klipleri üret (Seedance 2.0 mini)
+        id: gen
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set +e
+          ARGS=(clips "$STORY" --scenes "$SCENES" --resolution "$RESOLUTION")
+          if [ "$DRY_RUN" = "true" ]; then ARGS+=(--dry-run); fi
+          python scripts/video_stages.py "${ARGS[@]}" 2>&1 | tee "$RUNNER_TEMP/clips.log"
+          echo "rc=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Klip kolajları, kare kontrolü ve sahne kareleri
+        if: always() && env.DRY_RUN != 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/sheets" "$RUNNER_TEMP/clipmeta"
+          LAB="work/$SLUG/clips/labels.json"
+          if [ -f "$LAB" ]; then
+            python - "$LAB" > "$RUNNER_TEMP/cliplist.txt" <<'PY'
+          import json, sys
+          for f, lab in json.load(open(sys.argv[1], encoding='utf-8')).items():
+              print(f + '\t' + lab.split(' ', 1)[-1])
+          PY
+            while IFS=$'\t' read -r f sid; do
+              [ -f "work/$SLUG/clips/$f" ] || continue
+              python scripts/make_checksheet.py "work/$SLUG/clips/$f" --out "$RUNNER_TEMP/sheets/clip_${sid}.jpg" || true
+            done < "$RUNNER_TEMP/cliplist.txt"
+            # kaynak kliplerde tekrarlanan kare kontrolü (sağlayıcının kendi kare tekrarı / takılma)
+            cut -f1 "$RUNNER_TEMP/cliplist.txt" | sed "s#^#work/$SLUG/clips/#" | xargs -r \
+              python -m engine.clips check --json "$RUNNER_TEMP/clipmeta/framecheck.json" | tee -a "$RUNNER_TEMP/clips.log" || true
+          fi
+          COST="work/$SLUG/clips/cost.json"   # video_stages.py yazar (report.json --stills ile yeniden yazılır)
+          if [ -f "$COST" ]; then
+            cp "$COST" "$RUNNER_TEMP/clipmeta/cost-${{ github.run_id }}.json"
+            python -c "import json,sys; r=json.load(open(sys.argv[1])); print('MALİYET ÖZETİ: API çağrısı', r['api_calls'], '· istenen klip süresi', r['api_seconds_requested'], 'sn · tahmini', r['estimated_usd_this_run'], 'USD bu çalıştırmada · üretim', r['generation_seconds'], 'sn')" "$COST" | tee -a "$RUNNER_TEMP/clips.log"
+          fi
+          # Klibin sahne içindeki görünümü (altyazı/overlay/kart düzeni): seçili anların kareleri
+          rm -rf "work/$SLUG/stills"
+          BD_CLIPS=cache BD_IMAGE_CACHE_ONLY=1 python -m engine.build "$STORY" --stills 0.3,2.0,4.0 \
+            | grep -E '^(ses:|clips|images)|clips:' || true
+          if [ -d "work/$SLUG/stills" ]; then
+            python scripts/make_checksheet.py "work/$SLUG/stills" --out "$RUNNER_TEMP/sheets/stills.jpg" || true
+          fi
+
+      - name: assets dalına gönder
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/sheets" "$RUNNER_TEMP/clipmeta"
+          cp "$RUNNER_TEMP/clips.log" "$RUNNER_TEMP/clipmeta/clips-${{ github.run_id }}.log" 2>/dev/null || true
+          bash scripts/assets_branch.sh push "$SLUG" "klipler: $SLUG [$SCENES $RESOLUTION] (run ${{ github.run_id }})" \
+            "work/$SLUG/clips:clips" "$RUNNER_TEMP/clipmeta:clips" "$RUNNER_TEMP/sheets:sheets"
+
+      - name: Sonuç
+        run: |
+          echo "assets dalı: assets/$SLUG/clips/ · kolajlar: assets/$SLUG/sheets/clip_*.jpg, stills.jpg"
+          if [ "${{ steps.gen.outputs.rc }}" != "0" ]; then
+            echo "Klip üretimi başarısız ya da eksik (çıkış ${{ steps.gen.outputs.rc }}); log'a bakın." >&2; exit 1
+          fi

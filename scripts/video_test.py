@@ -3,6 +3,11 @@
 
   python scripts/video_test.py [--model bytedance/seedance-2.0-mini] [--prompt "..."] [--duration 5]
                                [--resolution 720p] [--aspect 9:16] [--camera-fixed] [--audio] [--seed N]
+                               [--image work/<slug>/images/<hash>.jpg]
+
+--image: görsel-ilk-kareden klip (image-to-video). Dosya base64 data URI olarak "image" alanına konur (model
+sayfası: "HTTP(S) URL or base64 data URI"); görsel verilince model aspect_ratio'yu yok sayar, çıkış oranı görselin
+oranıdır. Raporda görselin yalnız adı/boyutu/sha1'i yazılır, base64 içeriği yazılmaz.
 
 Çıktı: out/video-test/<model-kısa-adı>.mp4 ve out/video-test/<model-kısa-adı>.json (yanıt yapısı, başlıklar,
 süreler, varsa kullanım/maliyet alanları, doküman fiyatına göre tahmini maliyet). Özet stdout'a da yazılır.
@@ -21,7 +26,7 @@ Güvenlik: token/hesap kimliği hiçbir zaman yazdırılmaz; hata gövdelerinde 
 İmzalı video adreslerinin sorgu kısmı (?...) kayıtlara yazılmaz. Token yalnız Cloudflare API ana makinesine gönderilir.
 Yalnız Python standart kütüphanesi kullanılır.
 """
-import argparse, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
 CF_BASE = 'https://api.cloudflare.com/client/v4'
 DEFAULT_MODEL = 'bytedance/seedance-2.0-mini'
@@ -270,6 +275,7 @@ def main(argv=None):
     ap.add_argument('--camera-fixed', action='store_true', help='kamerayı sabitle (varsayılan hareketli)')
     ap.add_argument('--audio', action='store_true', help='ses üret (varsayılan kapalı)')
     ap.add_argument('--seed', type=int, default=None)
+    ap.add_argument('--image', default=None, help='ilk kare görseli (jpg/png/webp; base64 data URI olarak gönderilir)')
     ap.add_argument('--max-wait', type=int, default=480, help='toplam bekleme üst sınırı, sn (varsayılan 480)')
     ap.add_argument('--poll-every', type=int, default=10)
     ap.add_argument('--out-dir', default=OUT_DIR)
@@ -284,9 +290,24 @@ def main(argv=None):
            'fps': 24, 'camera_fixed': bool(a.camera_fixed), 'generate_audio': bool(a.audio), 'watermark': False}
     if a.seed is not None:
         inp['seed'] = int(a.seed)
+    inp_log = dict(inp)
+    if a.image:
+        mime = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp'}.get(
+            os.path.splitext(a.image)[1].lower())
+        if not os.path.isfile(a.image) or not mime:
+            log(f'HATA: --image okunamadı ya da desteklenmeyen tür (jpg/png/webp): {a.image}')
+            return 1
+        with open(a.image, 'rb') as f:
+            img = f.read()
+        if len(img) > 10 * 1024 * 1024:
+            log(f'HATA: --image çok büyük ({len(img) / 1048576:.1f} MB; en çok 10 MB)')
+            return 1
+        inp['image'] = f'data:{mime};base64,{base64.b64encode(img).decode("ascii")}'
+        inp_log['image'] = {'file': os.path.basename(a.image), 'bytes': len(img), 'mime': mime,
+                            'sha1': hashlib.sha1(img).hexdigest(), 'note': 'base64 data URI (içerik yazılmadı)'}
 
     price = (DOC_PRICE_PER_S.get(a.model) or {}).get(a.resolution)
-    report = {'model': a.model, 'request': {'input': inp},
+    report = {'model': a.model, 'request': {'input': inp_log},
               'doc_price_usd_per_s': price,
               'estimated_cost_usd': round(price * int(a.duration), 4) if price else None,
               'estimated_cost_note': 'model sayfasındaki fiyat tablosundan tahmin (ses/video girdisi yok); '
@@ -304,7 +325,8 @@ def main(argv=None):
     base = (os.environ.get('VIDEO_TEST_BASE') or CF_BASE).rstrip('/')
     url = f'{base}/accounts/{urllib.parse.quote(acct, safe="")}/ai/run'
     log(f'model: {a.model} · {a.duration} sn · {a.resolution} · {a.aspect} · ses {"açık" if a.audio else "kapalı"} '
-        f'· kamera {"sabit" if a.camera_fixed else "hareketli"}')
+        f'· kamera {"sabit" if a.camera_fixed else "hareketli"}'
+        + (f' · ilk kare: {os.path.basename(a.image)} (aspect_ratio yok sayılır)' if a.image else ''))
     log(f'prompt: {prompt}')
     if price:
         log(f'tahmini maliyet (doküman fiyatı): {price} USD/sn × {a.duration} sn ≈ {price * a.duration:.2f} USD')

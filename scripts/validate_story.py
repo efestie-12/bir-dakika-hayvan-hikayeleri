@@ -581,6 +581,59 @@ def check_images(r, story, scenes):
              '"Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir" olmalı.')
 
 
+def check_video(r, story, scenes):
+    """İsteğe bağlı sahne "video" alanı (engine/clips.py, Seedance klibi). Alan yoksa hiçbir şey yapmaz."""
+    idx = [i for i, sc in enumerate(scenes) if sc.get('video') is not None]
+    if not idx:
+        return
+    if story.get('visual') != 'image':
+        r.ne('"video" alanı yalnız "visual": "image" hikâyelerde kullanılır (yapay zekâ klibi = yapay zekâ içeriği).')
+        return
+    style = story.get('image_style') or {}
+    for i in idx:
+        sc, where = scenes[i], f'sahne[{i}].video'
+        v = sc['video']
+        if not isinstance(v, dict):
+            r.ne(f'{where} bir sözlük olmalı: {{"prompt": "...", "duration": 5, "resolution": "720p"}}.')
+            continue
+        pr = v.get('prompt')
+        if not isinstance(pr, str) or len(pr.strip()) < 20:
+            r.ne(f'{where}.prompt boş ya da çok kısa (en az 20 karakter; hareketi tarif edin).')
+            pr = pr if isinstance(pr, str) else ''
+        elif len(pr) > 800:
+            r.ne(f'{where}.prompt çok uzun ({len(pr)} karakter; en fazla 800).')
+        for ph in RE_PLACEHOLDER.findall(pr):
+            if ph not in ('subject', 'setting') or not str(style.get(ph, '')).strip():
+                r.ne(f'{where}.prompt bilinmeyen yer tutucu içeriyor: "{{{ph}}}".')
+        for rx in (IMG_BANNED_FAKE, IMG_BANNED_CONTENT, IMG_BANNED_IDENT):
+            m = rx.search(pr)
+            if m:
+                r.ne(f'{where}.prompt yasak ifade içeriyor: "{m.group(0)}".')
+        if re.search(r'[^\x00-\x7f]', pr):
+            r.w(f'{where}.prompt İngilizce olmalı (ASCII dışı karakter var).')
+        d = v.get('duration')
+        if d is not None and (not isinstance(d, int) or isinstance(d, bool) or not (4 <= d <= 12)):
+            r.ne(f'{where}.duration 4-12 arası tam sayı olmalı (yazılmazsa sahne süresinden hesaplanır).')
+        if v.get('resolution') is not None and v.get('resolution') not in ('480p', '720p'):
+            r.ne(f'{where}.resolution "480p" ya da "720p" olmalı.')
+        for k in ('first_frame', 'camera_fixed'):
+            if k in v and not isinstance(v[k], bool):
+                r.ne(f'{where}.{k} true/false olmalı.')
+        if 'seed' in v and (not isinstance(v['seed'], int) or isinstance(v['seed'], bool)):
+            r.ne(f'{where}.seed tam sayı olmalı.')
+        unknown = set(v) - {'prompt', 'duration', 'resolution', 'first_frame', 'camera_fixed', 'seed'}
+        if unknown:
+            r.w(f'{where}: bilinmeyen alan(lar): {", ".join(sorted(unknown))}.')
+        if v.get('first_frame', True) is not False and not isinstance(sc.get('image'), dict):
+            r.ne(f'{where}: first_frame (varsayılan true) için sahnede "image" alanı olmalı (ilk kare FLUX görseli).')
+        chars = sum(len(str(ln.get('tts', ''))) for ln in sc.get('lines', []))
+        npl = len(sc.get('lines', []))
+        est = chars * SEC_PER_CHAR + npl * LINE_GAP + SCENE_GAP + (FIXED if i == len(scenes) - 1 else 0)
+        if est > 12:
+            r.w(f'sahne[{i}]: tahmini süre ~{est:.0f} sn > 12 sn (Seedance üst sınırı); klip bitince son kare donar. '
+                'Sahneyi bölün.')
+
+
 def _num_list(v, n):
     return isinstance(v, list) and len(v) == n and all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in v)
 
@@ -991,6 +1044,7 @@ def validate(path):
         check_format(r, story, scenes)
         check_images(r, story, scenes)
         check_scene3d(r, story, scenes)
+        check_video(r, story, scenes)
         if 'cover' in story:
             check_cover(r, story)
     except Exception as ex:  # doğrulayıcının kendi hatası günün videosunu durdurmasın

@@ -1,0 +1,126 @@
+# Aşamalı video · 3/3 RENDER: Claude KULLANMAZ.
+# "assets" dalındaki görselleri (aşama 1) ve klipleri (aşama 2) önbellek olarak geri yükler ve tam render yapar.
+# Bu iş akışına Cloudflare anahtarı VERİLMEZ: eksik görsel/klip ÜRETİLMEZ (BD_IMAGE_CACHE_ONLY=1, BD_CLIPS=cache);
+# eksik olan sahne log'da uyarılır ve görsel/çizim + kamera hareketiyle çizilir.
+# Çıktılar: assets/<slug>/sheets/render*.jpg (saniyede 1 kare), assets/<slug>/render/<slug>.mp4 + build.log,
+# video Telegram'a (deliver_telegram.py). Log'da "kare kontrolü" ve sahne başına "klip ... ara tekrar" satırları
+# tekrarlanan kare / fps takılması denetimidir.
+name: Video aşama 3 - render
+
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: 'story.json yolu (stories/<slug>/story.json ya da examples/<slug>/story.json)'
+        type: string
+        default: 'stories/kan-selalesi/story.json'
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TR_VOICE_DIR: /home/runner/tts
+      TZ: Europe/Istanbul
+      PYTHONUNBUFFERED: '1'
+      STORY: ${{ inputs.story }}
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Girdiyi doğrula
+        run: |
+          if ! [[ "$STORY" =~ ^(examples|stories)/[a-z0-9-]+/story\.json$ ]]; then
+            echo "Geçersiz yol: stories/<slug>/story.json ya da examples/<slug>/story.json olmalı." >&2; exit 1
+          fi
+          test -f "$STORY" || { echo "Bulunamadı: $STORY" >&2; exit 1; }
+          SLUG="$(basename "$(dirname "$STORY")")"
+          echo "SLUG=$SLUG" >> "$GITHUB_ENV"
+          echo "Hikâye: $STORY (slug: $SLUG)"
+
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: ffmpeg kur
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+
+      - name: Python paketlerini kur
+        run: pip install -r requirements.txt
+
+      - name: Ses modeli önbelleği
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/tts
+          key: voice-v1
+
+      - name: Türkçe Piper seslerini indir (yedek; önbellekte yoksa)
+        run: for v in fahrettin dfki fettah; do bash scripts/fetch_voice.sh "$v" >/dev/null; done
+
+      - name: Görselleri ve klipleri assets dalından geri yükle
+        run: |
+          bash scripts/assets_branch.sh restore "$SLUG" images "work/$SLUG/images"
+          bash scripts/assets_branch.sh restore "$SLUG" clips "work/$SLUG/clips"
+
+      - name: Videoyu üret (tam render, yalnız önbellek)
+        env:
+          BD_IMAGES: '1'
+          BD_IMAGE_CACHE_ONLY: '1'   # eksik görsel üretilmez (anahtar da verilmiyor)
+          BD_CLIPS: 'cache'          # eksik klip üretilmez, yalnız uyarılır
+        run: |
+          set -o pipefail
+          START=$(date +%s)
+          python -m engine.build "$STORY" --out "out/$SLUG.mp4" --workers 3 | tee "$RUNNER_TEMP/build.log"
+          echo "---- özet ----"
+          grep -E '^ses:|^ *images:|^ *clips|kare kontrolü|^rendering|done ' "$RUNNER_TEMP/build.log" || true
+          echo "build toplam: $(( $(date +%s) - START )) sn"
+          ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate:format=duration -of compact "out/$SLUG.mp4"
+
+      - name: Kontrol kolajı (saniyede 1 kare)
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/sheets" "$RUNNER_TEMP/render"
+          if [ -f "out/$SLUG.mp4" ]; then
+            python scripts/make_checksheet.py "out/$SLUG.mp4" --out "$RUNNER_TEMP/sheets/render.jpg" --max-rows 4
+            cp "out/$SLUG.mp4" "$RUNNER_TEMP/render/"
+          fi
+          cp "$RUNNER_TEMP/build.log" "$RUNNER_TEMP/render/build.log" 2>/dev/null || true
+          cp "work/$SLUG/clips/report.json" "$RUNNER_TEMP/render/clips-report.json" 2>/dev/null || true
+
+      - name: assets dalına gönder
+        if: always()
+        run: |
+          bash scripts/assets_branch.sh push "$SLUG" "render: $SLUG (run ${{ github.run_id }})" \
+            "$RUNNER_TEMP/sheets:sheets" "$RUNNER_TEMP/render:render"
+
+      - name: Telegram'a gönder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Telegram secret'ları tanımlı değil; gönderim atlandı (video assets dalında)."
+            exit 0
+          fi
+          USED=$(grep '^ses:' "$RUNNER_TEMP/build.log" | tail -1)
+          IMG=$(grep -E '^images:' "$RUNNER_TEMP/build.log" | tail -1)
+          CLP=$(grep -E '^clips:' "$RUNNER_TEMP/build.log" | tail -1 | cut -d'·' -f1)
+          NOTE="🎬 Aşamalı render · $USED"
+          if [ -n "$IMG" ]; then NOTE="$NOTE · 🖼 $IMG"; fi
+          if [ -n "$CLP" ]; then NOTE="$NOTE · 🎞 $CLP"; fi
+          REP="work/$SLUG/images/report.json"
+          if [ -f "$REP" ] && python -c "import json,sys; sys.exit(0 if json.load(open(sys.argv[1])).get('used', 0) > 0 else 1)" "$REP"; then
+            NOTE="$NOTE · Yapay zekâ görselleri/klipleri var: Studio'da \"Değiştirilmiş içerik: Evet\" işaretle"
+          fi
+          python scripts/deliver_telegram.py "$STORY" "out/$SLUG.mp4" --note "$NOTE"
