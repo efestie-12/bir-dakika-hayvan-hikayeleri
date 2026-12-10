@@ -1,0 +1,10 @@
+{
+ "http": 200,
+ "seconds": 162.4,
+ "errors": [],
+ "image_format": "plain",
+ "chain_from": "k01_ascent_lift_off_r1",
+ "image_from": null,
+ "state": "Completed",
+ "downloaded_bytes": 14902629
+}

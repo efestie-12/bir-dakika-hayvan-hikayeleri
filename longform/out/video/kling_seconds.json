@@ -1,7 +1,7 @@
 {
  "cap_s": 140,
- "used_s": 64,
- "est_usd": 7.17,
+ "used_s": 74,
+ "est_usd": 8.29,
  "image_format": "plain",
  "attempts": [
   {
@@ -71,6 +71,16 @@
    "at": "2026-12-10T12:04:09Z",
    "http": 200,
    "seconds_wall": 155.7,
+   "errors": [],
+   "ok": true
+  },
+  {
+   "name": "k02_ascent_clouds",
+   "seconds": 10,
+   "image_format": "plain",
+   "at": "2026-12-10T12:08:32Z",
+   "http": 200,
+   "seconds_wall": 162.4,
    "errors": [],
    "ok": true
   }
