@@ -356,5 +356,14 @@
   "height": 1024,
   "prompt": "A classic cone-shaped space capsule in three-quarter view, polished chrome and gold hull with a scorched heat shield at its base, the right half shown as an engineering cutaway revealing the cockpit structure, gears, wires and a glowing warm orange interior. A thin blue arc of the Earth glows behind it.",
   "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v4_glove2",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Exactly one empty astronaut spacesuit glove and nothing else, no human skin, no other hand, no arm: a mechanical gauntlet with articulated chrome and gold finger joints and a short metal wrist ring, the back of the glove shown as an engineering cutaway with small gears, wires and glowing orange circuitry. The glove is seen from the side, its five fingers gently curled upward, cradling a small glowing blue Earth globe resting in the palm.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
  }
 ]
