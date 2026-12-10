@@ -34,17 +34,17 @@
   "image_from": "gen/se_platform_wide_r1.png"
  },
  {
-  "name": "k01_ascent_lift_off",
+  "name": "k01_ascent_lift_off_r1",
   "model": "klingai/kling-v3",
   "go": true,
   "input": {
-   "prompt": "Photorealistic documentary aerial footage, natural light, realistic scale, real-world engineering, subtle film grain. Stage one of a single continuous ascent, starting exactly from the first frame. a boxy white-and-grey industrial climber vehicle the size of a shipping container, clamped to the ribbon by pairs of dark roller wheels on both faces, with a flat dark receiver panel underneath and two small amber marker lights, no text or markings leaves the loading bay of a colossal floating anchor station the size of a small city, over a kilometre wide, built like a real offshore megastructure: a hexagonal floating island of weathered grey steel and concrete with three stepped deck levels, tall harbour cranes, two helipads, rows of dark solar panels, low white service buildings, painted yellow safety lines without any readable text, and warm white navigation lights along its edges; at its exact centre rises a massive smooth tower of pale grey reinforced concrete, about three hundred metres tall, round like a giant tapering chimney with a wide flared base and no lattice and no derrick, that holds the tether anchor, with a climber loading bay at its base; a large cargo ship, tugboats and rows of trucks and containers on the deck look tiny next to it; calm open equatorial ocean in every direction, no land in sight, and climbs steadily up a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, which rises from the top of the tower. The camera rises together with the climber at a constant distance of about one hundred and fifty metres, level with it and looking slightly downward, so the climber and the ribbon stay centred in the frame and the horizon stays in the upper third of the frame. The climber keeps the same size and shape for the whole shot; only the scenery changes, slowly and gradually. The colossal platform and the tiny ships sink slowly away below; the ocean horizon stays straight and level. By the end the climber is about one kilometre up, the whole station is small far below, and the first white cumulus clouds are at the same height around the climber. Pale blue sky above, no clouds above the climber yet. Clear late-morning tropical light, the sun high and to the left, soft natural shadows. One continuous unbroken shot, no cuts, no scene changes, no transitions.",
+   "prompt": "Photorealistic documentary aerial footage, natural light, realistic scale, real-world engineering, subtle film grain. Stage one of a single continuous ascent. a colossal floating anchor station the size of a small city, over a kilometre wide, built like a real offshore megastructure: a hexagonal floating island of weathered grey steel and concrete with three stepped deck levels, tall harbour cranes, two helipads, rows of dark solar panels, low white service buildings, painted yellow safety lines without any readable text, and warm white navigation lights along its edges; at its exact centre rises a massive smooth tower of pale grey reinforced concrete, about three hundred metres tall, round like a giant tapering chimney with a wide flared base and no lattice and no derrick, that holds the tether anchor, with a climber loading bay at its base; a large cargo ship, tugboats and rows of trucks and containers on the deck look tiny next to it; calm open equatorial ocean in every direction, no land in sight. a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, continues straight up from the very top of the concrete tower into the open sky; the tower is only the anchor, the ribbon is what the climber rides. a boxy white-and-grey industrial climber vehicle the size of a shipping container, clamped to the ribbon by pairs of dark roller wheels on both faces, with a flat dark receiver panel underneath and two small amber marker lights, no text or markings climbs quickly up the side of the tower, passes the tower top and keeps climbing the ribbon above it. The camera rises together with the climber, so the whole platform, the tower top and the tiny ships sink steadily away below and get smaller; the ocean horizon stays straight and level. By the end the climber is high above the tower top on the ribbon, about one kilometre up, the station small far below, and the first white cumulus clouds are at the same height around the climber. Pale blue sky above, no clouds above the climber yet. Clear late-morning tropical light, the sun high and to the left, soft natural shadows. One continuous unbroken shot, no cuts, no scene changes, no transitions.",
    "negative_prompt": "cut, jump cut, scene change, transition, fade, teleport, sudden change of altitude, time-lapse jump, clouds above the Earth, clouds in space, second Earth, duplicate planet, two horizons, upside-down horizon, flipping camera, morphing vehicle, changing vehicle shape, multiple climbers, broken ribbon, multiple ribbons, laser beam, glowing beam, neon, glowing dome, sci-fi city, floating structures, fantasy, video game render, cartoon, oil rig, drilling derrick, flare stack, text, letters, numbers, logo, watermark, flag, emblem, people's faces",
    "duration": 10,
    "aspect_ratio": "16:9",
    "sound": "off"
   },
-  "chain_from": "k00_platform_establish_r1"
+  "image_from": "gen/se_platform_wide_r1.png"
  },
  {
   "name": "k02_ascent_clouds",
@@ -57,7 +57,7 @@
    "aspect_ratio": "16:9",
    "sound": "off"
   },
-  "chain_from": "k01_ascent_lift_off"
+  "chain_from": "k01_ascent_lift_off_r1"
  },
  {
   "name": "k03_ascent_stratosphere",
@@ -101,7 +101,7 @@
  {
   "name": "k06_climber_closeup_r1",
   "model": "klingai/kling-v3",
-  "go": true,
+  "go": false,
   "input": {
    "prompt": "Photorealistic documentary aerial footage, natural light, realistic scale, real-world engineering, subtle film grain. Close tracking shot of a boxy white-and-grey industrial climber vehicle the size of a shipping container, clamped to the ribbon by pairs of dark roller wheels on both faces, with a flat dark receiver panel underneath and two small amber marker lights, no text or markings, climbing a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical; the roller wheels turn steadily and the climber rises smoothly. Far below lies a bright white sea of clouds; the sky above is deep blue, darker towards the top of the frame. The camera moves upward with the climber at a constant distance of about ten metres, drifting very slowly sideways. Sun high to the left. One continuous unbroken shot, no cuts, no scene changes, no transitions.",
    "negative_prompt": "cut, jump cut, scene change, transition, fade, teleport, sudden change of altitude, time-lapse jump, clouds above the Earth, clouds in space, second Earth, duplicate planet, two horizons, upside-down horizon, flipping camera, morphing vehicle, changing vehicle shape, multiple climbers, broken ribbon, multiple ribbons, laser beam, glowing beam, neon, glowing dome, sci-fi city, floating structures, fantasy, video game render, cartoon, oil rig, drilling derrick, flare stack, text, letters, numbers, logo, watermark, flag, emblem, people's faces",
