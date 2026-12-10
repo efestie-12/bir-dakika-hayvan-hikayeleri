@@ -21,7 +21,7 @@
   }
  },
  {
-  "name": "k00_platform_establish",
+  "name": "k00_platform_establish_r1",
   "model": "klingai/kling-v3",
   "go": true,
   "input": {
@@ -44,7 +44,7 @@
    "aspect_ratio": "16:9",
    "sound": "off"
   },
-  "chain_from": "k00_platform_establish"
+  "chain_from": "k00_platform_establish_r1"
  },
  {
   "name": "k02_ascent_clouds",
@@ -99,9 +99,9 @@
   "chain_from": "k04_ascent_edge_of_space"
  },
  {
-  "name": "k06_climber_closeup",
+  "name": "k06_climber_closeup_r1",
   "model": "klingai/kling-v3",
-  "go": true,
+  "go": false,
   "input": {
    "prompt": "Photorealistic documentary aerial footage, natural light, realistic scale, real-world engineering, subtle film grain. Close tracking shot of a boxy white-and-grey industrial climber vehicle the size of a shipping container, clamped to the ribbon by pairs of dark roller wheels on both faces, with a flat dark receiver panel underneath and two small amber marker lights, no text or markings, climbing a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical; the roller wheels turn steadily and the climber rises smoothly. Far below lies a bright white sea of clouds; the sky above is deep blue, darker towards the top of the frame. The camera moves upward with the climber at a constant distance of about ten metres, drifting very slowly sideways. Sun high to the left. One continuous unbroken shot, no cuts, no scene changes, no transitions.",
    "negative_prompt": "cut, jump cut, scene change, transition, fade, teleport, sudden change of altitude, time-lapse jump, clouds above the Earth, clouds in space, second Earth, duplicate planet, two horizons, upside-down horizon, flipping camera, morphing vehicle, changing vehicle shape, multiple climbers, broken ribbon, multiple ribbons, laser beam, glowing beam, neon, glowing dome, sci-fi city, floating structures, fantasy, video game render, cartoon, oil rig, drilling derrick, flare stack, text, letters, numbers, logo, watermark, flag, emblem, people's faces",
@@ -127,7 +127,7 @@
  {
   "name": "k08_debris",
   "model": "klingai/kling-v3",
-  "go": true,
+  "go": false,
   "input": {
    "prompt": "Photorealistic documentary space footage, hard natural sunlight from the left, realistic scale, real-world engineering, subtle film grain. Low Earth orbit: a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, runs vertically through the centre of the frame, with the Earth's curved, cloud-covered surface below and black space above. Small irregular metal fragments and a tumbling broken piece of a solar panel drift slowly past the ribbon at a safe distance, catching the sunlight; nothing touches the ribbon. The camera holds still with a very slow push in. One continuous unbroken shot, no cuts, no scene changes, no transitions.",
    "negative_prompt": "cut, jump cut, scene change, transition, fade, teleport, sudden change of altitude, time-lapse jump, clouds above the Earth, clouds in space, second Earth, duplicate planet, two horizons, upside-down horizon, flipping camera, morphing vehicle, changing vehicle shape, multiple climbers, broken ribbon, multiple ribbons, laser beam, glowing beam, neon, glowing dome, sci-fi city, floating structures, fantasy, video game render, cartoon, oil rig, drilling derrick, flare stack, text, letters, numbers, logo, watermark, flag, emblem, people's faces",

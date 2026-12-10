@@ -2,7 +2,7 @@
  "cap_s": 140,
  "used_s": 26,
  "est_usd": 2.91,
- "image_format": "datauri",
+ "image_format": "plain",
  "attempts": [
   {
    "name": "k00_platform_establish",
@@ -34,5 +34,6 @@
    "errors": [],
    "ok": true
   }
- ]
+ ],
+ "note": "data URI was accepted (HTTP 200) but evidently ignored: k00/k06/k08 frame 0 did not match the start still (text-to-video). Cloudflare schema: image_input = base64 reference image -> plain base64 from now on."
 }

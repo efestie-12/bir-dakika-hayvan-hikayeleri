@@ -133,7 +133,7 @@ def main():
         if start_img:
             raw = b64(start_img)
             known = led.get('image_format')
-            formats = ([known] if known else ['datauri', 'plain'])
+            formats = ([known] if known else ['plain'])
         for fmt in formats:
             if is_kling and led['used_s'] + dur > cap:
                 log(f'{name}: REFUSED - budget cap ({led["used_s"]} + {dur} > {cap} s)'); return
