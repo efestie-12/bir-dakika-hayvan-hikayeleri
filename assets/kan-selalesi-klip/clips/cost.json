@@ -1,0 +1,54 @@
+{
+ "model": "bytedance/seedance-2.0-mini",
+ "api_calls": 1,
+ "api_seconds_requested": 6,
+ "generated": 1,
+ "estimated_usd_this_run": 0.54,
+ "estimated_usd_all_clips": 1.89,
+ "generation_seconds": 103.8,
+ "price_note": "model sayfası fiyatı (480p 0,04 / 720p 0,09 USD/sn); başarısız istek de ücretlenmiş olabilir",
+ "scenes_requested": [
+  "acilis"
+ ],
+ "clips": [
+  {
+   "scene": 0,
+   "id": "acilis",
+   "status": "üretildi",
+   "used_file": "e15ab5da9e814f10-720p-6s.mp4",
+   "dur": 6,
+   "res": "720p",
+   "est_usd": 0.54,
+   "api_call": true,
+   "seconds": 103.8,
+   "scene_dur": 5.39,
+   "warn": null
+  },
+  {
+   "scene": 2,
+   "id": "ipucu",
+   "status": "seçilmedi",
+   "used_file": null,
+   "dur": 5,
+   "res": "720p",
+   "est_usd": 0.45,
+   "api_call": false,
+   "seconds": null,
+   "scene_dur": 4.84,
+   "warn": null
+  },
+  {
+   "scene": 4,
+   "id": "cozum",
+   "status": "seçilmedi",
+   "used_file": null,
+   "dur": 10,
+   "res": "720p",
+   "est_usd": 0.9,
+   "api_call": false,
+   "seconds": null,
+   "scene_dur": 9.67,
+   "warn": null
+  }
+ ]
+}
