@@ -1,0 +1,12 @@
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +0%; 12 istek, 0 onbellek)
+  total 30.8s
+images: 5/5 (cloudflare 5)
+  clips: sahne[2] ipucu: 5 sn · 720p · ilk kare görsel · tahmini 0.45 USD -> üretiliyor
+clips: 3/3 sahnede klip · API çağrısı 1 · tahmini 0.45 USD bu çalıştırmada (tüm klipler ≈ 1.89 USD) · 24 fps
+  sahne 00 acilis: önbellek · e15ab5da9e814f10-720p-6s.mp4 · 6 sn 720p · ≈ 0.54 USD
+  sahne 02 ipucu: üretildi · fe6823168e9243f7-720p-5s.mp4 · 5 sn 720p · ≈ 0.45 USD · 110.1 sn
+  sahne 04 cozum: önbellek · 1c63bc1bda4ec8cb-720p-10s.mp4 · 10 sn 720p · ≈ 0.9 USD
+kare kontrolü (e15ab5da9e814f10-720p-6s.mp4): 145 kare @ 24.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 16 · en uzun durağan 1 kare (~0.0 sn) · tek kare tekrarı 16
+kare kontrolü (fe6823168e9243f7-720p-5s.mp4): 121 kare @ 24.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 16 · en uzun durağan 4 kare (~0.2 sn) · tek kare tekrarı 3
+kare kontrolü (1c63bc1bda4ec8cb-720p-10s.mp4): 241 kare @ 24.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 57 · en uzun durağan 3 kare (~0.1 sn) · tek kare tekrarı 21
+MALİYET ÖZETİ: API çağrısı 1 · istenen klip süresi 5 sn · tahmini 0.45 USD bu çalıştırmada · üretim 110.1 sn

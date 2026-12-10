@@ -1,15 +1,14 @@
 {
  "model": "bytedance/seedance-2.0-mini",
- "api_calls": 2,
- "api_seconds_requested": 15,
- "generated": 2,
- "estimated_usd_this_run": 1.35,
+ "api_calls": 1,
+ "api_seconds_requested": 5,
+ "generated": 1,
+ "estimated_usd_this_run": 0.45,
  "estimated_usd_all_clips": 1.89,
- "generation_seconds": 265.0,
+ "generation_seconds": 110.1,
  "price_note": "model sayfası fiyatı (480p 0,04 / 720p 0,09 USD/sn); başarısız istek de ücretlenmiş olabilir",
  "scenes_requested": [
-  "ipucu",
-  "cozum"
+  "ipucu"
  ],
  "clips": [
   {
@@ -22,32 +21,32 @@
    "est_usd": 0.54,
    "api_call": false,
    "seconds": null,
-   "scene_dur": 5.4,
+   "scene_dur": 5.39,
    "warn": null
   },
   {
    "scene": 2,
    "id": "ipucu",
    "status": "üretildi",
-   "used_file": "8058867338a3c9b5-720p-5s.mp4",
+   "used_file": "fe6823168e9243f7-720p-5s.mp4",
    "dur": 5,
    "res": "720p",
    "est_usd": 0.45,
    "api_call": true,
-   "seconds": 145.6,
+   "seconds": 110.1,
    "scene_dur": 4.84,
    "warn": null
   },
   {
    "scene": 4,
    "id": "cozum",
-   "status": "üretildi",
+   "status": "önbellek",
    "used_file": "1c63bc1bda4ec8cb-720p-10s.mp4",
    "dur": 10,
    "res": "720p",
    "est_usd": 0.9,
-   "api_call": true,
-   "seconds": 119.4,
+   "api_call": false,
+   "seconds": null,
    "scene_dur": 9.67,
    "warn": null
   }
