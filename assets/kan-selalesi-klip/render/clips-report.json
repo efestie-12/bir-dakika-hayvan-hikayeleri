@@ -14,7 +14,7 @@
   {
    "scene": 0,
    "id": "acilis",
-   "scene_dur": 5.39,
+   "scene_dur": 5.4,
    "dur": 6,
    "res": "720p",
    "first_frame": true,
@@ -43,21 +43,21 @@
   {
    "scene": 2,
    "id": "ipucu",
-   "scene_dur": 4.84,
+   "scene_dur": 4.68,
    "dur": 5,
    "res": "720p",
    "first_frame": true,
-   "image_sha": "1a1d4e32724cb489c5543a9b2ddec4ef9dec739f",
-   "prompt": "thin trickle of perfectly clear water seeping from a crack at the base of blue glacier ice, flowing slowly over the frozen ground and turning orange-red a short distance downstream, static camera, macro, realistic Natural smooth motion, realistic, steady. No text, no letters, no captions, no watermark, no logo.",
-   "key": "8058867338a3c9b5",
-   "file": "8058867338a3c9b5-720p-5s.mp4",
+   "image_sha": "82639d9163012ce177bb76e1fb83ca0239918103",
+   "prompt": "a thin trickle of clear colorless water flows slowly out of the crack in the ice and across the frozen ground, turning orange-red only farther from the crack, static camera, macro, realistic Natural smooth motion, realistic, steady. No text, no letters, no captions, no watermark, no logo.",
+   "key": "fe6823168e9243f7",
+   "file": "fe6823168e9243f7-720p-5s.mp4",
    "est_usd": 0.45,
    "warn": null,
    "camera_fixed": true,
    "seed": null,
    "status": "önbellek",
    "cached": true,
-   "used_file": "8058867338a3c9b5-720p-5s.mp4",
+   "used_file": "fe6823168e9243f7-720p-5s.mp4",
    "api_call": false,
    "clip_dur": 5,
    "probe": {
@@ -67,7 +67,7 @@
     "dur": 5.041667,
     "frames": 121
    },
-   "render_file": "8058867338a3c9b5-720p-5s.mp4"
+   "render_file": "fe6823168e9243f7-720p-5s.mp4"
   },
   {
    "scene": 4,
