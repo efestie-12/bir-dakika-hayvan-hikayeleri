@@ -1,16 +1,18 @@
 {
- "http": 402,
- "seconds": 3.7,
- "success": false,
- "errors": [
-  "Insufficient unified billing credits. Please add additional credits on the AI Gateway Cloudflare dashboard to continue using provider models."
+ "http": 200,
+ "seconds": 212.5,
+ "success": true,
+ "errors": [],
+ "state": "Completed",
+ "result_keys": [
+  "result",
+  "state"
  ],
- "state": null,
- "result_keys": [],
  "top_keys": [
   "errors",
   "messages",
   "result",
   "success"
- ]
+ ],
+ "downloaded_bytes": 19860748
 }
