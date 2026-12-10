@@ -1,0 +1,5 @@
+[
+  {"name": "space_elevator_test_10s", "model": "black-forest-labs/flux-3-video",
+   "input": {"mode": "t2v", "resolution": "fhd", "duration": 10, "generate_audio": false,
+     "prompt": "Cinematic wide shot at golden hour: an ocean platform on the equator anchors a thin, glowing ribbon cable that rises straight up through layers of clouds into the dark blue of space. A small boxy climber pod with blinking lights slides smoothly upward along the ribbon. The camera starts low over the calm ocean and slowly tilts up, following the climber as it rises past the clouds, revealing the curvature of the Earth and the ribbon vanishing into the stars. Realistic, photographic, no text, no logos."}}
+]
