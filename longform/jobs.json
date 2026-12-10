@@ -1,6 +1,6 @@
 {
- "_doc": "Edit and push to longform/flux-test; .github/workflows/longform-images.yml runs ci_images.py. Done items are skipped; failed generations are never retried automatically (use a new name). neuron_cap is a hard cap on the estimate in out/neurons.json.",
- "neuron_cap": 58000,
+ "_doc": "Edit and push to longform/flux-test; .github/workflows/longform-images.yml runs ci_images.py. Done items are skipped; failed generations are never retried automatically (use a new name). neuron_cap is a hard cap on the estimate in out/neurons.json. | Episode 2 (space elevator): new stills have go=false until approved; neuron_cap = 67334 (= 7334 used before + 60,000 for episode 2).",
+ "neuron_cap": 67334,
  "commons_search": [
   {
    "key": "c707",
@@ -187,6 +187,18 @@
    "q": "Boeing 787-9 in flight",
    "n": 16,
    "min_w": 1600
+  },
+  {
+   "key": "se_lightning_iss",
+   "q": "thunderstorm lightning seen from International Space Station night",
+   "n": 12,
+   "min_w": 1600
+  },
+  {
+   "key": "se_debris_photo",
+   "q": "orbital debris impact crater space shuttle window NASA",
+   "n": 12,
+   "min_w": 1000
   }
  ],
  "photos": [
@@ -257,6 +269,22 @@
   {
    "name": "p_787_chase",
    "title": "File:Boeing 787-8 maiden flight chase view.jpg"
+  },
+  {
+   "name": "nasa_blue_marble",
+   "title": "File:The_Earth_seen_from_Apollo_17.jpg"
+  },
+  {
+   "name": "nasa_iss_sts132",
+   "title": "File:International_Space_Station_after_undocking_of_STS-132.jpg"
+  },
+  {
+   "name": "nasa_thin_atmosphere",
+   "title": "File:Thin_Line_of_Earth's_Atmosphere_and_the_Setting_Sun.jpg"
+  },
+  {
+   "name": "nasa_top_atmosphere",
+   "title": "File:Top_of_Atmosphere.jpg"
   }
  ],
  "gen": [
@@ -359,6 +387,169 @@
    "model": "flux-1-schnell",
    "steps": 8,
    "prompt": "Sunrise over a vast flat desert dry lake bed with a long empty runway, distant mountains, a faint contrail high in the pale sky, wide landscape, no aircraft on the ground"
+  },
+  {
+   "name": "se_platform_wide",
+   "model": "flux-2-klein-9b",
+   "prompt": "High wide aerial photograph from several kilometres away and about six hundred metres up: a colossal floating anchor station the size of a small city, over a kilometre wide, built like a real offshore megastructure: a hexagonal floating island of weathered grey steel and concrete with three stepped deck levels, tall harbour cranes, two helipads, rows of dark solar panels, low white service buildings, painted yellow safety lines without any readable text, and warm white navigation lights along its edges; at its exact centre rises a massive tapering tower of grey concrete and steel lattice, about three hundred metres tall, that holds the tether anchor, with a climber loading bay at its base; small support ships and tugboats beside the platform look tiny next to it; calm open equatorial ocean in every direction, no land in sight. a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, rises from the top of the central tower straight up into the clear sky and out of the top of the frame. The whole platform is visible in the centre of the frame. Clear late-morning tropical light, the sun high and to the left, soft natural shadows. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_climber_close",
+   "model": "flux-2-klein-9b",
+   "prompt": "Close view from ten metres away of a boxy white-and-grey industrial climber vehicle the size of a shipping container, clamped to the ribbon by pairs of dark roller wheels on both faces, with a flat dark receiver panel underneath and two small amber marker lights, no text or markings, climbing a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, high above a bright white sea of clouds at about twenty kilometres altitude; the sky above is deep blue, darker towards the top of the frame. Sun high to the left. The climber is centred in the upper half of the frame. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_geo_station",
+   "model": "flux-2-klein-9b",
+   "prompt": "A compact grey industrial space station clamped around a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, with white radiator panels and docking ports and no text, high above the Earth at geostationary orbit; far below, the whole Earth is a small blue-and-white globe; the ribbon runs from the station straight down towards the distant Earth and straight up towards the stars. Black space, steady stars, hard sunlight from the left. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_debris",
+   "model": "flux-2-klein-9b",
+   "prompt": "Low Earth orbit: a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, runs vertically through the centre of the frame, with the Earth's curved, cloud-covered surface below and black space above; a few small irregular metal fragments and a broken piece of a solar panel float near the ribbon, catching the sunlight. Hard sunlight from the left. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_platform_storm",
+   "model": "flux-2-klein-9b",
+   "prompt": "Seen from the deck rail of a support ship at dusk, two kilometres away: a colossal floating anchor station the size of a small city, over a kilometre wide, built like a real offshore megastructure: a hexagonal floating island of weathered grey steel and concrete with three stepped deck levels, tall harbour cranes, two helipads, rows of dark solar panels, low white service buildings, painted yellow safety lines without any readable text, and warm white navigation lights along its edges; at its exact centre rises a massive tapering tower of grey concrete and steel lattice, about three hundred metres tall, that holds the tether anchor, with a climber loading bay at its base; small support ships and tugboats beside the platform look tiny next to it; calm open equatorial ocean in every direction, no land in sight. a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, rises from the top of the central tower straight up into low dark storm clouds. A thunderstorm with a lightning bolt sits on the horizon far behind the platform, grey rain squalls over a choppy sea. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_platform_low",
+   "model": "flux-2-klein-9b",
+   "prompt": "Photograph from a small boat at sea level, one kilometre away: a colossal floating anchor station the size of a small city, over a kilometre wide, built like a real offshore megastructure: a hexagonal floating island of weathered grey steel and concrete with three stepped deck levels, tall harbour cranes, two helipads, rows of dark solar panels, low white service buildings, painted yellow safety lines without any readable text, and warm white navigation lights along its edges; at its exact centre rises a massive tapering tower of grey concrete and steel lattice, about three hundred metres tall, that holds the tether anchor, with a climber loading bay at its base; small support ships and tugboats beside the platform look tiny next to it; calm open equatorial ocean in every direction, no land in sight. a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, rises from the top of the central tower straight up into the blue sky and out of the top of the frame. Clear late-morning tropical light, the sun high and to the left, soft natural shadows. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_platform_sunset",
+   "model": "flux-2-klein-9b",
+   "prompt": "Wide aerial photograph at sunset from four kilometres away: a colossal floating anchor station the size of a small city, over a kilometre wide, built like a real offshore megastructure: a hexagonal floating island of weathered grey steel and concrete with three stepped deck levels, tall harbour cranes, two helipads, rows of dark solar panels, low white service buildings, painted yellow safety lines without any readable text, and warm white navigation lights along its edges; at its exact centre rises a massive tapering tower of grey concrete and steel lattice, about three hundred metres tall, that holds the tether anchor, with a climber loading bay at its base; small support ships and tugboats beside the platform look tiny next to it; calm open equatorial ocean in every direction, no land in sight. a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, rises from the top of the central tower straight up into the orange evening sky and out of the top of the frame. Low golden sun behind the camera on the left, long soft shadows, calm sea. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_tower_1895",
+   "model": "flux-2-klein-9b",
+   "prompt": "An imagined nineteenth-century vision painted as a realistic oil painting: an impossibly tall tapering tower of riveted iron lattice rising from a flat grassy steppe straight up through the clouds until it vanishes, horse-drawn carts tiny at its base, overcast sky. No people's faces. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_cable_from_orbit",
+   "model": "flux-2-klein-9b",
+   "prompt": "Space view: a boxy grey satellite high above the Earth slowly unreels two thin dark cables, one straight down towards the distant blue planet and one straight up towards the stars, black space, hard sunlight from the left, the curved Earth filling the bottom of the frame. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_drafting_table",
+   "model": "flux-1-schnell",
+   "prompt": "Close-up of a 1970s engineer's drafting table seen from above: pencils, a slide rule, compasses and sheets with hand-drawn circles and curves, warm desk lamp light, only hands visible. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false
+  },
+  {
+   "name": "se_tropical_peak",
+   "model": "flux-1-schnell",
+   "prompt": "A steep tropical mountain summit rising above a sea of clouds at dawn, lush green forest on its slopes, warm sunrise light. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false
+  },
+  {
+   "name": "se_counterweight",
+   "model": "flux-2-klein-9b",
+   "prompt": "Deep space view: a massive block-shaped counterweight made of grey rock and steel truss at the very top end of a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, which hangs straight down from it towards the distant small Earth; black space, steady stars, hard sunlight from the left. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_steel_spool",
+   "model": "flux-2-klein-9b",
+   "prompt": "Close photograph of a giant industrial spool of shiny steel wire rope in a factory hall, coils of braided steel cable, cool daylight from high windows. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_fibres",
+   "model": "flux-2-klein-9b",
+   "prompt": "Macro photograph of bundles of golden-yellow aramid fibre and dark gold synthetic fibre yarn wound on industrial bobbins, fine individual filaments visible, soft studio light, shallow depth of field. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_cnt_lab",
+   "model": "flux-2-klein-9b",
+   "prompt": "Gloved hands only close-up in a materials science laboratory holding tweezers with a thin black carbon nanotube thread drawn from a small spool, clean white bench, microscope out of focus behind, cool lab light. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_cabin_window",
+   "model": "flux-2-klein-9b",
+   "prompt": "View through the large square window of a climber cabin high in space: the curved blue Earth fills the lower part of the window, black sky above, and a single flat dark-grey tether ribbon about one metre wide, with a matte woven carbon-fibre texture and faint metallic highlights on its edges, perfectly straight and vertical, runs straight down outside the window towards the planet. Interior is dark and plain, no screens, no text. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_rocket_launch",
+   "model": "flux-2-klein-9b",
+   "prompt": "A plain white two-stage rocket without any markings lifting off from a coastal launch pad at dawn, bright exhaust flame, billowing steam clouds, seen from three kilometres away across water. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false,
+   "width": 1920,
+   "height": 1088
+  },
+  {
+   "name": "se_ao_erosion",
+   "model": "flux-1-schnell",
+   "prompt": "Macro photograph of a thin golden plastic film sample with a rough eroded, frosted surface next to a smooth untouched area, on a white lab table, clinical light. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false
+  },
+  {
+   "name": "se_ribbon_below",
+   "model": "flux-1-schnell",
+   "prompt": "Looking straight up from the ocean along a single dark flat ribbon cable rising into a deep blue sky until it vanishes, thin wispy clouds, bright sun to the left. Photorealistic color photograph, natural light, realistic scale, real-world engineering. No text, no letters, no numbers, no logos, no flags, no watermark.",
+   "raw": true,
+   "go": false
   }
  ]
 }

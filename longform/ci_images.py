@@ -176,6 +176,7 @@ SUFFIX2 = (' Realistic color photograph, natural light, no text, no letters, no 
 PREFIX1 = ('Cinematic documentary photograph, natural light, 35mm lens, realistic colors, '
            'wide composition with the subject in the middle band of the frame. ')
 SUFFIX1 = ' Color photograph. No text, no letters, no numbers, no watermark, no logo, no airline markings.'
+# jobs with "raw": true carry their own full prompt (style + suffix already inside) - used from episode 2 on
 
 
 def gen():
@@ -196,6 +197,8 @@ def gen():
         dst = os.path.join(d, j['name'] + '.png')
         if os.path.exists(dst) or any(it['name'] == j['name'] for it in led['items']):
             continue                      # done, or already attempted once: never auto-retry
+        if j.get('go') is False:
+            log(f"{j['name']}: waiting (go=false)"); continue
         if fails.get(j['model'], 0) >= 2:
             log(f"{j['name']}: skipped ({j['model']} failed twice this run)"); continue
         est = estimate(j)
@@ -207,10 +210,11 @@ def gen():
         led['items'].append(item); jsave(lp, led)
         try:
             if j['model'] == 'flux-1-schnell':
+                pr = j['prompt'] if j.get('raw') else PREFIX1 + j['prompt'] + SUFFIX1
                 r = requests.post(base + j['model'], headers=hdr, timeout=180,
-                                  json={'prompt': PREFIX1 + j['prompt'] + SUFFIX1, 'steps': j.get('steps', 8)})
+                                  json={'prompt': pr, 'steps': j.get('steps', 8)})
             else:
-                f = {'prompt': (None, j['prompt'] + SUFFIX2), 'width': (None, str(j.get('width', 1024))),
+                f = {'prompt': (None, j['prompt'] if j.get('raw') else j['prompt'] + SUFFIX2), 'width': (None, str(j.get('width', 1024))),
                      'height': (None, str(j.get('height', 576)))}
                 if 'steps' in j:
                     f['steps'] = (None, str(j['steps']))

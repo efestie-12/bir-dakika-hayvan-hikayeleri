@@ -7,12 +7,18 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# one run at a time: a second run must see the clips / ledgers committed by the first (no double spending)
+concurrency:
+  group: longform-images
+  cancel-in-progress: false
 jobs:
   images:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - name: En son dal durumunu al (önceki çalıştırmanın çıktıları)
+        run: git pull --ff-only origin longform/flux-test || true
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -24,15 +30,19 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: python longform/ci_images.py
-      - name: Video denemesi (FLUX 3 Video)
+      # longform/video_jobs.json: only jobs with "go": true; hard Kling budget in longform/out/video/kling_seconds.json,
+      # STOP.json on HTTP 402 / insufficient credits; chained clips start from the previous clip's last frame (ffmpeg).
+      - name: Video klipleri (Kling 3.0, bütçe sınırlı)
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: python longform/gen_video.py
-      - name: Görselleri dala kaydet
+      - name: Görselleri dala kaydet (hata olsa da: bütçe defterleri kaybolmasın)
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f longform/out/
           git commit -m "longform: üretilen görseller [skip ci]" || echo "değişiklik yok"
+          git pull --rebase origin longform/flux-test || true
           git push
