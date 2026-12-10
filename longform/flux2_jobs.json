@@ -116,5 +116,23 @@
   "height": 1024,
   "prompt": "A planet eclipsing its star, seen from space: a large perfectly round black planet disc in the exact center of the frame, outlined by a razor-thin luminous ring of electric-blue atmosphere that blends into a glowing golden-orange rim on one side, with a dazzling sunburst flare at the upper left of the rim. A single small rocket silhouette with a glowing orange exhaust trail crosses the bright rim near the top. Surrounded by black space and scattered stars. Bold, minimal, iconic.",
   "suffix": " Cinematic space art, square centered composition, deep black space, very high contrast, vivid glowing highlights, sharp focus, bold simple shapes readable as a small icon, the main subject stays inside the central circle of the frame with dark empty margins near all four edges and corners. No text, no letters, no numbers, no logos, no watermark, no signature."
+ },
+ {
+  "name": "avatar_elevator_3",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "Seen from orbit at sunrise: the curved horizon of the Earth runs across the lower third of the frame with a thin glowing blue atmosphere and a bright golden sunrise glow right at the center of the horizon. A single thin glowing space elevator cable rises perfectly vertical from that sunrise point straight up through the exact center of the frame into black starry space, with one small boxy climber pod with warm amber lights on the cable in the middle of the frame. Below, inside the atmosphere, a tiny jet airliner draws one long bright white contrail in a gentle diagonal line toward the base of the cable.",
+  "suffix": " Cinematic space art, full-bleed image from edge to edge with no border, no frame, no panel, no vignette box, square composition with the main subject in the center, deep black space, very high contrast, vivid glowing highlights, sharp focus, bold simple shapes readable as a small icon. No text, no letters, no numbers, no logos, no watermark, no signature."
+ },
+ {
+  "name": "avatar_ascent_3",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "The night side of the Earth seen from space, a thin glowing electric-blue atmosphere arc across the bottom of the frame. One single continuous glowing trail climbs in a smooth arc from the lower left to the upper right through the center of the frame: it begins as the bright white contrail of a small jet airliner just above the horizon, continues upward as the fiery orange exhaust of a small rocket in the middle of the frame, and ends at a small satellite with solar panels at the upper right. All three objects sit directly on the same one line. Black space, a few stars, clean and uncluttered.",
+  "suffix": " Cinematic space art, full-bleed image from edge to edge with no border, no frame, no panel, no vignette box, square composition with the main subject in the center, deep black space, very high contrast, vivid glowing highlights, sharp focus, bold simple shapes readable as a small icon. No text, no letters, no numbers, no logos, no watermark, no signature."
  }
 ]
