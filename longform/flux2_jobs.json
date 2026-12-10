@@ -284,5 +284,14 @@
   "height": 1024,
   "prompt": "A futuristic space elevator climber capsule gripping a single vertical cable that runs straight through the center of the frame, the curve of the blue Earth below it. The capsule's left half is polished blue-grey metal with rivets and roller wheels, its right half an engineering cutaway showing gears, cables and a glowing warm orange power core.",
   "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
+ },
+ {
+  "name": "avatar_v3_earth2",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1024,
+  "height": 1024,
+  "prompt": "A realistic blue Earth globe with white clouds in the center of the frame, encircled by one single wide flat ring, tilted like the rings of Saturn, built from interlocking polished steel and brass gears and mechanical links, like a clockwork orrery; warm orange light glows between the gear teeth. On the front of the ring, a small rocket with a bright orange flame, and on the far side a small white jet airliner, both clearly separate. Only one ring, not crossed.",
+  "suffix": " Photorealistic 3D render, detailed metal, dark navy background with faint engineering blueprint line drawings (thin circles, gear outlines, schematic lines, no writing), warm orange glow contrasting with cool blue-grey metal, single subject centered and large, filling the frame, crisp and recognizable even as a small icon. No text, no letters, no numbers, no formulas, no logo, no watermark."
  }
 ]
