@@ -1,7 +1,7 @@
 {
  "cap_s": 140,
- "used_s": 84,
- "est_usd": 9.41,
+ "used_s": 94,
+ "est_usd": 10.53,
  "image_format": "plain",
  "attempts": [
   {
@@ -93,6 +93,17 @@
    "seconds_wall": 195.2,
    "errors": [],
    "ok": true
+  },
+  {
+   "name": "k04_ascent_edge_of_space",
+   "seconds": 10,
+   "image_format": "plain",
+   "at": "2026-12-10T12:17:29Z",
+   "http": 504,
+   "seconds_wall": 300.0,
+   "errors": [
+    "Upstream service unavailable"
+   ]
   }
  ],
  "note": "data URI was accepted (HTTP 200) but evidently ignored: k00/k06/k08 frame 0 did not match the start still (text-to-video). Cloudflare schema: image_input = base64 reference image -> plain base64 from now on."
