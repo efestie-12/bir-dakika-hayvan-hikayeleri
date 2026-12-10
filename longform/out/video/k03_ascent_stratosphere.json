@@ -1,0 +1,10 @@
+{
+ "http": 200,
+ "seconds": 195.2,
+ "errors": [],
+ "image_format": "plain",
+ "chain_from": "k02_ascent_clouds",
+ "image_from": null,
+ "state": "Completed",
+ "downloaded_bytes": 12952402
+}
