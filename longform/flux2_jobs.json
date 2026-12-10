@@ -686,5 +686,26 @@
   "refs": [
    "ref_v3_helmet_512.png"
   ]
+ },
+ {
+  "name": "banner2_e",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 2048,
+  "height": 1152,
+  "prompt": "Ultra-wide cinematic space-and-engineering banner, described from left to right. Far left foreground, filling the left eighth of the image from top to bottom: a huge close-up jet turbofan engine seen at an angle, partly cut away, titanium fan blades and turbine stages glowing warm orange. Above and behind it, a sleek chrome passenger airliner with one pair of swept wings and two engines under the wings, a section of its fuselage shown as a cutaway. Close to the left edge, at about fifteen percent of the image width: one single perfectly straight glowing vertical space elevator cable from the bottom edge to the top edge, with a large close-up boxy climber vehicle clamped on it, lit warm orange from inside; no platform, no tower, no water. The middle forty percent of the image width is calm and darker for title text: a dramatic curved blue Earth horizon low in the frame with a bright orange-gold sunrise flare on the horizon and the Milky Way crossing the sky diagonally above. At about seventy-five percent of the image width: one single huge rocket lifting off, its body partly cut away with tanks glowing orange, a bright flame and an enormous mass of thick billowing sunlit smoke clouds filling the bottom right corner. Far right, upper corner: a large detailed satellite with gold foil body and spread blue solar panels, cropped by the right edge.",
+  "suffix": " One single seamless cinematic illustration, epic sense of scale and depth, dense and full from edge to edge, large objects overlapping each other in the foreground and background, photorealistic 3D render, dramatic rim lighting, warm orange-gold glow against deep navy-black space and blue Earth light, faint but visible blueprint line drawings layered everywhere (gear outlines, orbit curves, dimension lines, circles), purely graphic lines. No text, no letters, no numbers, no symbols, no logo, no brand, no markings, no watermark, no panels, no frames."
+ },
+ {
+  "name": "banner2_f",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 2048,
+  "height": 1152,
+  "prompt": "Ultra-wide cinematic space-and-engineering banner, described from left to right. Far left foreground, filling the left eighth of the image from top to bottom: a huge close-up jet turbofan engine seen at an angle, partly cut away, titanium fan blades and turbine stages glowing warm orange. Above and behind it, a sleek chrome passenger airliner with one pair of swept wings and two engines under the wings, a section of its fuselage shown as a cutaway. Close to the left edge, at about fifteen percent of the image width: one single perfectly straight glowing vertical space elevator cable from the bottom edge to the top edge, with a large close-up boxy climber vehicle clamped on it, lit warm orange from inside; no platform, no tower, no water. The middle forty percent of the image width is calm and darker for title text: a dramatic curved blue Earth horizon low in the frame with a bright orange-gold sunrise flare on the horizon and the Milky Way crossing the sky diagonally above. At about seventy-five percent of the image width: one single huge rocket lifting off, its body partly cut away with tanks glowing orange, a bright flame and an enormous mass of thick billowing sunlit smoke clouds filling the bottom right corner. Far right, in front of the smoke: include this exact empty astronaut helmet from the reference image, with no person inside and no spacesuit, floating on its own: same chrome-silver shell, same gold visor reflecting the Earth and a thin rocket trail, same right half cutaway with gears and glowing orange circuitry.",
+  "suffix": " One single seamless cinematic illustration, epic sense of scale and depth, dense and full from edge to edge, large objects overlapping each other in the foreground and background, photorealistic 3D render, dramatic rim lighting, warm orange-gold glow against deep navy-black space and blue Earth light, faint but visible blueprint line drawings layered everywhere (gear outlines, orbit curves, dimension lines, circles), purely graphic lines. No text, no letters, no numbers, no symbols, no logo, no brand, no markings, no watermark, no panels, no frames.",
+  "refs": [
+   "ref_v3_helmet_512.png"
+  ]
  }
 ]
