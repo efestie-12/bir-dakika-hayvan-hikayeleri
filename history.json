@@ -3994,6 +3994,68 @@
     "images": 5
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "kan-selalesi",
+   "date": "2026-12-10",
+   "slot": "manual",
+   "title": "Antarktika'da bir buzul kırmızı akıyor… ama neden? 🧊",
+   "category": "doga",
+   "hook": "gizem",
+   "subject": "Kan Şelalesi (Blood Falls), Taylor Buzulu, Antarktika, 1911",
+   "hook_text": "\"Antarktika'da bir buzuldan kırmızı su akıyor.\" / \"Peki neden... kırmızı?\"",
+   "topic": "Antarktika'da Taylor Buzulu'nun ucundaki Kan Şelalesi: 1911 Terra Nova seferinde jeolog Griffith Taylor'ın bulup adlandırdığı kırmızı akıntı; ilk tahminin kırmızı yosun olması; suyun buzun altından berrak çıkıp dışarıda kırmızılaşması; en az 1,5 milyon yıldır buzun altında kapalı tuzlu, oksijensiz suyun içindeki demirin havayla paslanması. -5 °C, mikroplar, nanoküreler ve 'yüz yıllık gizem' ifadesi kısa format ve tek kaynak nedeniyle kullanılmadı.",
+   "structure": "kısa format (~27 sn) gizem → çözüm: gizem soğuk açılış (beyaz buz / kırmızı su?, görsel) → 1911 Antarktika chip, jeolog adını koyuyor, ilk tahmin kırmızı yosun (görsel) → ipucu: su berrak çıkıyor, kırmızı dışarıda beliriyor (görsel) → big '1,5 MİLYON YIL' buzda hapis + takip çağrısı (görsel) → çözüm: demir havada paslanıyor, buzul kanamıyor paslanıyor + takip (görsel)",
+   "sources": [
+    "https://hub.jhu.edu/2023/06/26/blood-falls-mystery/",
+    "https://news.harvard.edu/gazette/story/2009/04/microbes-thrive-under-antarctic-glacier/",
+    "https://www.nationalgeographic.com/science/article/blood-falls-antarctica-explained",
+    "https://antarcticsun.usap.gov/science/1765"
+   ],
+   "style": {
+    "backdrops": [
+     "ice_night",
+     "mountain_dawn",
+     "snow_village",
+     "plain_dark",
+     "desert_sunset"
+    ],
+    "actors": [
+     "rock",
+     "person"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "snow",
+     "blizzard",
+     "motes",
+     "dust",
+     "embers"
+    ],
+    "moods": [
+     "wonder",
+     "build",
+     "tension",
+     "drive",
+     "resolve"
+    ],
+    "key": "Dm",
+    "voice": "ahmet",
+    "scenes": 5,
+    "opening_backdrop": "ice_night",
+    "hook_overlay": [
+     "BEYAZ BUZ",
+     "KIRMIZI SU?"
+    ],
+    "visual": "image",
+    "images": 5
+   },
+   "status": "hazırlandı"
   }
  ]
 }
