@@ -1,0 +1,16 @@
+voice...
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +0%; 14 istek, 0 onbellek)
+  total 48.5s
+images: 7/7 (cloudflare 7)
+clips: 3/3 sahnede klip · API çağrısı 0 · tahmini 0.00 USD bu çalıştırmada (tüm klipler ≈ 1.44 USD) · 24 fps
+rendering 7 scenes @ 24 fps...
+  done kizak · klip 101 farklı kare / 101 video karesi · tekrar 0 (son kare dondurma 0, ara tekrar 0)
+  done eski-kemer
+  done acilis · klip 127 farklı kare / 127 video karesi · tekrar 0 (son kare dondurma 0, ara tekrar 0)
+  done bohlin
+  done cozum
+  done test · klip 97 farklı kare / 97 video karesi · tekrar 0 (son kare dondurma 0, ara tekrar 0)
+  done son
+music...
+kare kontrolü (uc-noktali-kemer.mp4): 1164 kare @ 24.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 176 · en uzun durağan 6 kare (~0.2 sn) · tek kare tekrarı 100
+done -> out/uc-noktali-kemer.mp4  (132s)
