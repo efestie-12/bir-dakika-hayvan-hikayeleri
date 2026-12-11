@@ -144,10 +144,10 @@
         }
       ],
       "image": {
-        "prompt": "close-up inside a modern car, the chest, lap and hands of a seated driver in a plain dark grey sweater, face not visible, face out of frame, the right hand holds the metal tongue of an unbuckled grey seat belt up next to the left shoulder, the empty buckle stands upright beside the right hip, soft daylight through the side window, no text, no letters, no badges"
+        "prompt": "close-up inside a modern car, the chest, lap and hands of a seated driver in a plain dark grey sweater, face out of frame, the grey seat belt is NOT worn yet: it hangs straight down loose from the left shoulder, not crossing the body; the right hand holds the metal tongue of the belt at chest height next to the left shoulder; the empty metal buckle stands upright beside the right hip with nothing in it, soft daylight through the side window, no text, no letters, no badges"
       },
       "video": {
-        "prompt": "Close-up inside a car, camera fixed. Start: exactly as the first frame, the seated driver's right hand holds the metal tongue of the grey seat belt next to the left shoulder and the empty buckle stands beside the right hip. Motion: the right hand pulls the belt diagonally down across the chest toward the right hip and pushes the metal tongue straight into the buckle until it locks, at about the third second; then the hand lets go and rests on the thigh, while the belt stays flat across the chest and lap. The hand keeps holding the tongue until it locks. The belt, the buckle and the seat keep the same shape and size; the face stays out of frame. No extra hands or objects appear, nothing floats, no text.",
+        "prompt": "Close-up inside a car, camera fixed. Start: exactly as the first frame, the belt hangs loose from the left shoulder and the right hand holds its metal tongue; the empty buckle stands beside the right hip. Motion: the right hand pulls the belt diagonally down across the chest to the right hip and pushes the tongue into the buckle until it locks at about the third second; the belt then lies flat across chest and lap and the hand rests on the thigh. Belt, buckle and seat keep their shape; face stays out of frame; no extra hands or objects, nothing floats, no text.",
         "duration": 5,
         "resolution": "720p",
         "first_frame": true,
@@ -296,10 +296,10 @@
         }
       ],
       "image": {
-        "prompt": "side view of {subject}, seen in profile from its left side and facing right toward the timber buffer, sitting upright on a padded car bench seat that is bolted onto a low flat steel cart standing on straight rails at the left side of a long empty hall, a heavy timber buffer block at the right end of the rails, one grey strap buckled across the mannequin's lap only, nothing across its chest, {setting}, wide shot, deserted, no text, no numbers"
+        "prompt": "side view photograph: two long steel rails run horizontally from the left edge to the right edge of the picture; a low flat steel cart on the rails in the left third carries a padded car bench seat, and {subject} sits on it in profile, facing right; a heavy timber buffer block stands on the rails at the far right end, with a clear gap of bare rail between the mannequin's knees and the buffer; {setting}, wide shot, deserted, no text, no numbers; one grey strap across its lap only, nothing across its chest"
       },
       "video": {
-        "prompt": "Side view, camera fixed. The mannequin faces right, toward the timber buffer, and the cart rolls in the direction it faces. Start: exactly as the first frame, {subject} sits upright on the bench seat bolted to the steel cart at the left of the rails, one strap across its lap only. Motion: the cart rolls to the right along the rails and stops suddenly against the timber buffer after about one second; the lap strap keeps the mannequin's hips on the seat while its upper body swings forward and folds down over its knees, and it stays folded. The seat stays bolted to the cart, the cart stays on the rails, the limbs stay attached; the mannequin, the cart and the strap keep the same shape and size. No people, no extra objects appear, nothing floats, no text.",
+        "prompt": "Side view, camera fixed. The mannequin faces right, toward the timber buffer. Start: exactly as the first frame, one strap across its lap only. Motion: the cart rolls right along the rails and stops against the buffer after about one second; the lap strap keeps the hips on the seat while the upper body swings forward and folds down over the knees, and stays folded. Seat, cart, rails, limbs and strap keep their shape; nothing floats, no extra objects or people, no text.",
         "duration": 5,
         "resolution": "720p",
         "first_frame": true,
@@ -559,10 +559,10 @@
         }
       ],
       "image": {
-        "prompt": "side view of {subject}, seen in profile from its left side and facing right toward the timber buffer, sitting upright on a padded car bench seat that is bolted onto a low flat steel cart standing on straight rails at the left side of a long empty hall, a heavy timber buffer block at the right end of the rails, a grey diagonal strap runs from above the mannequin's shoulder across its chest down to a buckle beside its hip where it meets a lap strap, {setting}, wide shot, deserted, no text, no numbers"
+        "prompt": "side view photograph: two long steel rails run horizontally from the left edge to the right edge of the picture; a low flat steel cart on the rails in the left third carries a padded car bench seat, and {subject} sits on it in profile, facing right; a heavy timber buffer block stands on the rails at the far right end, with a clear gap of bare rail between the mannequin's knees and the buffer; {setting}, wide shot, deserted, no text, no numbers; a grey diagonal strap crosses its chest from the shoulder to a buckle at the hip, joined by a lap strap"
       },
       "video": {
-        "prompt": "Side view, camera fixed. The mannequin faces right, toward the timber buffer, and the cart rolls in the direction it faces. Start: exactly as the first frame, {subject} sits upright on the bench seat bolted to the steel cart at the left of the rails, a diagonal strap across its chest and a lap strap across its hips. Motion: the cart rolls to the right along the rails and stops suddenly against the timber buffer after about one second; the mannequin's upper body tips forward only a short way, the chest strap tightens and catches it, then the torso settles back upright against the backrest and stays upright. The seat stays bolted to the cart, the cart stays on the rails, the limbs stay attached; the mannequin, the cart and both straps keep the same shape and size. No people, no extra objects appear, nothing floats, no text.",
+        "prompt": "Side view, camera fixed. The mannequin faces right, toward the timber buffer. Start: exactly as the first frame, a diagonal chest strap and a lap strap hold it upright on the seat. Motion: the cart rolls right along the rails and stops against the buffer after about one second; the upper body tips forward only a short way, the chest strap tightens and catches it, then the torso settles back upright and stays. Seat, cart, rails, limbs and straps keep their shape; nothing floats, no extra objects or people, no text.",
         "duration": 5,
         "resolution": "720p",
         "first_frame": true,
