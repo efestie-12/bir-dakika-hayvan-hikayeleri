@@ -147,7 +147,7 @@
         "prompt": "extreme close-up of a right hand holding the metal tongue of a grey seat belt just above an empty metal buckle on a modern car seat, the belt strap runs up out of the top of the frame, no face, no torso, only the hand and the belt, soft daylight, no text, no letters, no badges"
       },
       "video": {
-        "prompt": "Extreme close-up, camera fixed. Start: exactly as the first frame, the right hand holds the metal tongue of the belt just above the empty buckle. Motion: the hand pushes the tongue straight down into the buckle until it locks at about the second second, then lets go and moves out of frame, leaving the belt buckled. Belt, tongue and buckle keep their shape; no extra hands or objects, nothing floats, no text.",
+        "prompt": "Extreme close-up, camera fixed. Start: exactly as the first frame, the hand pinches the grey belt strap in front of the seat back, the grey buckle sits low at the left. Motion: the hand pulls the strap down and to the left, the metal tongue slides into the buckle and locks with a small jerk at about the second second, then the hand lets go and moves out of frame, leaving the belt buckled. Strap, tongue and buckle keep their shape; no extra hands or objects, nothing floats, no text.",
         "duration": 5,
         "resolution": "720p",
         "first_frame": true,
@@ -296,10 +296,10 @@
         }
       ],
       "image": {
-        "prompt": "side-view photograph: on the flat concrete floor of a large empty hall at the left stands a low wheeled steel cart with a padded bench seat that has a backrest and a footboard; {subject} sits on the seat in profile facing right, back against the backrest, knees bent, both feet flat on the cart's footboard and not touching the floor; at the far right a thick timber wall stands across the floor, with a long clear gap of empty floor between the cart and the wall; {setting}; deserted, no text, no numbers; one grey strap across its lap only, nothing across its chest"
+        "prompt": "wide side-view photograph taken exactly from the side: on the flat concrete floor of a large empty hall, a low wheeled steel cart at the left carries a padded bench seat, and {subject} sits on it in profile, facing right; at the far right a thick timber barrier wall stands across the floor, with a long clear gap of empty floor between the mannequin's knees and the wall; {setting}; deserted, no text, no numbers; one grey strap across its lap only, nothing across its chest"
       },
       "video": {
-        "prompt": "Side view, camera fixed. The mannequin faces right, toward the timber wall. Start: exactly as the first frame, one strap across its lap only. Motion: the cart rolls right across the floor and stops against the wall after about one second; the lap strap keeps the hips on the seat while the upper body swings forward and folds down over the knees, and stays folded. Seat, cart, limbs and strap keep their shape; nothing floats, no extra objects or people, no text.",
+        "prompt": "Side view, camera fixed. The mannequin faces right. Start: exactly as the first frame, one strap across its lap only. Motion: the cart rolls right across the floor and stops abruptly after about one second; the lap strap keeps the hips on the seat while the upper body swings forward and folds down over the knees, and stays folded. Seat, cart, limbs and strap keep their shape; nothing floats, no extra objects or people, no text.",
         "duration": 5,
         "resolution": "720p",
         "first_frame": true,
@@ -559,10 +559,10 @@
         }
       ],
       "image": {
-        "prompt": "side-view photograph: on the flat concrete floor of a large empty hall at the left stands a low wheeled steel cart with a padded bench seat that has a backrest and a footboard; {subject} sits on the seat in profile facing right, back against the backrest, knees bent, both feet flat on the cart's footboard and not touching the floor; at the far right a thick timber wall stands across the floor, with a long clear gap of empty floor between the cart and the wall; {setting}; deserted, no text, no numbers; a grey diagonal strap crosses its chest from the shoulder to a buckle at the hip, joined by a lap strap"
+        "prompt": "wide side-view photograph taken exactly from the side: on the flat concrete floor of a large empty hall, a low wheeled steel cart at the left carries a padded bench seat, and {subject} sits on it in profile, facing right; at the far right a thick timber barrier wall stands across the floor, with a long clear gap of empty floor between the mannequin's knees and the wall; {setting}; deserted, no text, no numbers; a grey diagonal strap crosses its chest from the shoulder to a buckle at the hip, joined by a lap strap"
       },
       "video": {
-        "prompt": "Side view, camera fixed. The mannequin faces right, toward the timber wall. Start: exactly as the first frame, a diagonal chest strap and a lap strap hold it upright on the seat. Motion: the cart rolls right across the floor and stops against the wall after about one second; the upper body tips forward only a short way, the chest strap tightens and catches it, then the torso settles back upright and stays. Seat, cart, limbs and straps keep their shape; nothing floats, no extra objects or people, no text.",
+        "prompt": "Side view, camera fixed. The mannequin faces right. Start: exactly as the first frame, a diagonal chest strap and a lap strap hold it upright on the seat. Motion: the cart rolls right across the floor and stops abruptly after about one second; the upper body tips forward only a short way, the chest strap tightens and catches it, then the torso settles back upright and stays. Seat, cart, limbs and straps keep their shape; nothing floats, no extra objects or people, no text.",
         "duration": 5,
         "resolution": "720p",
         "first_frame": true,
