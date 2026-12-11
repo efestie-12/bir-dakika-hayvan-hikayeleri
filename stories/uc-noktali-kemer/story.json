@@ -1,0 +1,641 @@
+{
+  "slug": "uc-noktali-kemer",
+  "category": "tarih",
+  "hook": "yanlis-bilinen",
+  "subject": "Nils Bohlin ve üç noktalı emniyet kemeri, Volvo, İsveç, 1958",
+  "voice": "karma",
+  "key": "Em",
+  "visual": "image",
+  "image_style": {
+    "seed": 19580,
+    "subject": "a plain featureless grey crash-test mannequin with jointed limbs and a smooth blank head without any face details",
+    "setting": "late 1950s Sweden, engineering test hall, soft overcast daylight from high windows, no modern objects"
+  },
+  "youtube_title": "Arabada taktığın kemer… hep böyle değildi 🚗",
+  "description": "Her gün tek hareketle taktığın emniyet kemerinin bir geçmişi var. Eski kemerin sorunu neydi, bugünkü şekli nereden geldi?\n\nSence bir kemeri iyi yapan şey ne: güç mü, kolaylık mı?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://lemelson.mit.edu/resources/nils-bohlin\n- https://prv.se/en/patents/the-advanced-patent-guide/examples-of-what-patents-cost/examples-of-patents/life-saving-invention\n- https://www.history.com/this-day-in-history/july-17/three-point-seatbelt-inventor-nils-bohlin-born\n- https://www.dpma.de/en/explore/milestones/inventions-that-made-history/three-point-safety-belt\n- https://www.volvocars.com/us/media/press-releases/6F9543144E1D82E3/\n\n#shorts #gerçekhikaye #emniyetkemeri #icatlar #tarih",
+  "tags": [
+    "emniyet kemeri",
+    "üç noktalı kemer",
+    "Nils Bohlin",
+    "Volvo",
+    "İsveç",
+    "1958",
+    "icatlar",
+    "tarih",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Bohlin": "Bulin",
+    "Nils": "Nils",
+    "Volvo": "Volvo"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#12161e"
+          ],
+          [
+            700,
+            "#2e3a4c"
+          ],
+          [
+            1150,
+            "#8a7a68"
+          ]
+        ],
+        "glow": [
+          540,
+          980,
+          520,
+          "#ffd8a0",
+          0.5,
+          0.7
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1230,
+          "h": 340,
+          "arm": "hold",
+          "color": "#14181e",
+          "rim": "#ffd8a0",
+          "d": 1,
+          "motion": "walk",
+          "speed": 25
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "ÇEK, TAK!",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "HEP BÖYLE Mİ?",
+          "y": 550,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kemeri çaprazdan çekip takıyorsun.",
+          "cap": "Kemeri *çaprazdan çekip* takıyorsun."
+        },
+        {
+          "tts": "Ama kemer... hep böyle değildi.",
+          "cap": "Ama kemer... *hep böyle değildi.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "close-up inside a modern car, the chest, lap and hands of a seated driver in a plain dark grey sweater, face not visible, face out of frame, the right hand holds the metal tongue of an unbuckled grey seat belt up next to the left shoulder, the empty buckle stands upright beside the right hip, soft daylight through the side window, no text, no letters, no badges"
+      },
+      "video": {
+        "prompt": "Close-up inside a car, camera fixed. Start: exactly as the first frame, the seated driver's right hand holds the metal tongue of the grey seat belt next to the left shoulder and the empty buckle stands beside the right hip. Motion: the right hand pulls the belt diagonally down across the chest toward the right hip and pushes the metal tongue straight into the buckle until it locks, at about the third second; then the hand lets go and rests on the thigh, while the belt stays flat across the chest and lap. The hand keeps holding the tongue until it locks. The belt, the buckle and the seat keep the same shape and size; the face stays out of frame. No extra hands or objects appear, nothing floats, no text.",
+        "duration": 5,
+        "resolution": "720p",
+        "first_frame": true,
+        "camera_fixed": true
+      },
+      "fx": [
+        "motes"
+      ]
+    },
+    {
+      "id": "eski-kemer",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.02
+        ],
+        "pany": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1215,
+          "h": 140,
+          "w": 460,
+          "color": "#2a2018",
+          "rim": "#ffc46a"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1950'LER",
+          "y": 300,
+          "dot": "gold",
+          "at": 0.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "O yıllarda kemer, karnından geçen tek kayış.",
+          "cap": "O yıllarda kemer, karnından geçen *tek kayış.*"
+        },
+        {
+          "tts": "Hızlı çarpmada iç organlara zarar verebiliyor.",
+          "cap": "Hızlı çarpmada *iç organlara* zarar verebiliyor."
+        }
+      ],
+      "image": {
+        "prompt": "an empty front bench seat inside a late 1950s car seen through the open door, a single grey lap strap with a large flat metal buckle lying across the seat cushion, no shoulder strap, nothing else on the seat, soft overcast daylight, medium shot, deserted, no text, no letters, no badges"
+      }
+    },
+    {
+      "id": "kizak",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#05070d"
+          ],
+          [
+            1000,
+            "#141c2a"
+          ],
+          [
+            1920,
+            "#0a0f18"
+          ]
+        ],
+        "glow": [
+          540,
+          800,
+          500,
+          "#56627e",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.06
+        ],
+        "pan": [
+          10,
+          -10
+        ]
+      },
+      "shake": [
+        {
+          "at": "line:0:0.45",
+          "dur": 0.5,
+          "amp": 16
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.45",
+          "gain": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ani duruşta kayış yalnız beli tutuyor; gövde öne katlanıyor.",
+          "cap": "Ani duruşta kayış *yalnız beli* tutuyor; gövde *öne katlanıyor.*"
+        }
+      ],
+      "image": {
+        "prompt": "side view of {subject}, seen in profile from its left side and facing right toward the timber buffer, sitting upright on a padded car bench seat that is bolted onto a low flat steel cart standing on straight rails at the left side of a long empty hall, a heavy timber buffer block at the right end of the rails, one grey strap buckled across the mannequin's lap only, nothing across its chest, {setting}, wide shot, deserted, no text, no numbers"
+      },
+      "video": {
+        "prompt": "Side view, camera fixed. The mannequin faces right, toward the timber buffer, and the cart rolls in the direction it faces. Start: exactly as the first frame, {subject} sits upright on the bench seat bolted to the steel cart at the left of the rails, one strap across its lap only. Motion: the cart rolls to the right along the rails and stops suddenly against the timber buffer after about one second; the lap strap keeps the mannequin's hips on the seat while its upper body swings forward and folds down over its knees, and it stays folded. The seat stays bolted to the cart, the cart stays on the rails, the limbs stay attached; the mannequin, the cart and the strap keep the same shape and size. No people, no extra objects appear, nothing floats, no text.",
+        "duration": 5,
+        "resolution": "720p",
+        "first_frame": true,
+        "camera_fixed": true
+      }
+    },
+    {
+      "id": "bohlin",
+      "mood": "build",
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#8fb4d8"
+          ],
+          [
+            700,
+            "#c9dcea"
+          ],
+          [
+            1150,
+            "#f2f5f8"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          600,
+          "#ffffff",
+          0.5,
+          0.8
+        ],
+        "far": {
+          "color": "#b8c8d8"
+        },
+        "mid": {
+          "color": "#8ea2b8"
+        },
+        "ground": {
+          "color": "#e8eef4"
+        },
+        "fg": {
+          "color": "#cfd9e4",
+          "y": 1300
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1235,
+          "h": 360,
+          "hat": "hat",
+          "coat": true,
+          "d": 1,
+          "color": "#1c2430"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1958 · İSVEÇ",
+          "y": 300,
+          "dot": "gold",
+          "at": 0.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sen Nils Bohlin'sin; jetlere fırlatma koltuğu yaptın.",
+          "cap": "Sen *Nils Bohlin*'sin; jetlere *fırlatma koltuğu* yaptın."
+        },
+        {
+          "tts": "Volvo'da görevin: göğsü ve kalçayı tutan kemer.",
+          "cap": "*Volvo*'da görevin: *göğsü* ve *kalçayı* tutan kemer."
+        },
+        {
+          "tts": "Ama asıl zor kısım: tek elle takılmalı.",
+          "cap": "Ama asıl zor kısım: *tek elle* takılmalı.",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "an empty jet ejection seat with shoulder and lap harness straps standing on a steel stand in a large hall, a distant figure in a long grey work coat seen from behind looking at it, {setting}, wide shot, no text, no numbers, no letters"
+      },
+      "punch": [
+        {
+          "at": "line:2",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:2"
+        }
+      ]
+    },
+    {
+      "id": "cozum",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "savanna_sunset",
+        "sky": [
+          [
+            -200,
+            "#1a1410"
+          ],
+          [
+            700,
+            "#5a4030"
+          ],
+          [
+            1150,
+            "#d8b088"
+          ]
+        ],
+        "mid": {
+          "type": "none"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.14,
+          1.02
+        ],
+        "pan": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1225,
+          "h": 150,
+          "w": 300,
+          "color": "#1a1410",
+          "rim": "#ffd8a0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "V",
+          "y": 420,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.75",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 420,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "end:-0.1"
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:0:0.75",
+          "dur": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.75",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "İki kayış, kalçanın yanında tek tokada birleşiyor: bir V.",
+          "cap": "İki kayış, kalçanın yanında *tek tokada* birleşiyor: bir *V.*"
+        },
+        {
+          "tts": "Böyle hikâyeler her gün burada. Takip et.",
+          "cap": "Böyle hikâyeler her gün burada. *Takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "an empty late 1950s car seat standing alone on the floor of the hall, fitted with a seat belt of grey webbing: a diagonal strap from high above the left shoulder and a lap strap meet at one metal buckle low beside the right side of the seat, together forming a clear V shape, three-quarter side view, {setting}, deserted, no text, no numbers"
+      }
+    },
+    {
+      "id": "test",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#04060a"
+          ],
+          [
+            1000,
+            "#10202a"
+          ],
+          [
+            1920,
+            "#081018"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#2f6f9a",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          -10,
+          10
+        ]
+      },
+      "shake": [
+        {
+          "at": "line:0:0.45",
+          "dur": 0.4,
+          "amp": 10
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.45",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ani duruşta kemer artık göğsü de tutuyor; gövde yerinde.",
+          "cap": "Ani duruşta kemer artık *göğsü de* tutuyor; gövde *yerinde.*"
+        }
+      ],
+      "image": {
+        "prompt": "side view of {subject}, seen in profile from its left side and facing right toward the timber buffer, sitting upright on a padded car bench seat that is bolted onto a low flat steel cart standing on straight rails at the left side of a long empty hall, a heavy timber buffer block at the right end of the rails, a grey diagonal strap runs from above the mannequin's shoulder across its chest down to a buckle beside its hip where it meets a lap strap, {setting}, wide shot, deserted, no text, no numbers"
+      },
+      "video": {
+        "prompt": "Side view, camera fixed. The mannequin faces right, toward the timber buffer, and the cart rolls in the direction it faces. Start: exactly as the first frame, {subject} sits upright on the bench seat bolted to the steel cart at the left of the rails, a diagonal strap across its chest and a lap strap across its hips. Motion: the cart rolls to the right along the rails and stops suddenly against the timber buffer after about one second; the mannequin's upper body tips forward only a short way, the chest strap tightens and catches it, then the torso settles back upright against the backrest and stays upright. The seat stays bolted to the cart, the cart stays on the rails, the limbs stay attached; the mannequin, the cart and both straps keep the same shape and size. No people, no extra objects appear, nothing floats, no text.",
+        "duration": 5,
+        "resolution": "720p",
+        "first_frame": true,
+        "camera_fixed": true
+      }
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "ocean_dusk",
+        "sky": [
+          [
+            -200,
+            "#0a0e18"
+          ],
+          [
+            700,
+            "#2a3446"
+          ],
+          [
+            1130,
+            "#8a96a8"
+          ]
+        ],
+        "glow": [
+          540,
+          1100,
+          460,
+          "#ffd8a0",
+          0.4,
+          0.5
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.08,
+          1.0
+        ],
+        "pany": [
+          10,
+          -10
+        ]
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "BOHLIN",
+          "sub": "1958 · ÜÇ NOKTALI KEMER",
+          "y": 520,
+          "size": 150,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.3",
+          "y": 780,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Volvo bu tasarımı herkese bedava açıyor.",
+          "cap": "Volvo bu tasarımı *herkese bedava* açıyor."
+        },
+        {
+          "tts": "Bugün taktığın kemer, bir uçak mühendisinin V'si. Takip et.",
+          "cap": "Bugün taktığın kemer, bir *uçak mühendisinin V'si.* *Takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up inside a modern car, face not visible, a hand resting on the locked buckle of a grey seat belt beside the hip of a seated driver in a plain dark grey sweater, the diagonal strap crossing the chest, soft daylight through the side window, no text, no letters, no badges"
+      }
+    }
+  ]
+}

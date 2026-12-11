@@ -4056,6 +4056,68 @@
     "images": 5
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "uc-noktali-kemer",
+   "date": "2026-12-11",
+   "slot": "manual",
+   "title": "Arabada taktığın kemer… hep böyle değildi 🚗",
+   "category": "tarih",
+   "hook": "yanlis-bilinen",
+   "subject": "Nils Bohlin ve üç noktalı emniyet kemeri, Volvo, İsveç, 1958",
+   "hook_text": "\"Kemeri çaprazdan çekip takıyorsun.\" / \"Ama kemer... hep böyle değildi.\"",
+   "topic": "Üç noktalı emniyet kemerinin gelişimi: 1950'lerde karından geçen tek kayışlı kemerin hızlı çarpmada iç organlara zarar verebilmesi; Saab'da fırlatma koltukları tasarlamış uçak mühendisi Nils Bohlin'in 1958'de Volvo'ya alınması; göğüs ve kalçayı tutan, tek elle takılabilen, iki kayışı kalça yanındaki tek tokada birleştiren (V) tasarım; Volvo'nun kemeri arabalarına koyması ve tasarımı tüm üreticilere bedava açması. İlk arabanın yılı (1958/1959), paylaşımın zamanı (hemen/1963), Engellau'nun akrabası anlatısı ve kurtarılan hayat sayıları çelişkili/tek kaynaklı olduğu için kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman): yanlis-bilinen soğuk açılış (klip: kemeri çaprazdan çekip takma 'ÇEK, TAK!' / 'HEP BÖYLE Mİ?') → 1950'ler chip, karından geçen tek kayış ve iç organ riski (görsel) → klip: tek kayışlı manken arabası ani duruşta öne katlanıyor → 1958 İsveç chip, sen Nils Bohlin'sin, fırlatma koltuğu, görev + ikinci kanca 'asıl zor kısım: tek elle' (görsel) → çözüm: iki kayış tek tokada 'V' big + takip çağrısı (görsel) → klip: üç noktalı kemerli manken aynı duruşta yerinde kalıyor → kancaya dönüş: Volvo tasarımı herkese bedava açtı, bugün taktığın kemer bir uçak mühendisinin V'si, takip et (görsel)",
+   "sources": [
+    "https://lemelson.mit.edu/resources/nils-bohlin",
+    "https://prv.se/en/patents/the-advanced-patent-guide/examples-of-what-patents-cost/examples-of-patents/life-saving-invention",
+    "https://www.history.com/this-day-in-history/july-17/three-point-seatbelt-inventor-nils-bohlin-born",
+    "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/three-point-safety-belt",
+    "https://www.volvocars.com/us/media/press-releases/6F9543144E1D82E3/"
+   ],
+   "style": {
+    "backdrops": [
+     "station_dusk",
+     "plain_warm",
+     "plain_dark",
+     "mountain_dawn",
+     "savanna_sunset",
+     "ocean_dusk"
+    ],
+    "actors": [
+     "person",
+     "rock"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "motes"
+    ],
+    "moods": [
+     "tension",
+     "build",
+     "tension",
+     "build",
+     "drive",
+     "drive",
+     "resolve"
+    ],
+    "key": "Em",
+    "voice": "emel",
+    "scenes": 7,
+    "opening_backdrop": "station_dusk",
+    "hook_overlay": [
+     "ÇEK, TAK!",
+     "HEP BÖYLE Mİ?"
+    ],
+    "visual": "image",
+    "images": 7
+   },
+   "status": "hazırlandı"
   }
  ]
 }
