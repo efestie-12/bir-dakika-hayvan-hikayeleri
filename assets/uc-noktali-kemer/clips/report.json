@@ -3,7 +3,7 @@
  "mode": "cache",
  "fps": 24,
  "scenes": 3,
- "used": 1,
+ "used": 3,
  "api_calls": 0,
  "api_seconds_requested": 0,
  "generated": 0,
@@ -55,10 +55,19 @@
    "warn": null,
    "camera_fixed": true,
    "seed": null,
-   "status": "önbellekte yok",
-   "cached": false,
-   "used_file": null,
-   "api_call": false
+   "status": "önbellek",
+   "cached": true,
+   "used_file": "5d9a6b3d04f44b9d-720p-5s.mp4",
+   "api_call": false,
+   "clip_dur": 5,
+   "probe": {
+    "w": 960,
+    "h": 960,
+    "fps": 24.0,
+    "dur": 5.041667,
+    "frames": 121
+   },
+   "render_file": "5d9a6b3d04f44b9d-720p-5s.mp4"
   },
   {
    "scene": 5,
@@ -75,10 +84,19 @@
    "warn": null,
    "camera_fixed": true,
    "seed": null,
-   "status": "önbellekte yok",
-   "cached": false,
-   "used_file": null,
-   "api_call": false
+   "status": "önbellek",
+   "cached": true,
+   "used_file": "e904efd531e48859-720p-5s.mp4",
+   "api_call": false,
+   "clip_dur": 5,
+   "probe": {
+    "w": 960,
+    "h": 960,
+    "fps": 24.0,
+    "dur": 5.041667,
+    "frames": 121
+   },
+   "render_file": "e904efd531e48859-720p-5s.mp4"
   }
  ],
  "price_note": "model sayfası fiyatı (480p 0,04 / 720p 0,09 USD/sn); başarısız istek de ücretlenmiş olabilir"

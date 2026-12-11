@@ -8,5 +8,25 @@
   "longest_run": 4,
   "single_repeats": 2,
   "regular_pattern": false
+ },
+ {
+  "file": "5d9a6b3d04f44b9d-720p-5s.mp4",
+  "fps": 24.0,
+  "frames": 121,
+  "exact_dupes": 0,
+  "near_dupes": 34,
+  "longest_run": 7,
+  "single_repeats": 1,
+  "regular_pattern": false
+ },
+ {
+  "file": "e904efd531e48859-720p-5s.mp4",
+  "fps": 24.0,
+  "frames": 121,
+  "exact_dupes": 0,
+  "near_dupes": 18,
+  "longest_run": 5,
+  "single_repeats": 1,
+  "regular_pattern": false
  }
 ]
