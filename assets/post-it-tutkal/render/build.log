@@ -1,0 +1,16 @@
+voice...
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +0%; 16 istek, 0 onbellek)
+  total 49.1s
+images: 6/6 (cloudflare 6)
+rendering 8 scenes @ 30 fps...
+  done koro
+  done acilis
+  done satis
+  done ayrac
+  done silver
+  done boise
+  done kirilma
+  done son
+music...
+kare kontrolü (post-it-tutkal.mp4): 1473 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 498 · en uzun durağan 23 kare (~0.8 sn) · tek kare tekrarı 113
+done -> out/post-it-tutkal.mp4  (243s)
