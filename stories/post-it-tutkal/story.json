@@ -420,13 +420,13 @@
           "type": "tag",
           "text": "YAPIŞKAN AYRAÇ",
           "x": 540,
-          "y": 820,
+          "y": 600,
           "color": "gold",
           "at": "line:0:0.5",
           "ring": [
-            540,
-            1100,
-            150
+            630,
+            330,
+            190
           ]
         }
       ],
@@ -787,7 +787,7 @@
           "type": "big",
           "text": "ZAYIF TUTKAL",
           "sub": "1968 · 1980",
-          "y": 520,
+          "y": 440,
           "size": 120,
           "color": "gold",
           "stroke": 8,
