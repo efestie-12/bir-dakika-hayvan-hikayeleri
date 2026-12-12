@@ -743,5 +743,23 @@
   "height": 1920,
   "prompt": "Looking straight down from orbit: one single thick braided steel cable hangs vertically from the top of the frame down toward the distant blue Earth far below, stretched to its limit, and it is snapping in the middle of the frame: individual steel strands tearing apart and unravelling, glowing red-hot orange, with a burst of sparks and tiny molten droplets. The curved Earth with clouds and a thin blue atmosphere far below, black starry space around. One cable only.",
   "suffix": " Vertical 9:16 composition, the main action in the middle of the frame, top and bottom of the frame calmer. Photorealistic, cinematic, hyper-dramatic and slightly exaggerated, epic scale, deep navy-black space, vivid blue Earth, intense orange-gold fire and sparks, sharp detail. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
+ },
+ {
+  "name": "cover_snap_wide2",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1088,
+  "height": 1920,
+  "prompt": "Above the Earth's atmosphere, one single flat dark space elevator ribbon runs vertically through the center of the frame and has just torn completely in two in the middle of the image: there is a clear empty gap between the upper piece and the lower piece, both torn ends are frayed and glowing red-hot orange, the upper end recoils upward curling like a whip and the lower end falls away curling downward, with a huge burst of bright orange sparks and glowing fragments filling the gap. The curved blue Earth with a thin glowing atmosphere line at the bottom of the frame, black starry space above.",
+  "suffix": " Vertical 9:16 composition, the main action in the middle of the frame, top and bottom of the frame calmer. Photorealistic, cinematic, hyper-dramatic and slightly exaggerated, epic scale, deep navy-black space, vivid blue Earth, intense orange-gold fire and sparks, sharp detail. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
+ },
+ {
+  "name": "cover_moon_scale2",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1088,
+  "height": 1920,
+  "prompt": "A colossal brass balance scale floating in deep space. Its beam is strongly tilted: the right side is down and the left side is up. The left pan, raised high, holds the grey cratered Moon. The right pan, hanging much lower, holds an enormous spool of wound dark cable glowing orange at its edges. The heavy cable side clearly outweighs the Moon. The blue Earth glows at the bottom of the frame, stars all around. Only one scale with two pans.",
+  "suffix": " Vertical 9:16 composition, the main action in the middle of the frame, top and bottom of the frame calmer. Photorealistic, cinematic, hyper-dramatic and slightly exaggerated, epic scale, deep navy-black space, vivid blue Earth, intense orange-gold fire and sparks, sharp detail. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
  }
 ]
