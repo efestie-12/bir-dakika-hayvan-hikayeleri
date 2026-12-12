@@ -1,0 +1,16 @@
+voice...
+ses: edge-tts tr-TR-AhmetNeural (istenen karma -> ahmet, hiz +0%; 23 istek, 0 onbellek)
+  total 62.1s
+rendering 9 scenes @ 30 fps...
+  done aile
+  done arama
+  done acilis
+  done kovalama
+  done patiler
+  done kis
+  done donus
+  done rota
+  done final
+music...
+kare kontrolü (bobbie-harika-kopek.mp4): 1862 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 149 · en uzun durağan 8 kare (~0.3 sn) · tek kare tekrarı 39
+done -> out/bobbie-harika-kopek.mp4  (333s)
