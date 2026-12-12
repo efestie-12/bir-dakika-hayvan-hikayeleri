@@ -4188,6 +4188,72 @@
     "images": 0
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "post-it-tutkal",
+   "date": "2026-12-12",
+   "slot": "manual",
+   "title": "Masandaki sarı notun tutkalı… başarısız bir deneydi 📝",
+   "category": "bilim",
+   "hook": "gizli-kimlik",
+   "subject": "Post-it notunun doğuşu: Spencer Silver'ın zayıf tutkalı, Art Fry'ın koro ayraçları ve bedava örnekler, 3M, ABD, 1968-1980",
+   "hook_text": "\"Sarı notu yapıştırıyor, sonra iz bırakmadan söküyorsun.\" / \"Ama o tutkal... başarısız bir deneydi.\"",
+   "topic": "Post-it notunun doğuşu: 1968'de 3M kimyageri Spencer Silver'ın güçlü tutkal ararken zar zor yapışan, tekrar sökülebilen tutkalı bulması; yıllarca kullanım bulunamaması; meslektaşı Art Fry'ın kilise korosunda düşen kâğıt ayraçlarına bu tutkalı sürmesi; 1977'de dört şehirde 'Press 'n Peel' adıyla test satışının zayıf/karışık sonuçlanması; Boise'da bedava örnek dağıtımında deneyenlerin yaklaşık %90'ının alırım demesi; 1980'de ABD genelinde satış. Boise yılı, test şehir adları, satış rakamları, Fry'ın yılı (1973/1974), yapışkan pano ve sarı renk anekdotları çelişkili/tek kaynaklı olduğu için kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman, ~45 sn): gizli-kimlik soğuk açılış (sarı notu yapıştır/sök 'YAPIŞTIR, SÖK' / 'BAŞARISIZDI', görsel) → 1968 3M chip, sen Silver'sın, güçlü tutkal ararken zayıf tutkal, bedel: yıllar (görsel) → Fry kilise korosu, ayraçlar düşüyor (görsel) → tutkal sürülünce ayraçlar yerinde (görsel) → bedel: 1977 dört şehir test satışı, cracks 'SATIŞ ZAYIF' → ~25. sn kırılma 'ÜRÜN DEĞİL' / 'DENEMEK' + takip çağrısı (görsel) → imza veri: Boise bedava örnek, counter %90 → kancaya dönüş: başarısız sayılan tutkal masandaki sarı not oldu, takip et (görsel)",
+   "sources": [
+    "https://lemelson.mit.edu/resources/art-fry-spencer-silver",
+    "https://www.mnhs.org/mnopedia/search/index/thing/post-it-notes",
+    "https://www.colorado.edu/coloradan/2013/12/01/origins-post-it-note-adhesive",
+    "https://www.history.com/this-day-in-history/april-6/post-it-notes-debut",
+    "https://post-it.com/3M/en_US/post-it/contact-us/about-us/",
+    "https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note",
+    "https://www.snopes.com/business/origins/post-it.asp"
+   ],
+   "style": {
+    "backdrops": [
+     "night_city",
+     "plain_warm",
+     "forest_dawn",
+     "plain_dark"
+    ],
+    "actors": [
+     "person",
+     "rock",
+     "lamp"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "tag",
+     "cracks",
+     "counter",
+     "outro"
+    ],
+    "fx": [
+     "motes"
+    ],
+    "moods": [
+     "tension",
+     "build",
+     "wonder",
+     "drive",
+     "tension",
+     "build",
+     "drive",
+     "resolve"
+    ],
+    "key": "Fm",
+    "voice": "emel",
+    "scenes": 8,
+    "opening_backdrop": "night_city",
+    "hook_overlay": [
+     "YAPIŞTIR, SÖK",
+     "BAŞARISIZDI"
+    ],
+    "visual": "image",
+    "images": 6
+   },
+   "status": "hazırlandı"
   }
  ]
 }
