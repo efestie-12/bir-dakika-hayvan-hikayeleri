@@ -1,0 +1,1051 @@
+{
+  "slug": "bobbie-harika-kopek",
+  "category": "hayvan",
+  "hook": "ters-sonuc",
+  "subject": "Bobbie (Silverton'ın harika köpeği), Indiana-Oregon, 1923-1924",
+  "voice": "karma",
+  "key": "Bm",
+  "youtube_title": "Köpekleri yolculukta kayboldu… aile eve onsuz döndü 🐕",
+  "description": "1923 yazında Oregonlu bir aile, Indiana'da bir benzin istasyonunda köpeklerini kaybetti. Günlerce aradılar, sonra eve onsuz döndüler. Altı ay sonra Silverton'da olanlar bütün Amerika'yı şaşırttı.\n\nSence bir köpek eve giden yolu nasıl bulur?\n\nGörseller temsilidir, anlatılan olay gerçektir.\n\nKaynaklar:\n- https://oregonencyclopedia.org/articles/bobbie_the_wonder_dog/\n- https://www.abc15.com/news/the-incredible-journey-of-silvertons-wonder-dog\n- https://en.wikipedia.org/wiki/Bobbie_the_Wonder_Dog\n\n#shorts #gerçekhikaye #köpek #sadakat #oregon",
+  "tags": [
+    "Bobbie",
+    "Bobbie the Wonder Dog",
+    "Silverton",
+    "Oregon",
+    "Indiana",
+    "1924",
+    "köpek",
+    "kayıp köpek",
+    "hayvan hikayeleri",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Bobbie": "Bobi",
+    "Brazier": "Breyzır",
+    "Wolcott": "Vulkıt",
+    "Silverton": "Silvırtın",
+    "Indiana": "İndiana",
+    "Oregon": "Oregın"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "wonder",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "savanna_sunset",
+        "sky": [
+          [
+            -200,
+            "#1a1530"
+          ],
+          [
+            450,
+            "#4a2a44"
+          ],
+          [
+            850,
+            "#b8603e"
+          ],
+          [
+            1080,
+            "#f0a85a"
+          ],
+          [
+            1140,
+            "#ffd890"
+          ]
+        ],
+        "mid": {
+          "type": "none"
+        },
+        "far": {
+          "type": "ridge",
+          "color": "#5a3030",
+          "y": 1150,
+          "amp": 16,
+          "f1": 0.003
+        }
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "husky",
+          "x": 760,
+          "y": 1222,
+          "h": 210,
+          "d": -1,
+          "color": "#1a0e0a",
+          "rim": "#ffcf86",
+          "motion": "walk",
+          "speed": -45,
+          "factor": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KAYBOLDU",
+          "y": 400,
+          "size": 150,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "O VAZGEÇMEDİ",
+          "y": 570,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bir köpek, evinden binlerce kilometre uzakta kayboldu.",
+          "cap": "Bir köpek, evinden *binlerce kilometre* uzakta kayboldu."
+        },
+        {
+          "tts": "Ailesi umudu kesti... o kesmedi.",
+          "cap": "Ailesi umudu kesti... o kesmedi.",
+          "style": "big"
+        }
+      ]
+    },
+    {
+      "id": "aile",
+      "mood": "calm",
+      "backdrop": {
+        "preset": "snow_village",
+        "sky": [
+          [
+            -200,
+            "#3a5a86"
+          ],
+          [
+            700,
+            "#7fa2c4"
+          ],
+          [
+            1150,
+            "#d8c8a0"
+          ]
+        ],
+        "glow": [
+          540,
+          1000,
+          600,
+          "#fff0c0",
+          0.45,
+          0.6
+        ],
+        "far": {
+          "type": "spruce",
+          "color": "#3a5040",
+          "y": 1110
+        },
+        "mid": {
+          "type": "houses",
+          "color": "#2a2a30",
+          "y": 1210,
+          "snow": "#4a3a34"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#4a5a32",
+          "y": 1215
+        },
+        "fg": {
+          "color": "#2a3420",
+          "y": 1290
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.08,
+          1.0
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1225,
+          "h": 380,
+          "d": 1,
+          "hat": "hat",
+          "arm": "down",
+          "color": "#141418"
+        },
+        {
+          "type": "person",
+          "x": 430,
+          "y": 1225,
+          "h": 340,
+          "d": 1,
+          "hat": "none",
+          "arm": "down",
+          "color": "#181820"
+        },
+        {
+          "type": "husky",
+          "x": 640,
+          "y": 1225,
+          "h": 180,
+          "d": -1,
+          "color": "#1c120c",
+          "rim": "#ffe0a0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "AĞUSTOS 1923 · INDIANA, ABD",
+          "y": 300,
+          "dot": "gold",
+          "at": 0.2
+        },
+        {
+          "type": "tag",
+          "text": "BOBBIE",
+          "sub": "2 yaşında",
+          "color": "gold",
+          "size": 60,
+          "at": "line:0:0.45",
+          "follow": {
+            "actor": 2,
+            "x": 640,
+            "y": 1135,
+            "r": 110
+          }
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Brazier ailesi, köpekleri Bobbie ile Indiana'da akraba ziyaretindeydi.",
+          "cap": "Brazier ailesi, köpekleri *Bobbie* ile Indiana'da akraba ziyaretindeydi."
+        }
+      ]
+    },
+    {
+      "id": "kovalama",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#20182e"
+          ],
+          [
+            500,
+            "#4c3050"
+          ],
+          [
+            900,
+            "#b85a44"
+          ],
+          [
+            1100,
+            "#e89a5a"
+          ]
+        ],
+        "far": {
+          "type": "ridge",
+          "color": "#3a2238",
+          "y": 1150,
+          "amp": 20,
+          "f1": 0.004
+        },
+        "mid": {
+          "type": "houses",
+          "color": "#1a1224",
+          "y": 1200,
+          "xs": [
+            620,
+            860
+          ],
+          "snow": "#3a2a3a"
+        }
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          -20,
+          40
+        ]
+      },
+      "actors": [
+        {
+          "type": "lamp",
+          "x": 160,
+          "y": 1205,
+          "h": 330,
+          "color": "#0c0812"
+        },
+        {
+          "type": "truck",
+          "x": 330,
+          "y": 1205,
+          "h": 190,
+          "color": "#120c18",
+          "rim": "#ffb070"
+        },
+        {
+          "type": "husky",
+          "x": 560,
+          "y": 1210,
+          "h": 170,
+          "d": 1,
+          "color": "#1c120c",
+          "rim": "#ffd090",
+          "motion": "gallop",
+          "speed": 230,
+          "at": "line:0:0.45",
+          "factor": 0.9
+        },
+        {
+          "type": "husky",
+          "x": 300,
+          "y": 1215,
+          "h": 150,
+          "d": 1,
+          "color": "#0e0a10",
+          "rim": "#c08070",
+          "motion": "gallop",
+          "speed": 220,
+          "at": "line:0:0.55",
+          "factor": 0.9
+        },
+        {
+          "type": "husky",
+          "x": 170,
+          "y": 1215,
+          "h": 140,
+          "d": 1,
+          "color": "#0e0a10",
+          "rim": "#c08070",
+          "motion": "gallop",
+          "speed": 215,
+          "at": "line:0:0.62",
+          "factor": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "tag",
+          "text": "BENZİN İSTASYONU",
+          "x": 370,
+          "y": 820,
+          "size": 52,
+          "color": "white",
+          "at": 0.3
+        },
+        {
+          "type": "big",
+          "text": "KAYIP!",
+          "y": 520,
+          "size": 150,
+          "color": "red",
+          "at": "line:1"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.5",
+          "dur": 0.5,
+          "amp": 12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bir benzin istasyonunda, yerel köpekler Bobbie'yi kovaladı.",
+          "cap": "Bir *benzin istasyonunda* yerel köpekler Bobbie'yi kovaladı."
+        },
+        {
+          "tts": "Bobbie gözden kayboldu.",
+          "cap": "Bobbie *gözden kayboldu.*"
+        }
+      ]
+    },
+    {
+      "id": "arama",
+      "mood": "build",
+      "backdrop": "desert_sunset",
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pany": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "truck",
+          "x": 260,
+          "y": 1245,
+          "h": 170,
+          "color": "#140808",
+          "rim": "#ffcf80",
+          "speed": 90,
+          "at": "line:1"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KAYIP KÖPEK",
+          "sub": "ADI: BOBBIE · 1923 · temsili ilan",
+          "y": 520,
+          "size": 110,
+          "color": "red",
+          "stroke": 10,
+          "at": 0.3,
+          "until": "line:1"
+        },
+        {
+          "type": "tag",
+          "text": "BOBBIE YOK",
+          "x": 540,
+          "y": 1000,
+          "size": 56,
+          "color": "red",
+          "at": "line:1:0.5"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Günlerce aradılar, gazeteye ilan verdiler.",
+          "cap": "*Günlerce* aradılar, gazeteye ilan verdiler."
+        },
+        {
+          "tts": "Sonunda Oregon'a... onsuz döndüler.",
+          "cap": "Sonunda Oregon'a... *onsuz* döndüler."
+        }
+      ]
+    },
+    {
+      "id": "kis",
+      "mood": "tension",
+      "wind": 0.9,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#8fb4d8"
+          ],
+          [
+            700,
+            "#c9dcea"
+          ],
+          [
+            1150,
+            "#f2f5f8"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          600,
+          "#ffffff",
+          0.5,
+          0.8
+        ],
+        "far": {
+          "color": "#b8c8d8",
+          "amp": 220,
+          "y": 1000
+        },
+        "mid": {
+          "color": "#8ea2b8"
+        },
+        "ground": {
+          "color": "#e8eef4"
+        },
+        "fg": {
+          "color": "#cfd9e4",
+          "y": 1300
+        }
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          40,
+          -40
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "ŞUBAT 1924",
+          "y": 480,
+          "size": 120,
+          "color": "#1c2430",
+          "at": "line:1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1:0.9",
+          "length": 1.4
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Aylar geçti, kış geldi.",
+          "cap": "Aylar geçti, *kış* geldi."
+        },
+        {
+          "tts": "Ama şubat ayında... beklenmedik bir şey oldu.",
+          "cap": "Ama şubat ayında... *beklenmedik* bir şey oldu."
+        }
+      ]
+    },
+    {
+      "id": "donus",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "snow_village",
+        "sky": [
+          [
+            -200,
+            "#1a2236"
+          ],
+          [
+            800,
+            "#3a4a66"
+          ],
+          [
+            1150,
+            "#8a8aa0"
+          ]
+        ],
+        "glow": [
+          540,
+          1050,
+          600,
+          "#c0b0a0",
+          0.45,
+          0.5
+        ]
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          30,
+          -10
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 260,
+          "y": 1228,
+          "h": 380,
+          "d": 1,
+          "hat": "hat",
+          "arm": "down",
+          "color": "#0c0e16",
+          "rim": "#ffd9a0"
+        },
+        {
+          "type": "husky",
+          "x": 900,
+          "y": 1230,
+          "h": 170,
+          "d": -1,
+          "color": "#16100c",
+          "rim": "#ffd9a0",
+          "motion": "walk",
+          "speed": -70,
+          "factor": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "ŞUBAT 1924 · SILVERTON, OREGON",
+          "y": 300,
+          "dot": "gold",
+          "at": 0.2
+        },
+        {
+          "type": "big",
+          "text": "BOBBIE!",
+          "y": 560,
+          "size": 150,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.07
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Silverton'da ailenin karşısına sıska, kirli bir köpek çıktı.",
+          "cap": "Silverton'da ailenin karşısına *sıska, kirli* bir köpek çıktı."
+        },
+        {
+          "tts": "Bu... Bobbie'ydi.",
+          "cap": "Bu... Bobbie'ydi.",
+          "style": "big"
+        }
+      ]
+    },
+    {
+      "id": "patiler",
+      "mood": "build",
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#1a2438"
+          ],
+          [
+            500,
+            "#3e4a5e"
+          ],
+          [
+            900,
+            "#9a7a6a"
+          ],
+          [
+            1100,
+            "#d8b088"
+          ]
+        ],
+        "glow": [
+          540,
+          1060,
+          480,
+          "#ffd8b0",
+          0.5,
+          0.8
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          0,
+          0
+        ]
+      },
+      "actors": [
+        {
+          "type": "husky",
+          "x": 560,
+          "y": 1232,
+          "h": 300,
+          "d": 1,
+          "color": "#16100c",
+          "rim": "#ffd9a0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "tag",
+          "text": "AŞINMIŞ PATİLER",
+          "x": 560,
+          "y": 760,
+          "size": 56,
+          "color": "gold",
+          "ring": [
+            565,
+            1175,
+            165
+          ],
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 470,
+          "size": 120,
+          "color": "gold",
+          "at": "line:2",
+          "until": "end:-0.1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Patileri neredeyse kemiğe kadar aşınmıştı.",
+          "cap": "*Patileri* neredeyse kemiğe kadar aşınmıştı."
+        },
+        {
+          "tts": "Gerçekten tek başına mı gelmişti?",
+          "cap": "Gerçekten *tek başına* mı gelmişti?"
+        },
+        {
+          "tts": "Bunun gibi hikâyeler için takip et.",
+          "cap": "Bunun gibi hikâyeler için *takip et.*"
+        }
+      ]
+    },
+    {
+      "id": "rota",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "map_dark",
+        "map": {
+          "land": [
+            [
+              90,
+              520
+            ],
+            [
+              560,
+              520
+            ],
+            [
+              700,
+              560
+            ],
+            [
+              820,
+              600
+            ],
+            [
+              900,
+              560
+            ],
+            [
+              980,
+              540
+            ],
+            [
+              1010,
+              600
+            ],
+            [
+              970,
+              700
+            ],
+            [
+              960,
+              800
+            ],
+            [
+              900,
+              880
+            ],
+            [
+              930,
+              990
+            ],
+            [
+              900,
+              1005
+            ],
+            [
+              860,
+              930
+            ],
+            [
+              780,
+              935
+            ],
+            [
+              640,
+              950
+            ],
+            [
+              560,
+              1020
+            ],
+            [
+              500,
+              965
+            ],
+            [
+              380,
+              935
+            ],
+            [
+              220,
+              905
+            ],
+            [
+              150,
+              880
+            ],
+            [
+              110,
+              780
+            ],
+            [
+              70,
+              640
+            ],
+            [
+              90,
+              520
+            ]
+          ],
+          "river": [
+            [
+              720,
+              600
+            ],
+            [
+              700,
+              700
+            ],
+            [
+              690,
+              800
+            ],
+            [
+              700,
+              900
+            ],
+            [
+              690,
+              950
+            ]
+          ],
+          "coast_from": 0
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.05
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "route",
+          "points": [
+            [
+              780,
+              690,
+              "INDIANA"
+            ],
+            [
+              640,
+              700
+            ],
+            [
+              500,
+              670
+            ],
+            [
+              370,
+              650
+            ],
+            [
+              260,
+              630
+            ],
+            [
+              190,
+              610,
+              "SILVERTON"
+            ]
+          ],
+          "total": 4105,
+          "at": "line:0:0.3",
+          "dur_to": "line:1:0.8"
+        },
+        {
+          "type": "tag",
+          "text": "TANIKLAR",
+          "sub": "onu besleyen, gören insanlar",
+          "x": 470,
+          "y": 820,
+          "size": 56,
+          "color": "mint",
+          "at": "line:0:0.5"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Hayvan koruma derneği, yol boyunca onu besleyen tanıkları buldu.",
+          "cap": "Hayvan koruma derneği, yol boyunca onu *besleyen tanıkları* buldu."
+        },
+        {
+          "tts": "Bobbie, kış ortasında dört bin kilometreden fazla yürümüştü.",
+          "cap": "Bobbie, kış ortasında *4.000 km'den fazla* yürümüştü."
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "night_city",
+        "far": {
+          "type": "ridge",
+          "color": "#141a30",
+          "y": 1140,
+          "amp": 30,
+          "f1": 0.004
+        },
+        "mid": {
+          "type": "houses",
+          "color": "#0a0d18",
+          "y": 1225,
+          "xs": [
+            -60,
+            760,
+            930
+          ],
+          "snow": "#7e8aa6"
+        },
+        "ground": {
+          "type": "ridge",
+          "color": "#6e7a96",
+          "y": 1228,
+          "amp": 8
+        }
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pany": [
+          -10,
+          10
+        ]
+      },
+      "actors": [
+        {
+          "type": "husky",
+          "x": 600,
+          "y": 1236,
+          "h": 140,
+          "d": 1,
+          "color": "#0c0a10",
+          "rim": "#ffd9a0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "BOBBIE",
+          "sub": "Silverton, Oregon · 1924",
+          "y": 520,
+          "size": 170,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ailesi umudunu kesmişti... ama Bobbie eve giden yolu buldu.",
+          "cap": "Ailesi umudunu kesmişti... ama Bobbie *eve giden yolu* buldu."
+        },
+        {
+          "tts": "Yarın yeni bir hikâye için takip et.",
+          "cap": "Yarın yeni bir hikâye için *takip et.*"
+        }
+      ]
+    }
+  ]
+}

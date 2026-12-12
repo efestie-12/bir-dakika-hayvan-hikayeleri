@@ -4118,6 +4118,76 @@
     "images": 7
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "bobbie-harika-kopek",
+   "date": "2026-12-12",
+   "slot": "manual",
+   "title": "Köpekleri yolculukta kayboldu… aile eve onsuz döndü 🐕",
+   "category": "hayvan",
+   "hook": "ters-sonuc",
+   "subject": "Bobbie (Silverton'ın harika köpeği), Indiana-Oregon, 1923-1924",
+   "hook_text": "\"Bir köpek, evinden binlerce kilometre uzakta kayboldu.\" / \"Ailesi umudu kesti... o kesmedi.\"",
+   "topic": "Ağustos 1923'te Oregonlu Brazier ailesinin Indiana'daki akraba ziyaretinde, iki yaşındaki çoban köpeği melezi Bobbie'nin bir benzin istasyonunda yerel köpeklerce kovalanıp kaybolması; günlerce arama ve gazete ilanından sonra ailenin eve onsuz dönmesi; Şubat 1924'te Bobbie'nin sıska, tüyleri dökülmüş ve patileri kemiğe kadar aşınmış hâlde Silverton'a varması; Oregon'daki hayvan koruma derneğinin yol boyunca onu besleyen/gören tanıklarla yolculuğu doğrulaması (en az 4.105 km, kış ortası). Kesin mesafe (2.551/2.800/3.000 mil), ilk kimin gördüğü (kapı eşiği/caddedeki kız) ve kuyruk sallama anekdotu çelişkili/tek kaynaklı olduğu için kullanılmadı.",
+   "structure": "kronolojik yolculuk + gizem tonlu ters-sonuc: soğuk açılış (yalnız yürüyen köpek 'KAYBOLDU' / 'O VAZGEÇMEDİ') → Ağustos 1923 Indiana chip, aile ve Bobbie → benzin istasyonunda kovalama, 'KAYIP!' → temsili kayıp ilanı gazetesi, araba onsuz dönüyor → kışlık dağlar, ikinci kanca 'şubatta beklenmedik bir şey' → Şubat 1924 Silverton chip, köpek aileye yürüyor 'BOBBIE!' → aşınmış patiler halkası + soru + takip çağrısı → imza veri: map_dark rota Indiana→Silverton, 4.105 km sayacı, TANIKLAR → kapanış: umudu kesen aile / yolu bulan Bobbie, takip et",
+   "sources": [
+    "https://oregonencyclopedia.org/articles/bobbie_the_wonder_dog/",
+    "https://www.abc15.com/news/the-incredible-journey-of-silvertons-wonder-dog",
+    "https://en.wikipedia.org/wiki/Bobbie_the_Wonder_Dog"
+   ],
+   "style": {
+    "backdrops": [
+     "savanna_sunset",
+     "snow_village",
+     "station_dusk",
+     "desert_sunset",
+     "mountain_dawn",
+     "forest_dawn",
+     "map_dark",
+     "night_city"
+    ],
+    "actors": [
+     "husky",
+     "person",
+     "lamp",
+     "truck"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "tag",
+     "newspapers",
+     "route",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "dust",
+     "snow"
+    ],
+    "moods": [
+     "wonder",
+     "calm",
+     "tension",
+     "build",
+     "tension",
+     "warm",
+     "build",
+     "drive",
+     "resolve"
+    ],
+    "key": "Bm",
+    "voice": "ahmet",
+    "scenes": 9,
+    "opening_backdrop": "savanna_sunset",
+    "hook_overlay": [
+     "KAYBOLDU",
+     "O VAZGEÇMEDİ"
+    ],
+    "visual": "drawn",
+    "images": 0
+   },
+   "status": "hazırlandı"
   }
  ]
 }
