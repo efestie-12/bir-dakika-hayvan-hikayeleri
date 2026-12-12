@@ -761,5 +761,56 @@
   "height": 1920,
   "prompt": "A colossal brass balance scale floating in deep space. Its beam is strongly tilted: the right side is down and the left side is up. The left pan, raised high, holds the grey cratered Moon. The right pan, hanging much lower, holds an enormous spool of wound dark cable glowing orange at its edges. The heavy cable side clearly outweighs the Moon. The blue Earth glows at the bottom of the frame, stars all around. Only one scale with two pans.",
   "suffix": " Vertical 9:16 composition, the main action in the middle of the frame, top and bottom of the frame calmer. Photorealistic, cinematic, hyper-dramatic and slightly exaggerated, epic scale, deep navy-black space, vivid blue Earth, intense orange-gold fire and sparks, sharp detail. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
+ },
+ {
+  "name": "cover2_ref_a",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1088,
+  "height": 1920,
+  "prompt": "Use the reference image for the subject and colors: the same single braided steel cable snapping with glowing red-hot strands and orange-red sparks above the cloudy blue Earth. Change the composition: One single braided steel cable hangs perfectly vertical, seen from further away so it is thinner in the frame: it rises from the middle of the frame up into the depth of space, getting thinner with distance, and at the very top of the frame it is attached to one small but clearly visible distant orbital station counterweight glowing with tiny lights. Slightly below the middle of the frame the cable has snapped: the torn steel strands glow red-hot orange with a bright burst of orange-red sparks and molten droplets, and the lower part of the cable falls away below the break toward the Earth. The upper half of the frame is rich deep space: dense bright stars, a faint Milky Way band and soft violet-blue nebula glow. The bottom quarter of the frame is the curved blue Earth with white clouds and a thin glowing blue atmosphere line. One cable only, one station only.",
+  "suffix": " Vertical 9:16 composition. Photorealistic, cinematic, hyper-dramatic, epic sense of depth and scale, deep navy and violet-blue space, vivid blue Earth, intense orange-red fire and sparks, sharp detail. No text, no letters, no numbers, no logo, no brand, no markings, no watermark.",
+  "refs": [
+   "ref_cover_b_288x512.png"
+  ]
+ },
+ {
+  "name": "cover2_ref_b",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1088,
+  "height": 1920,
+  "prompt": "Use the reference image for the subject and colors: the same single braided steel cable snapping with glowing red-hot strands and orange-red sparks above the cloudy blue Earth. Change the composition: camera pulled back much further. One single braided steel cable hangs perfectly vertical, seen from further away so it is thinner in the frame: it rises from the middle of the frame up into the depth of space, getting thinner with distance, and at the very top of the frame it is attached to one small but clearly visible distant orbital station counterweight glowing with tiny lights. Slightly below the middle of the frame the cable has snapped: the torn steel strands glow red-hot orange with a bright burst of orange-red sparks and molten droplets, and the lower part of the cable falls away below the break toward the Earth. The upper half of the frame is rich deep space: dense bright stars, a faint Milky Way band and soft violet-blue nebula glow. The bottom quarter of the frame is the curved blue Earth with white clouds and a thin glowing blue atmosphere line. One cable only, one station only.",
+  "suffix": " Vertical 9:16 composition. Photorealistic, cinematic, hyper-dramatic, epic sense of depth and scale, deep navy and violet-blue space, vivid blue Earth, intense orange-red fire and sparks, sharp detail. No text, no letters, no numbers, no logo, no brand, no markings, no watermark.",
+  "refs": [
+   "ref_cover_b_288x512.png"
+  ]
+ },
+ {
+  "name": "cover2_a",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1088,
+  "height": 1920,
+  "prompt": "One single braided steel cable hangs perfectly vertical, seen from further away so it is thinner in the frame: it rises from the middle of the frame up into the depth of space, getting thinner with distance, and at the very top of the frame it is attached to one small but clearly visible distant orbital station counterweight glowing with tiny lights. Slightly below the middle of the frame the cable has snapped: the torn steel strands glow red-hot orange with a bright burst of orange-red sparks and molten droplets, and the lower part of the cable falls away below the break toward the Earth. The upper half of the frame is rich deep space: dense bright stars, a faint Milky Way band and soft violet-blue nebula glow. The bottom quarter of the frame is the curved blue Earth with white clouds and a thin glowing blue atmosphere line. One cable only, one station only.",
+  "suffix": " Vertical 9:16 composition. Photorealistic, cinematic, hyper-dramatic, epic sense of depth and scale, deep navy and violet-blue space, vivid blue Earth, intense orange-red fire and sparks, sharp detail. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
+ },
+ {
+  "name": "cover2_b",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1088,
+  "height": 1920,
+  "prompt": "Wide view from far away in orbit. One single braided steel cable hangs perfectly vertical, seen from further away so it is thinner in the frame: it rises from the middle of the frame up into the depth of space, getting thinner with distance, and at the very top of the frame it is attached to one small but clearly visible distant orbital station counterweight glowing with tiny lights. Slightly below the middle of the frame the cable has snapped: the torn steel strands glow red-hot orange with a bright burst of orange-red sparks and molten droplets, and the lower part of the cable falls away below the break toward the Earth. The upper half of the frame is rich deep space: dense bright stars, a faint Milky Way band and soft violet-blue nebula glow. The bottom quarter of the frame is the curved blue Earth with white clouds and a thin glowing blue atmosphere line. One cable only, one station only.",
+  "suffix": " Vertical 9:16 composition. Photorealistic, cinematic, hyper-dramatic, epic sense of depth and scale, deep navy and violet-blue space, vivid blue Earth, intense orange-red fire and sparks, sharp detail. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
+ },
+ {
+  "name": "cover2_c",
+  "model": "flux-2-dev",
+  "steps": 28,
+  "width": 1088,
+  "height": 1920,
+  "prompt": "One single braided steel cable hangs perfectly vertical, seen from further away so it is thinner in the frame: it rises from the middle of the frame up into the depth of space, getting thinner with distance, and at the very top of the frame it is attached to one small distant ring-shaped space station with glowing lights that the cable is hanging from. Slightly below the middle of the frame the cable has snapped: the torn steel strands glow red-hot orange with a bright burst of orange-red sparks and molten droplets, and the lower part of the cable falls away below the break toward the Earth. The upper half of the frame is rich deep space: dense bright stars, a faint Milky Way band and soft violet-blue nebula glow. The bottom quarter of the frame is the curved blue Earth with white clouds and a thin glowing blue atmosphere line. One cable only, one station only.",
+  "suffix": " Vertical 9:16 composition. Photorealistic, cinematic, hyper-dramatic, epic sense of depth and scale, deep navy and violet-blue space, vivid blue Earth, intense orange-red fire and sparks, sharp detail. No text, no letters, no numbers, no logo, no brand, no markings, no watermark."
  }
 ]
