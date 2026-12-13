@@ -1,0 +1,17 @@
+voice...
+ses: edge-tts tr-TR-AhmetNeural (istenen karma -> ahmet, hiz +0%; 18 istek, 0 onbellek)
+  total 55.1s
+images: 6/6 (cloudflare 6)
+rendering 9 scenes @ 30 fps...
+  done acilis
+  done av
+  done mikroskop
+  done pamuk
+  done dokumaci
+  done naylon
+  done uzay
+  done alay
+  done son
+music...
+kare kontrolü (cirt-cirt-pitrak.mp4): 1653 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 515 · en uzun durağan 24 kare (~0.8 sn) · tek kare tekrarı 101
+done -> out/cirt-cirt-pitrak.mp4  (174s)
