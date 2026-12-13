@@ -4254,6 +4254,72 @@
     "images": 6
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "cirt-cirt-pitrak",
+   "date": "2026-12-13",
+   "slot": "manual",
+   "title": "Ayakkabındaki cırt cırtın fikri… bir köpeğe takıldı 🐕",
+   "category": "tarih",
+   "hook": "kucuk-neden",
+   "subject": "Cırt cırtın (Velcro) doğuşu: George de Mestral, köpeğinin tüyündeki pıtraklar, Lyon dokumacısı, pamuktan naylona, İsviçre-Fransa, 1940'lar-1960'lar",
+   "hook_text": "\"Ayakkabının cırt cırtını açıyorsun.\" / \"Ama bu fikir... bir köpeğin tüyünden çıktı.\"",
+   "topic": "Cırt cırtın (Velcro) doğuşu: İsviçreli mühendis George de Mestral'in av köpeğiyle dağ dönüşünde paçalarına ve köpeğin tüyüne yapışan pıtrakları mikroskopla incelemesi, ilmeklere takılan minik kancaları görmesi; Lyon'da bir dokumacıyla kanca ve ilmek şeritleri yapması, uzmanların şüphesi; pamuk kancaların çabuk aşınması, yıllar süren denemeyle naylona geçiş; 1950'lerde patent ve 'velours+crochet' adı, modacıların çirkin bulması; 1960'larda Apollo görevlerinde kullanılması, NASA'nın icat ettiği efsanesinin yanlışlığı. Yürüyüş yılı (1941/1948), geliştirme süresi (sekiz yıl/on yıl), kesin patent yılı (1951 başvuru, 1954/1955), kızılötesi ışık yöntemi ve köpeğin ırkı çelişkili/tek kaynaklı olduğu için kullanılmadı.",
+   "structure": "adım adım format (ikinci tekil, şimdiki zaman, ~48 sn): kucuk-neden soğuk açılış (ayakkabının cırt cırtını açma 'CIRT CIRT' / 'KÖPEKTEN Mİ?', görsel) → İsviçre dağ yürüyüşü chip, sen de Mestral'sin, köpekle pıtrak dolu (görsel) → mikroskopta minik kancalar (görsel) → Lyon dokumacısı, kanca + ilmek, izleyici bağı 'çantandaki cırt cırt bu' (görsel) → bedel: pamuk aşınıyor (cracks) → yıllar sonra naylon + ikinci kanca 'asıl engel kumaş değil' (görsel) → 1950'ler patent, modacılar çirkin buluyor + takip çağrısı (%68) → uzay: Apollo, NASA icat etmedi → kancaya dönüş: ayakkabındaki cırt cırt bir köpeğin pıtrağından doğdu, takip et (görsel)",
+   "sources": [
+    "https://www.aps.org/apsnews/2004/02/death-george-mestral-velcro",
+    "https://www.wipo.int/fr/web/ip-advantage/w/stories/the-velcro-ip-story",
+    "https://lemelson.mit.edu/resources/george-de-mestral",
+    "https://www.history.com/articles/velcro-invention",
+    "https://www.invent.org/blog/inventors/walk-in-the-woods-velcro",
+    "https://www.livescience.com/34572-velcro.html",
+    "https://www.nb.admin.ch/snl/en/home/research/all-questions/velcro-space.html"
+   ],
+   "style": {
+    "backdrops": [
+     "station_dusk",
+     "mountain_dawn",
+     "plain_warm",
+     "plain_dark"
+    ],
+    "actors": [
+     "person",
+     "husky",
+     "rock",
+     "lamp"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "cracks",
+     "outro"
+    ],
+    "fx": [
+     "motes"
+    ],
+    "moods": [
+     "tension",
+     "wonder",
+     "build",
+     "build",
+     "tension",
+     "drive",
+     "tension",
+     "wonder",
+     "resolve"
+    ],
+    "key": "Gm",
+    "voice": "ahmet",
+    "scenes": 9,
+    "opening_backdrop": "station_dusk",
+    "hook_overlay": [
+     "CIRT CIRT",
+     "KÖPEKTEN Mİ?"
+    ],
+    "visual": "image",
+    "images": 6
+   },
+   "status": "hazırlandı"
   }
  ]
 }

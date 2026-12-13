@@ -1,0 +1,886 @@
+{
+  "slug": "cirt-cirt-pitrak",
+  "category": "tarih",
+  "hook": "kucuk-neden",
+  "subject": "Cırt cırtın (Velcro) doğuşu: George de Mestral, köpeğinin tüyündeki pıtraklar, Lyon dokumacısı, pamuktan naylona, İsviçre-Fransa, 1940'lar-1960'lar",
+  "voice": "karma",
+  "key": "Gm",
+  "visual": "image",
+  "image_style": {
+    "seed": 41955,
+    "subject": "one dried brown burdock burr, a round seed head about the size of a fingertip covered in dense tiny hooked spines",
+    "setting": "1940s Swiss mountains and French textile workshop, soft overcast daylight, natural wool and wood textures"
+  },
+  "youtube_title": "Ayakkabındaki cırt cırtın fikri… bir köpeğe takıldı 🐕",
+  "description": "Her gün çekip açtığın cırt cırtın arkasında bir av köpeği, bir mikroskop ve yıllarca süren bir deneme var. Peki o fikir nasıl ayakkabına kadar geldi?\n\nSen olsan herkesin güldüğü bir icattan vazgeçer miydin?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.aps.org/apsnews/2004/02/death-george-mestral-velcro\n- https://www.wipo.int/fr/web/ip-advantage/w/stories/the-velcro-ip-story\n- https://lemelson.mit.edu/resources/george-de-mestral\n- https://www.history.com/articles/velcro-invention\n- https://www.invent.org/blog/inventors/walk-in-the-woods-velcro\n- https://www.livescience.com/34572-velcro.html\n- https://www.nb.admin.ch/snl/en/home/research/all-questions/velcro-space.html\n\n#shorts #gerçekhikaye #icatlar #cırtcırt #velcro",
+  "tags": [
+    "cırt cırt",
+    "Velcro",
+    "George de Mestral",
+    "pıtrak",
+    "icatlar",
+    "İsviçre",
+    "Lyon",
+    "naylon",
+    "Apollo",
+    "tarih",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "George de Mestral": "Jorj dö Mestral",
+    "Mestral": "Mestral",
+    "Lyon": "Liyon",
+    "Velcro": "Velkro",
+    "NASA": "Nasa"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#14181e"
+          ],
+          [
+            700,
+            "#3a4250"
+          ],
+          [
+            1150,
+            "#9aa6b4"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          560,
+          "#dfe6ee",
+          0.45,
+          0.7
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1235,
+          "h": 340,
+          "arm": "hold",
+          "color": "#12161c",
+          "rim": "#dfe6ee",
+          "motion": "walk",
+          "speed": 25
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "CIRT CIRT",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "KÖPEKTEN Mİ?",
+          "y": 550,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ayakkabının cırt cırtını açıyorsun.",
+          "cap": "Ayakkabının *cırt cırtını* açıyorsun."
+        },
+        {
+          "tts": "Ama bu fikir... bir köpeğin tüyünden çıktı.",
+          "cap": "Ama bu fikir... *bir köpeğin tüyünden çıktı.*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up, face not visible: fingers pulling open the fuzzy hook-and-loop strap of a plain grey canvas sneaker resting on a light wooden floor, the two strips separating, soft overcast daylight from a window, close-up side view, strap centered in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "av",
+      "mood": "wonder",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#8fb4d8"
+          ],
+          [
+            700,
+            "#c9dcea"
+          ],
+          [
+            1150,
+            "#e8eef0"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          600,
+          "#ffffff",
+          0.4,
+          0.8
+        ],
+        "far": {
+          "color": "#8ea2b0"
+        },
+        "mid": {
+          "color": "#5a6e60"
+        },
+        "ground": {
+          "color": "#4a5a40"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "husky",
+          "x": 620,
+          "y": 1240,
+          "h": 200,
+          "d": -1,
+          "color": "#5a2e18"
+        },
+        {
+          "type": "person",
+          "x": 360,
+          "y": 1240,
+          "h": 380,
+          "hat": "hat",
+          "color": "#1c2430"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "İSVİÇRE · DAĞ YÜRÜYÜŞÜ",
+          "y": 300
+        },
+        {
+          "type": "big",
+          "text": "PITRAK DOLU",
+          "y": 470,
+          "size": 120,
+          "color": "gold",
+          "stroke": 8,
+          "at": "line:1:0.3"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:1:0.3"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sen mühendis George de Mestral'sin.",
+          "cap": "Sen mühendis *George de Mestral*'sin."
+        },
+        {
+          "tts": "Köpeğinle dağdan dönüyorsun; ikiniz de pıtrak dolu.",
+          "cap": "Köpeğinle dağdan dönüyorsun; ikiniz de *pıtrak dolu.*"
+        }
+      ],
+      "image": {
+        "prompt": "one pointer hunting dog with a short reddish-brown and white coat standing on a grassy mountain path, many small round {subject} stuck in the fur of its chest and legs, beside it the lower legs of a man in brown wool trousers also dotted with burrs, face not visible, {setting}, medium shot from the side, dog in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "mikroskop",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pany": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 680,
+          "y": 1215,
+          "h": 150,
+          "w": 480,
+          "color": "#2a2018",
+          "rim": "#ffc46a"
+        },
+        {
+          "type": "person",
+          "x": 320,
+          "y": 1215,
+          "h": 400,
+          "arm": "hold",
+          "coat": true,
+          "color": "#16120e",
+          "rim": "#ffc46a"
+        },
+        {
+          "type": "lamp",
+          "x": 900,
+          "y": 1068,
+          "h": 230
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "MİNİK KANCALAR",
+          "y": 400,
+          "size": 95,
+          "color": "gold",
+          "stroke": 8,
+          "at": "line:1:0.2"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.2",
+          "amount": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:1:0.2"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Pıtrağa mikroskopla bakıyorsun.",
+          "cap": "Pıtrağa *mikroskopla* bakıyorsun."
+        },
+        {
+          "tts": "Yüzlerce minik kanca, tüylere takılmış.",
+          "cap": "Yüzlerce *minik kanca*, tüylere takılmış."
+        }
+      ],
+      "image": {
+        "prompt": "extreme macro close-up of {subject}, its tiny curved hooked spines caught in soft loops of reddish-brown dog fur, shallow depth of field, soft overcast daylight, the burr and hooks centered in the upper middle of the frame, plain blurred light background"
+      }
+    },
+    {
+      "id": "dokumaci",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#120c06"
+          ],
+          [
+            900,
+            "#3a2814"
+          ],
+          [
+            1210,
+            "#4a3420"
+          ],
+          [
+            1215,
+            "#160e08"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          720,
+          560,
+          "#ffd890",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 560,
+          "y": 1215,
+          "h": 170,
+          "w": 440,
+          "color": "#2a2018",
+          "rim": "#ffd890"
+        },
+        {
+          "type": "person",
+          "x": 860,
+          "y": 1215,
+          "h": 390,
+          "arm": "hold",
+          "hat": "cap",
+          "d": -1,
+          "color": "#16120e",
+          "rim": "#ffd890"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "LYON · FRANSA · DOKUMACI",
+          "y": 300
+        },
+        {
+          "type": "big",
+          "text": "KANCA + İLMEK",
+          "y": 470,
+          "size": 95,
+          "color": "white",
+          "stroke": 8,
+          "at": "line:0:0.6"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bir dokumacıyla iki şerit yapıyorsun: kanca, ilmek.",
+          "cap": "Bir dokumacıyla iki şerit yapıyorsun: *kanca, ilmek.*"
+        },
+        {
+          "tts": "Çantandaki cırt cırt, tam olarak bu.",
+          "cap": "*Çantandaki cırt cırt*, tam olarak bu."
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up, face not visible: two hands of a weaver guiding off-white cotton threads on a small wooden hand loom, a narrow woven cotton tape coming off the loom, {setting}, close-up from above at an angle, loom and tape in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "pamuk",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#06080e"
+          ],
+          [
+            1000,
+            "#161a2a"
+          ],
+          [
+            1920,
+            "#0a0c14"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          520,
+          "#6a2a2a",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.08,
+          1.0
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "PAMUK",
+          "y": 520,
+          "size": 150,
+          "color": "white",
+          "at": 0.2
+        },
+        {
+          "type": "big",
+          "text": "AŞINIYOR",
+          "y": 720,
+          "size": 150,
+          "color": "red",
+          "at": "line:1:0.3"
+        },
+        {
+          "type": "cracks",
+          "x": 540,
+          "y": 930,
+          "n": 7,
+          "length": 380,
+          "seed": 11,
+          "dur": 0.5,
+          "at": "line:1:0.3"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1:0.3",
+          "dur": 0.5,
+          "amp": 14
+        }
+      ],
+      "sfx": [
+        {
+          "type": "crack",
+          "at": "line:1:0.3"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.3",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "İlk şeritler pamuktan.",
+          "cap": "İlk şeritler *pamuktan.*"
+        },
+        {
+          "tts": "Ama kancalar çabucak aşınıyor.",
+          "cap": "Ama kancalar *çabucak aşınıyor.*"
+        }
+      ]
+    },
+    {
+      "id": "naylon",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0c10"
+          ],
+          [
+            900,
+            "#22262e"
+          ],
+          [
+            1210,
+            "#30343c"
+          ],
+          [
+            1215,
+            "#0e1014"
+          ],
+          [
+            1920,
+            "#08090c"
+          ]
+        ],
+        "glow": [
+          540,
+          720,
+          520,
+          "#cfe0f0",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1215,
+          "h": 160,
+          "w": 460,
+          "color": "#1c2028",
+          "rim": "#cfe0f0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "NAYLON",
+          "y": 400,
+          "size": 150,
+          "color": "gold",
+          "stroke": 8,
+          "at": "line:0:0.6"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.6",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Yıllarca deniyorsun; cevap naylon.",
+          "cap": "Yıllarca deniyorsun; cevap *naylon.*"
+        },
+        {
+          "tts": "Ama asıl engel, kumaş değil.",
+          "cap": "Ama asıl engel, *kumaş değil.*"
+        }
+      ],
+      "image": {
+        "prompt": "extreme macro close-up of two narrow white fabric strips pressed together by two fingertips, one strip covered in dense tiny glossy curved nylon hooks, the other in soft fuzzy loops, soft overcast daylight, the strips centered in the upper middle of the frame, plain blurred grey background"
+      }
+    },
+    {
+      "id": "alay",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#0a0608"
+          ],
+          [
+            1000,
+            "#24141a"
+          ],
+          [
+            1920,
+            "#0c0808"
+          ]
+        ],
+        "glow": [
+          540,
+          640,
+          520,
+          "#8a3a4a",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ]
+      },
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1950'LER · PATENT · VELCRO",
+          "y": 300
+        },
+        {
+          "type": "big",
+          "text": "ÇİRKİN!",
+          "y": 560,
+          "size": 150,
+          "color": "red",
+          "at": "line:0:0.6",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 560,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "until": "end:-0.1"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.4,
+          "amp": 10
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Patent alıyorsun; modacılar onu çirkin buluyor.",
+          "cap": "Patent alıyorsun; modacılar onu *çirkin* buluyor."
+        },
+        {
+          "tts": "Böyle hikâyeler her gün burada. Takip et.",
+          "cap": "Böyle hikâyeler her gün burada. *Takip et.*"
+        }
+      ]
+    },
+    {
+      "id": "uzay",
+      "mood": "wonder",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#02030a"
+          ],
+          [
+            1920,
+            "#0a0f22"
+          ]
+        ],
+        "stars": 380,
+        "glow": [
+          300,
+          500,
+          500,
+          "#22306a",
+          0.6,
+          1.0
+        ],
+        "sun": [
+          800,
+          600,
+          110,
+          "#c9ccd6"
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          -15,
+          15
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "UZAYDA",
+          "y": 380,
+          "size": 150,
+          "color": "white",
+          "at": 0.3
+        },
+        {
+          "type": "big",
+          "text": "NASA İCAT ETMEDİ",
+          "y": 820,
+          "size": 95,
+          "color": "gold",
+          "at": "line:1:0.3"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.3",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sonra Apollo görevlerinde eşyaları o tutuyor.",
+          "cap": "Sonra *Apollo* görevlerinde eşyaları o tutuyor."
+        },
+        {
+          "tts": "Ama onu NASA icat etmedi.",
+          "cap": "Ama onu *NASA icat etmedi.*"
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#3a2a18"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          520,
+          "#ffe0a0",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "BİR PITRAK",
+          "sub": "KÖPEK · MİKROSKOP · NAYLON",
+          "y": 440,
+          "size": 120,
+          "color": "gold",
+          "stroke": 8,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:0:0.6",
+          "y": 780,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ayakkabındaki cırt cırt, bir köpeğin pıtrağından doğdu. Takip et.",
+          "cap": "Ayakkabındaki cırt cırt, *bir köpeğin pıtrağından* doğdu. *Takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject} lying on a light wooden floor right beside a plain grey canvas sneaker with its fuzzy hook-and-loop strap open, soft overcast daylight from a window, low close-up side view, burr and strap in the upper middle of the frame"
+      }
+    }
+  ]
+}
