@@ -1,0 +1,60 @@
+{
+ "visual": "image",
+ "scenes": 6,
+ "used": 6,
+ "counts": {
+  "cloudflare": 6
+ },
+ "fallback_all": false,
+ "seconds": 11.4,
+ "details": [
+  {
+   "scene": 0,
+   "id": "acilis",
+   "seed": 41955,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "371cb78d4255a7f5.jpg"
+  },
+  {
+   "scene": 1,
+   "id": "av",
+   "seed": 41956,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "2b8518647caad3f6.jpg"
+  },
+  {
+   "scene": 2,
+   "id": "mikroskop",
+   "seed": 41957,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "2039af4d9715cf33.jpg"
+  },
+  {
+   "scene": 3,
+   "id": "dokumaci",
+   "seed": 41958,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "56fd43df4012100d.jpg"
+  },
+  {
+   "scene": 5,
+   "id": "naylon",
+   "seed": 41960,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "8cfbaa4112e488dc.jpg"
+  },
+  {
+   "scene": 8,
+   "id": "son",
+   "seed": 41963,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "95d2e8ae61d72faa.jpg"
+  }
+ ]
+}
