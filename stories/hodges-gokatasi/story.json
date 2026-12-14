@@ -1,0 +1,1091 @@
+{
+  "slug": "hodges-gokatasi",
+  "category": "hayatta-kalma",
+  "hook": "gizem",
+  "subject": "Ann Hodges ve Sylacauga göktaşı, Alabama, 1954",
+  "voice": "karma",
+  "key": "Cm",
+  "youtube_title": "Kanepede uyurken tavanı bir şey deldi… peki neydi? 🏠",
+  "description": "1954'te Alabama'da bir kadın öğle uykusundayken evinin tavanını bir şey deldi. Asıl şaşırtıcı olan, ardından gelenlerdi.\n\nSen olsan o taşı kime verirdin?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.smithsonianmag.com/smithsonian-institution/1954-extraterrestrial-bruiser-shocked-alabama-woman-180973646/\n- https://encyclopediaofalabama.org/article/hodges-meteorite-strike-sylacauga-aerolite/\n- https://beacons.museums.ua.edu/?p=299\n- https://en.wikipedia.org/wiki/Ann_Elizabeth_Fowler_Hodges\n\n#shorts #gerçekhikaye #göktaşı #alabama #uzay",
+  "tags": [
+    "Ann Hodges",
+    "Hodges göktaşı",
+    "Sylacauga göktaşı",
+    "Sylacauga",
+    "Alabama",
+    "1954",
+    "göktaşı",
+    "meteor",
+    "hayatta kalma",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Ann": "En",
+    "Hodges": "Hacız",
+    "Sylacauga": "Silıkoga"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "wonder",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#2e2014"
+          ],
+          [
+            352,
+            "#5a4028"
+          ],
+          [
+            356,
+            "#080604"
+          ],
+          [
+            366,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 600,
+          "y": 1215,
+          "h": 110,
+          "w": 500,
+          "color": "#1a120a",
+          "rim": "#ffc46a"
+        },
+        {
+          "type": "rock",
+          "x": 170,
+          "y": 1215,
+          "h": 200,
+          "w": 150,
+          "color": "#140e08",
+          "rim": "#ffc46a"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "ÖĞLE UYKUSU",
+          "y": 520,
+          "size": 120,
+          "color": "white",
+          "at": 0,
+          "until": "line:1",
+          "stroke": 9
+        },
+        {
+          "type": "big",
+          "text": "TAVAN DELİNDİ",
+          "y": 520,
+          "size": 100,
+          "color": "gold",
+          "at": "line:1",
+          "stroke": 9
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1",
+          "dur": 0.5,
+          "amp": 16
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        },
+        {
+          "type": "crack",
+          "at": "line:1:0.3"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Öğleden sonra kanepede uyukluyorsun.",
+          "cap": "Öğleden sonra *kanepede* uyukluyorsun."
+        },
+        {
+          "tts": "Ve tavan... delindi.",
+          "cap": "Ve tavan... delindi.",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "wide interior shot of a small 1950s American living room in warm afternoon light, a worn floral sofa with a rumpled blanket and a pillow, directly above it a ragged round hole in the plaster ceiling with splintered wooden beams and falling dust, bright daylight pouring through the hole, a vintage wooden radio cabinet with a plain cloth grille on a side table, the room is empty, sofa and hole centered in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "isabet",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#2a1d12"
+          ],
+          [
+            352,
+            "#4e3824"
+          ],
+          [
+            356,
+            "#060403"
+          ],
+          [
+            366,
+            "#0a0806"
+          ],
+          [
+            900,
+            "#231a12"
+          ],
+          [
+            1210,
+            "#33281c"
+          ],
+          [
+            1215,
+            "#100b07"
+          ],
+          [
+            1920,
+            "#080604"
+          ]
+        ],
+        "glow": [
+          420,
+          520,
+          560,
+          "#e8b070",
+          0.45,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ],
+        "pan": [
+          40,
+          -40
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 640,
+          "y": 1215,
+          "h": 110,
+          "w": 500,
+          "color": "#1a120a",
+          "rim": "#ffc46a"
+        },
+        {
+          "type": "rock",
+          "x": 170,
+          "y": 1215,
+          "h": 200,
+          "w": 150,
+          "color": "#140e08",
+          "rim": "#ffc46a"
+        },
+        {
+          "type": "rock",
+          "x": 335,
+          "y": 1215,
+          "h": 55,
+          "w": 80,
+          "color": "#050505",
+          "rim": "#ff9a4a",
+          "at": "line:1:0.6"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "30 KASIM 1954 · ALABAMA, ABD",
+          "y": 540,
+          "dot": "gold",
+          "at": 0.2
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1:0.3",
+          "dur": 0.4,
+          "amp": 12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1:0.3",
+          "gain": 0.7
+        },
+        {
+          "type": "tom",
+          "at": "line:1:0.6"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bir taş çatıyı deliyor.",
+          "cap": "Bir *taş* çatıyı deliyor."
+        },
+        {
+          "tts": "Radyoya çarpıp sana sekiyor.",
+          "cap": "*Radyoya* çarpıp *sana* sekiyor."
+        }
+      ],
+      "image": {
+        "prompt": "low-angle close shot of {subject} resting on a worn wooden floor beside the base of a vintage wooden radio cabinet with a cracked side, plaster chunks and dust scattered around, a ragged hole in the ceiling far above letting in a shaft of light, {setting}, stone and radio centered in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "morluk",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "glow": [
+          540,
+          900,
+          600,
+          "#5a2418",
+          0.6,
+          1.0
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#0a0b10",
+          "y": 1150
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          20,
+          -20
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "≈ 4 KİLO",
+          "y": 420,
+          "size": 150,
+          "color": "white",
+          "at": 0.2
+        },
+        {
+          "type": "big",
+          "text": "MOSMOR",
+          "sub": "kalçada kocaman bir morluk",
+          "y": 640,
+          "size": 120,
+          "color": "red",
+          "at": "line:0:0.55"
+        },
+        {
+          "type": "big",
+          "text": "NEREDEN?",
+          "y": 860,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.25,
+          "gain": 0.6
+        },
+        {
+          "type": "tom",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Dört kiloya yakın, kalçan mosmor.",
+          "cap": "*4 kiloya* yakın, kalçan *mosmor.*"
+        },
+        {
+          "tts": "Peki nereden geldi?",
+          "cap": "Peki *nereden* geldi?"
+        }
+      ]
+    },
+    {
+      "id": "ates-topu",
+      "mood": "build",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#3a6a9e"
+          ],
+          [
+            700,
+            "#7aa6cc"
+          ],
+          [
+            1150,
+            "#d8e4ea"
+          ]
+        ],
+        "glow": [
+          800,
+          470,
+          240,
+          "#ff7a20",
+          0.95,
+          1.0
+        ],
+        "sun": [
+          800,
+          470,
+          38,
+          "#ffd27a"
+        ],
+        "far": {
+          "type": "spruce",
+          "color": "#4a6a5a",
+          "y": 1120
+        },
+        "mid": {
+          "type": "houses",
+          "color": "#1a2224",
+          "y": 1210,
+          "xs": [
+            620,
+            880
+          ]
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#3a4a2a",
+          "y": 1215
+        },
+        "fg": {
+          "color": "#26301c",
+          "y": 1300
+        }
+      },
+      "fx": [
+        "embers"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          -30,
+          10
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 170,
+          "y": 1222,
+          "h": 360,
+          "d": 1,
+          "hat": "hat",
+          "arm": "point",
+          "color": "#14181a"
+        },
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1222,
+          "h": 330,
+          "d": 1,
+          "hat": "none",
+          "arm": "down",
+          "color": "#181c1e"
+        },
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1222,
+          "h": 345,
+          "d": 1,
+          "hat": "cap",
+          "arm": "point",
+          "color": "#121618"
+        }
+      ],
+      "overlays": [],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.3
+        },
+        {
+          "type": "riser",
+          "at": "end:-0.1",
+          "length": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kasaba, gökte bir ateş topu görmüş.",
+          "cap": "Kasaba, gökte bir *ateş topu* görmüş."
+        }
+      ],
+      "image": {
+        "prompt": "wide shot of a small southern American town in clear daylight: a blazing orange fireball with a long glowing smoke trail streaking across a blue sky above the rooftops of small wooden houses and tall pine trees, {setting}, fireball in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "goktasi",
+      "mood": "wonder",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#02030a"
+          ],
+          [
+            1920,
+            "#0a0f22"
+          ]
+        ],
+        "stars": 380,
+        "glow": [
+          300,
+          500,
+          500,
+          "#22306a",
+          0.6,
+          1.0
+        ],
+        "sun": [
+          900,
+          760,
+          160,
+          "#3b6ea8"
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "GÖKTAŞI",
+          "y": 470,
+          "size": 150,
+          "color": "gold",
+          "at": "line:0:0.5"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.5",
+          "amount": 0.07
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.5",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bu taş... bir göktaşı.",
+          "cap": "Bu taş... bir *göktaşı.*"
+        }
+      ],
+      "image": {
+        "prompt": "a glowing dark rock the size of a boulder blazing with orange fire and a long smoke trail, falling through the upper atmosphere toward the curved blue edge of the Earth below, black starry space above, the burning rock centered in the upper middle of the frame, wide shot"
+      }
+    },
+    {
+      "id": "kalabalik",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "snow_village",
+        "sky": [
+          [
+            -200,
+            "#2a2240"
+          ],
+          [
+            700,
+            "#6a4a5e"
+          ],
+          [
+            1150,
+            "#d89a70"
+          ]
+        ],
+        "glow": [
+          700,
+          1080,
+          600,
+          "#ffc080",
+          0.45,
+          0.5
+        ],
+        "far": {
+          "type": "spruce",
+          "color": "#3a3040",
+          "y": 1110
+        },
+        "mid": {
+          "type": "houses",
+          "color": "#1a1420",
+          "y": 1210,
+          "xs": [
+            700
+          ],
+          "snow": "#3a2a30"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#2a2228",
+          "y": 1215
+        },
+        "fg": {
+          "color": "#1a1418",
+          "y": 1290
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 120,
+          "y": 1225,
+          "h": 350,
+          "d": 1,
+          "hat": "hat",
+          "arm": "hold",
+          "color": "#100c12",
+          "rim": "#ffc080"
+        },
+        {
+          "type": "person",
+          "x": 230,
+          "y": 1225,
+          "h": 320,
+          "d": 1,
+          "hat": "none",
+          "color": "#120e14",
+          "rim": "#ffc080"
+        },
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1225,
+          "h": 365,
+          "d": 1,
+          "hat": "hat",
+          "arm": "point",
+          "color": "#0e0a10",
+          "rim": "#ffc080"
+        },
+        {
+          "type": "person",
+          "x": 440,
+          "y": 1225,
+          "h": 330,
+          "d": 1,
+          "hat": "cap",
+          "arm": "hold",
+          "color": "#120e14",
+          "rim": "#ffc080"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "ASIL KAVGA",
+          "y": 480,
+          "size": 120,
+          "color": "red",
+          "at": "line:1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kapın meraklıyla doluyor.",
+          "cap": "Kapın *meraklıyla* doluyor."
+        },
+        {
+          "tts": "Ama asıl kavga şimdi başlıyor.",
+          "cap": "Ama *asıl kavga* şimdi başlıyor."
+        }
+      ],
+      "image": {
+        "prompt": "a group of townspeople seen from behind, men in dark hats and plain jackets and women in simple dresses, standing close together on a dirt road in front of a small white wooden house, faces not visible, late afternoon golden light, tall pine trees in the distance, {setting}, the crowd in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "ev-sahibi",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#141a30"
+          ],
+          [
+            600,
+            "#2e3656"
+          ],
+          [
+            1000,
+            "#7a6a8a"
+          ],
+          [
+            1150,
+            "#c89a8a"
+          ]
+        ],
+        "glow": [
+          540,
+          1080,
+          500,
+          "#e0b0a0",
+          0.45,
+          0.6
+        ],
+        "far": {
+          "type": "ridge",
+          "color": "#2a2440",
+          "y": 1140,
+          "amp": 20,
+          "f1": 0.004
+        },
+        "mid": {
+          "type": "houses",
+          "color": "#141020",
+          "y": 1205,
+          "xs": [
+            60,
+            1000
+          ],
+          "snow": "#3a3050"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          25,
+          -25
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 270,
+          "y": 1205,
+          "h": 380,
+          "d": 1,
+          "hat": "none",
+          "arm": "down",
+          "color": "#0c0a12",
+          "rim": "#ffd0b0"
+        },
+        {
+          "type": "person",
+          "x": 810,
+          "y": 1205,
+          "h": 390,
+          "d": -1,
+          "hat": "none",
+          "arm": "point",
+          "color": "#0c0a12",
+          "rim": "#ffd0b0"
+        },
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1205,
+          "h": 55,
+          "w": 80,
+          "color": "#050505",
+          "rim": "#ff9a4a"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KİMİN?",
+          "y": 380,
+          "size": 130,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:1",
+          "until": "line:2"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 470,
+          "size": 120,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:2",
+          "until": "end:-0.1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ev sahiben taşı istiyor.",
+          "cap": "*Ev sahiben* taşı istiyor."
+        },
+        {
+          "tts": "Sence kimin?",
+          "cap": "Sence *kimin?*"
+        },
+        {
+          "tts": "Böyle hikâyeler için takip et.",
+          "cap": "Böyle hikâyeler için *takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up, faces not visible: two hands reaching toward {subject} resting on a plain wooden table, one hand coming from the left edge of the frame and one from the right edge, warm lamp light, the stone centered in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "uzlasma",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0806"
+          ],
+          [
+            1210,
+            "#2a1e12"
+          ],
+          [
+            1215,
+            "#0e0a06"
+          ],
+          [
+            1920,
+            "#080604"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          420,
+          "#ffd890",
+          0.6,
+          1.4
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          -15,
+          15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "500 $",
+          "sub": "uzlaşma",
+          "y": 520,
+          "size": 190,
+          "color": "gold",
+          "stroke": 10,
+          "at": 0.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Beş yüz dolarlık uzlaşmayla ev sahibi vazgeçiyor.",
+          "cap": "*Beş yüz dolarlık* uzlaşmayla ev sahibi vazgeçiyor."
+        }
+      ]
+    },
+    {
+      "id": "muze",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0806"
+          ],
+          [
+            1210,
+            "#2a1e12"
+          ],
+          [
+            1215,
+            "#0e0a06"
+          ],
+          [
+            1920,
+            "#080604"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          420,
+          "#ffd890",
+          0.6,
+          1.4
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          -20,
+          10
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1215,
+          "h": 200,
+          "w": 230,
+          "color": "#1c140c",
+          "rim": "#ffd890"
+        },
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1018,
+          "h": 60,
+          "w": 90,
+          "color": "#050505",
+          "rim": "#ff9a4a"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "MÜZE · 1956",
+          "y": 420,
+          "size": 110,
+          "color": "gold",
+          "stroke": 9,
+          "at": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sonra müzeye bağışlıyorsun.",
+          "cap": "Sonra *müzeye* bağışlıyorsun."
+        }
+      ],
+      "image": {
+        "prompt": "{subject} resting on a small wooden pedestal in a quiet museum gallery, warm spotlight from above, softly blurred glass display cases in the background, the gallery is empty, {setting}, the stone and pedestal centered in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "final",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "night_city",
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "houses",
+          "color": "#0a0d18",
+          "y": 1225,
+          "xs": [
+            -80,
+            760
+          ],
+          "snow": "#2a3040"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#0e1220",
+          "y": 1228
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.06,
+          1.0
+        ],
+        "pan": [
+          -15,
+          15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "ANN HODGES",
+          "sub": "Sylacauga, Alabama · 1954",
+          "y": 560,
+          "size": 115,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1",
+          "y": 930,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Göktaşının yaraladığı bilinen ilk insan, kanepede uyuyordu.",
+          "cap": "Göktaşının yaraladığı bilinen *ilk insan*, kanepede uyuyordu."
+        },
+        {
+          "tts": "Tavana bir bak ve takip et.",
+          "cap": "Tavana bir bak ve *takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "view looking straight up at a ragged round hole in an old plaster ceiling with splintered wooden beams, a patch of deep blue dusk sky visible through the hole, warm lamplight on the cracked plaster edges, the hole centered in the upper middle of the frame"
+      }
+    }
+  ],
+  "visual": "image",
+  "image_style": {
+    "seed": 24680,
+    "subject": "a dark charcoal-grey rough stone about the size of a grapefruit with a dull pitted surface",
+    "setting": "1950s rural Alabama, small wooden houses, warm afternoon light"
+  }
+}

@@ -4320,6 +4320,73 @@
     "images": 6
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "hodges-gokatasi",
+   "date": "2026-12-14",
+   "slot": "manual",
+   "title": "Kanepede uyurken tavanı bir şey deldi… peki neydi? 🏠",
+   "category": "hayatta-kalma",
+   "hook": "gizem",
+   "subject": "Ann Hodges ve Sylacauga göktaşı, Alabama, 1954",
+   "hook_text": "\"Öğleden sonra kanepede uyukluyorsun.\" / \"Ve tavan... delindi.\"",
+   "topic": "30 Kasım 1954'te Alabama Sylacauga'da kanepede uyuyan Ann Hodges'ın evinin çatısını delen yaklaşık 3,9 kiloluk taşın radyoya çarpıp ona isabet etmesi (kalçada morluk); kasabanın ateş topu görmesi, Hava Kuvvetleri'nin taşın göktaşı olduğunu doğrulaması, eve meraklıların akın etmesi; ev sahibi Birdie Guy'ın taşı istemesi, 500 dolarlık uzlaşma ve 1956'da Alabama Doğa Tarihi Müzesi'ne bağış; doğrudan isabet aldığı bilinen tek insan. Saat (12.46/14.46), sonraki hayatı, satış fiyatı (25 $) ve McKinney parçası çelişkili/kısa format nedeniyle kullanılmadı.",
+   "structure": "ikinci tekil (sen Ann'sin), gizem → çözüm, ~39 sn: soğuk açılış öğle uykusu/kanepe 'ÖĞLE UYKUSU' / 'TAVAN DELİNDİ' (tavan çatlağı) → 30 Kasım 1954 Alabama chip, taş çatıyı deler, radyoya çarpıp sana seker (RADYO/TAŞ etiketleri) → imza veri: plain_dark '≈ 4 KİLO' / 'MOSMOR' / 'NEREDEN?' → kasaba gökte ateş topu görür (halka) → uzay sahnesi 'GÖKTAŞI' → kapıda meraklılar + ikinci kanca 'ASIL KAVGA' → ev sahibi taşı istiyor, 'SEN' / 'EV SAHİBİ' / 'KİMİN?' + 'Sence kimin?' + takip çağrısı → 500 $ ve müze 1956 → kapanış: göktaşının vurduğu bilinen tek insan kanepede uyuyordu, tavana bak ve takip et",
+   "sources": [
+    "https://www.smithsonianmag.com/smithsonian-institution/1954-extraterrestrial-bruiser-shocked-alabama-woman-180973646/",
+    "https://encyclopediaofalabama.org/article/hodges-meteorite-strike-sylacauga-aerolite/",
+    "https://beacons.museums.ua.edu/?p=299",
+    "https://en.wikipedia.org/wiki/Ann_Elizabeth_Fowler_Hodges"
+   ],
+   "style": {
+    "backdrops": [
+     "plain_warm",
+     "plain_dark",
+     "forest_dawn",
+     "snow_village",
+     "station_dusk",
+     "night_city"
+    ],
+    "actors": [
+     "rock",
+     "person"
+    ],
+    "overlays": [
+     "big",
+     "tag",
+     "cracks",
+     "chip",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "motes",
+     "dust",
+     "embers"
+    ],
+    "moods": [
+     "wonder",
+     "tension",
+     "data",
+     "build",
+     "wonder",
+     "tension",
+     "drive",
+     "warm",
+     "resolve"
+    ],
+    "key": "Cm",
+    "voice": "emel",
+    "scenes": 9,
+    "opening_backdrop": "plain_warm",
+    "hook_overlay": [
+     "ÖĞLE UYKUSU",
+     "TAVAN DELİNDİ"
+    ],
+    "visual": "drawn",
+    "images": 0
+   },
+   "status": "hazırlandı"
   }
  ]
 }
