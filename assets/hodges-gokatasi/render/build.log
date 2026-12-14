@@ -1,0 +1,18 @@
+voice...
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +0%; 19 istek, 0 onbellek)
+  total 43.5s
+images: 8/8 (cloudflare 8)
+rendering 10 scenes @ 30 fps...
+  done morluk
+  done isabet
+  done goktasi
+  done ates-topu
+  done acilis
+  done kalabalik
+  done ev-sahibi
+  done muze
+  done uzlasma
+  done final
+music...
+kare kontrolü (hodges-gokatasi.mp4): 1306 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 286 · en uzun durağan 11 kare (~0.4 sn) · tek kare tekrarı 79
+done -> out/hodges-gokatasi.mp4  (147s)
