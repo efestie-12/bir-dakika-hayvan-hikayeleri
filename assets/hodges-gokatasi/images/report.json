@@ -1,0 +1,76 @@
+{
+ "visual": "image",
+ "scenes": 8,
+ "used": 8,
+ "counts": {
+  "cloudflare": 8
+ },
+ "fallback_all": false,
+ "seconds": 14.8,
+ "details": [
+  {
+   "scene": 0,
+   "id": "acilis",
+   "seed": 24680,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "e2e02109469dae1a.jpg"
+  },
+  {
+   "scene": 1,
+   "id": "isabet",
+   "seed": 24681,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "20de525dd100f53b.jpg"
+  },
+  {
+   "scene": 3,
+   "id": "ates-topu",
+   "seed": 24683,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "8e0718840b024146.jpg"
+  },
+  {
+   "scene": 4,
+   "id": "goktasi",
+   "seed": 24684,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "1f61e8fd2e049947.jpg"
+  },
+  {
+   "scene": 5,
+   "id": "kalabalik",
+   "seed": 24685,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "c1c1c74c2e8d26e0.jpg"
+  },
+  {
+   "scene": 6,
+   "id": "ev-sahibi",
+   "seed": 24686,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "865e71b31a7d42cd.jpg"
+  },
+  {
+   "scene": 8,
+   "id": "muze",
+   "seed": 24688,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "c9a90b02e2e69ee7.jpg"
+  },
+  {
+   "scene": 9,
+   "id": "final",
+   "seed": 24689,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "145300f140633720.jpg"
+  }
+ ]
+}
