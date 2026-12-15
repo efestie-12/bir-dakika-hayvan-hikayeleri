@@ -444,11 +444,12 @@
         {
           "type": "big",
           "text": "TAKİP ET",
-          "y": 700,
+          "y": 400,
           "size": 120,
           "color": "gold",
           "at": "line:1",
-          "until": "end:-0.1"
+          "until": "end:-0.1",
+          "stroke": 9
         }
       ],
       "sfx": [
@@ -596,12 +597,13 @@
       ],
       "overlays": [
         {
-          "type": "title",
-          "text": "BENTLEY",
-          "sub": "VERMONT · 1885",
-          "y": 470,
-          "size": 150,
+          "type": "big",
+          "text": "WILSON BENTLEY",
+          "sub": "Vermont · 1885",
+          "y": 400,
+          "size": 100,
           "color": "gold",
+          "stroke": 10,
           "at": 0.4
         },
         {
