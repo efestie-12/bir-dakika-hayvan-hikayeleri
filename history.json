@@ -4387,6 +4387,70 @@
     "images": 0
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "kar-tanesi-bentley",
+   "date": "2026-12-15",
+   "slot": "manual",
+   "title": "Kar tanesi eriyor… bir çiftçi onu yakalamak istedi ❄️",
+   "category": "doga",
+   "hook": "ters-sonuc",
+   "subject": "Wilson 'Snowflake' Bentley, kar tanesi fotoğrafı, Jericho, Vermont, 1885",
+   "hook_text": "\"Montunun koluna bir kar tanesi konuyor. Bakarken eriyor.\" / \"Bir çiftçi çocuğu... onu yakalamak istedi.\"",
+   "topic": "Vermont'ta çiftçi Wilson Bentley'nin 15 yaşında annesinin verdiği eski mikroskopla kar tanelerini çizmeye çalışması, eriyip gitmeleri; mikroskoba kamera bağlaması, soğuk/ısıtılmamış odada tüyle taşıma, yıllar süren deneme ve 15 Ocak 1885'te tek bir kar tanesini fotoğraflaması; 46 yılda 5.000'den fazla kar kristali, iki aynısını hiç bulamaması, 'eriyen desen sonsuza dek kaybolur' görüşü. 'İlk fotoğraf' iddiası (Flögel 1879), siyah kadife/nefes tutma, kameranın fiyatı, babanın tutumu, pozlama süresi ve 'hiçbir iki kar tanesi aynı değildir' genellemesi tartışmalı/tek kaynaklı olduğu için kullanılmadı.",
+   "structure": "kronolojik deneme-yanılma yolculuğu (üçüncü tekil, şimdiki zaman, ~42-47 sn): izleyici merkezli ters-sonuc açılış (montunun koluna düşen kar tanesi eriyor 'ERİYOR' / 'YAKALANIR MI?', makro görsel) → Vermont 1880 chip, annesinin mikroskobu, çizim bitmeden eriyor → mikroskop+kamera, sıcakta eriyor → soğuk oda, tüyle taşıma + ikinci kanca 'denemeler yıllar sürüyor' → 15 Ocak 1885 chip, cam plakada tek kar tanesi + takip çağrısı (%66) → 46 yıl, 5.000'den fazla, iki aynısı yok → kancaya dönüş: eriyen her desen kaybolur, koluna düşen de öyle, takip et; istatistik/bar sahnesi yok",
+   "sources": [
+    "https://siarchives.si.edu/node/34179",
+    "https://www.si.edu/stories/how-do-you-photograph-single-snowflake",
+    "https://www.smithsonianmag.com/smithsonian-institution/these-15-stunning-microscopic-snowflake-images-helped-change-the-way-we-see-the-world-180987978/",
+    "https://www.guinnessworldrecords.com/news/2026/12/snowflake-bentley-and-the-beauty-of-the-first-snow-crystal-photographs",
+    "https://jerichohistoricalsociety.org/snowflake-bentley.html",
+    "https://www.uni-regensburg.de/bibliothek/ub/veranstaltungen/virtuelle-ausstellungen/schnee/kristalliner-schnee/wilson-bentley"
+   ],
+   "style": {
+    "backdrops": [
+     "snow_village",
+     "plain_warm",
+     "plain_dark",
+     "mountain_dawn",
+     "forest_dawn"
+    ],
+    "actors": [
+     "lamp",
+     "person",
+     "horse"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "snow",
+     "motes"
+    ],
+    "moods": [
+     "wonder",
+     "calm",
+     "build",
+     "tension",
+     "drive",
+     "warm",
+     "resolve"
+    ],
+    "key": "Bm",
+    "voice": "ahmet",
+    "scenes": 7,
+    "opening_backdrop": "snow_village",
+    "hook_overlay": [
+     "ERİYOR",
+     "YAKALANIR MI?"
+    ],
+    "visual": "image",
+    "images": 7
+   },
+   "status": "hazırlandı"
   }
  ]
 }
