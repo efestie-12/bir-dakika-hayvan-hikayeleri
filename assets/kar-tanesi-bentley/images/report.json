@@ -1,0 +1,68 @@
+{
+ "visual": "image",
+ "scenes": 7,
+ "used": 7,
+ "counts": {
+  "cloudflare": 7
+ },
+ "fallback_all": false,
+ "seconds": 24.1,
+ "details": [
+  {
+   "scene": 0,
+   "id": "acilis",
+   "seed": 51885,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "d1137ad33ae82bae.jpg"
+  },
+  {
+   "scene": 1,
+   "id": "mikroskop",
+   "seed": 51886,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "0ac6e7da96a23232.jpg"
+  },
+  {
+   "scene": 2,
+   "id": "kamera",
+   "seed": 51887,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "a36afa6c688861c5.jpg"
+  },
+  {
+   "scene": 3,
+   "id": "soguk",
+   "seed": 51888,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "e3f7c6914f91c89e.jpg"
+  },
+  {
+   "scene": 4,
+   "id": "plaka",
+   "seed": 51889,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "150dfebe58439a28.jpg"
+  },
+  {
+   "scene": 5,
+   "id": "bes-bin",
+   "seed": 51890,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "b12a0da6bd5ed7cc.jpg"
+  },
+  {
+   "scene": 6,
+   "id": "son",
+   "seed": 51891,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "b628816a7ad07b9c.jpg"
+  }
+ ]
+}
