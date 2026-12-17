@@ -1,16 +1,16 @@
 voice...
-ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +0%; 18 istek, 0 onbellek)
-  total 54.3s
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +0%; 19 istek, 0 onbellek)
+  total 58.8s
 images: 7/7 (cloudflare 7)
 rendering 8 scenes @ 30 fps...
-  done sergi
   done bosvitrin
   done acilis
-  done yuruyus
+  done sergi
   done arama
+  done yuruyus
   done paket
   done kapanis
   done unlu
 music...
-kare kontrolü (pickles-kupa.mp4): 1629 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 325 · en uzun durağan 17 kare (~0.6 sn) · tek kare tekrarı 123
-done -> out/pickles-kupa.mp4  (217s)
+kare kontrolü (pickles-kupa.mp4): 1763 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 328 · en uzun durağan 17 kare (~0.6 sn) · tek kare tekrarı 131
+done -> out/pickles-kupa.mp4  (229s)
