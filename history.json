@@ -4451,6 +4451,73 @@
     "images": 7
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "pickles-kupa",
+   "date": "2026-12-17",
+   "slot": "manual",
+   "title": "Dünya Kupası çalındı… onu bulan polis değildi 🏆",
+   "category": "hayvan",
+   "hook": "yanlis-kahraman",
+   "subject": "Pickles (köpek) ve çalınan Dünya Kupası, Londra, 1966",
+   "hook_text": "\"Dünya Kupası çalındı ve Scotland Yard peşine düştü.\" / \"Ama onu... polis bulmadı.\"",
+   "topic": "20 Mart 1966'da, Dünya Kupası'na aylar kala Jules Rimet kupasının Londra Westminster'daki bir pul sergisinden çalınması ve Scotland Yard'ın bir hafta iz bulamaması; 27 Mart'ta güney Londra Beulah Hill'de sahibiyle pazar yürüyüşündeki melez collie Pickles'ın gazeteye sarılı paketi koklayıp kupayı bulması; gümüş madalya, ün ve İngiltere'nin şampiyonluk kutlamasına davet. Fidye miktarı (15.000/150.000 £), buluş yeri (çit/araba tekerleği/çalı), ödül miktarı, sahibinin şüpheli sayılması ve hırsızın kimliği çelişkili/hassas olduğu için kullanılmadı; sahibinin adı yazılmadı.",
+   "structure": "ikinci tekil (sen sahibisin), yanlis-kahraman soğuk açılış 'KUPA ÇALINDI' / 'POLİS DEĞİL' (görsel) → 20 Mart 1966 Londra chip, pul sergisi, 'VİTRİN BOŞ' (görsel) → imza veri: plain_dark sayaç 7 GÜN · İZ YOK + ikinci kanca 'beklenmedik bir burun' → 27 Mart güney Londra chip, Pickles'la pazar yürüyüşü, PAKET halkası (görsel) → gazeteye sarılı paket, 'DÜNYA KUPASI' + takip çağrısı (%60, görsel) → gümüş madalya / kutlamaya DAVETLİ → kapanış: kupayı polis değil bir köpek buldu, gerçek kahraman + takip et (görsel), ~47 sn",
+   "sources": [
+    "https://nationalfootballmuseum.com/items/pickles-the-dogs-medals-1966/",
+    "https://www.methodist.org.uk/about/our-stories/how-we-lost-the-world-cup-in-1966/",
+    "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-who-s-a-good-boy-pickles-the-dog-saves-the-day-1.3479033",
+    "https://en.wikipedia.org/wiki/Pickles_(dog)",
+    "https://www.thestar.com.my/news/true-or-not/2026/07/13/quickcheck-did-a-dog-once-save-the-world-cup-trophy-from-theft"
+   ],
+   "style": {
+    "backdrops": [
+     "night_city",
+     "plain_warm",
+     "plain_dark",
+     "forest_dawn",
+     "mountain_dawn",
+     "savanna_sunset"
+    ],
+    "actors": [
+     "lamp",
+     "person",
+     "rock",
+     "husky"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "counter",
+     "tag",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "rain",
+     "motes"
+    ],
+    "moods": [
+     "tension",
+     "build",
+     "tension",
+     "wonder",
+     "drive",
+     "warm",
+     "resolve"
+    ],
+    "key": "Em",
+    "voice": "emel",
+    "scenes": 7,
+    "opening_backdrop": "night_city",
+    "hook_overlay": [
+     "KUPA ÇALINDI",
+     "POLİS DEĞİL"
+    ],
+    "visual": "image",
+    "images": 5
+   },
+   "status": "hazırlandı"
   }
  ]
 }
