@@ -268,6 +268,8 @@ def compose(story, tl, out_path, vo_path):
     envv /= envv.max() + 1e-9
     duck = lfilter([1 - 0.9995], [1, -0.9995], 1 - 0.55 * np.clip(envv * 4, 0, 1))
     mus = np.stack([ML, MR], 1)
+    if story.get('music') is False:      # story.json'da "music": false → arka plan müziği yok (ses efektleri kalır)
+        mus = mus * 0.0
     mus = mus / (np.abs(mus).max() + 1e-9) * 0.5
     sfx = np.stack([m.SL, m.SR_], 1)
     sfx = sfx / (np.abs(sfx).max() + 1e-9) * 0.55
