@@ -510,6 +510,26 @@ Ortam değişkeni `VISUAL_MODE` `image` ise bu bölümü uygula. `drawn` ise ya 
 - Dönem hatasına karşı modern nesne çağrıştıran kelimelerden kaçın (`street`, `city`, `car`, `phone`);
   gerekirse `no modern objects` ekle.
 
+**Hataya yer bırakmayan prompt (kullanıcı kuralı, 2026-12-17; Pickles videosunda kupa standı camın dışında
+çıktı, kupa Dünya Kupası'na benzemedi, kupa ve köpek ikişer kez çizildi):** model boşlukları kendi doldurur,
+bu yüzden prompt'u dolu dolu ve tek anlamlı yaz. Her prompt şunları açıkça söylesin:
+- **Nesne-mekân ilişkisini cümleyle kur.** "Boş stand + cam vitrin" yazma; stand dışarıda çıkabilir. Doğrusu:
+  `a small bare dark blue velvet stand standing INSIDE a closed glass display case, under the glass lid, nothing
+  on the stand`. Aynısı her "içinde / üstünde / altında / önünde / arkasında" ilişkisi için geçerli: hangi
+  nesne hangisinin içinde, üstünde ya da önünde, açıkça yaz; kapsayıcıyı (cam, kutu, çanta, oda) ve kapalı/açık
+  durumunu da belirt.
+- **Tanınması gereken nesneyi ismiyle değil görünüşüyle anlat** (isim/marka yasak): şekil, malzeme, renk, boyut,
+  taban, parça sayısı. Örnek (Dünya Kupası heykeli): `a small gold-plated statuette of a slim standing winged metal
+  figure holding a shallow octagonal gold bowl high above its head with both raised arms, on a short deep-blue
+  stone base with a gold band`. "Kupa", "trophy cup" gibi genel kelime sıradan bir kupa üretir.
+- **Sayıyı yaz:** `a single`, `exactly one`, `one dog`; çoğalmasını istemediğin her şeyde tek olduğunu belirt.
+  Model "no X" / "without X" ifadesini çoğu zaman anlamaz (anılan şeyi yine çizebilir): yokluğu önce olumlu
+  tarif et (boş stand için `a bare velvet-covered stand with only the blue velvet on it`), `no X`'i yalnız ek
+  olarak kullan.
+- **Eylemi ve durumu tek tek yaz:** eli/ağzı kimin, neyi nasıl tuttuğu, nesnenin açık/kapalı, dolu/boş olduğu.
+- **Çıktıyı kontrol et:** kare/kontak sayfasında kapsayıcı ilişkisi, nesnenin benzerliği ve sayısı yanlışsa
+  prompt'u bu kurallarla daha açık yeniden yaz (§11 yeniden üretim sınırları geçerli); aynı hatayı tekrar yazma.
+
 **YASAK (doğrulayıcı reddeder):**
 - Gerçek kişi adı, ünlü, siyasetçi, "looks like …"; gerçek hayvanın adı; marka, logo, bayrak.
 - `black and white`, `sepia`, `vintage photo`, `archival`, `old photograph`, `newsreel`, `press photo`:
