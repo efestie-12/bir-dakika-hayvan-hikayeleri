@@ -24,7 +24,8 @@
   ],
   "pron": {
     "Pickles": "Pikılz",
-    "Scotland Yard": "Skotlınd Yard"
+    "Scotland Yard": "Skotlınd Yard",
+    "Jules Rimet": "Jül Rime"
   },
   "visual": "image",
   "image_style": {
@@ -239,6 +240,16 @@
           "y": 330,
           "dot": "gold",
           "at": 0.2
+        },
+        {
+          "type": "big",
+          "text": "1966 KUPASI",
+          "sub": "Jules Rimet Kupası · bugünküne benzemez",
+          "y": 960,
+          "size": 110,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:1"
         }
       ],
       "sfx": [],
@@ -246,6 +257,10 @@
         {
           "tts": "Kupa, Londra'da bir pul sergisinde duruyor.",
           "cap": "Kupa, Londra'da bir *pul sergisinde* duruyor."
+        },
+        {
+          "tts": "Adı Jules Rimet Kupası. Bugünkü kupaya hiç benzemiyor.",
+          "cap": "Adı *Jules Rimet Kupası.* Bugünkü kupaya hiç benzemiyor."
         }
       ],
       "image": {
