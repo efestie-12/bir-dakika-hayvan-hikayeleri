@@ -38,31 +38,135 @@
       "mood": "tension",
       "backdrop": {
         "preset": "night_city",
-        "sky": [[-200, "#05070f"], [700, "#141a2e"], [1150, "#3a3a52"]],
-        "glow": [540, 1000, 520, "#c8b890", 0.4, 0.6],
+        "sky": [
+          [
+            -200,
+            "#05070f"
+          ],
+          [
+            700,
+            "#141a2e"
+          ],
+          [
+            1150,
+            "#3a3a52"
+          ]
+        ],
+        "glow": [
+          540,
+          1000,
+          520,
+          "#c8b890",
+          0.4,
+          0.6
+        ],
         "stars": 60
       },
-      "fx": ["rain"],
-      "camera": {"zoom": [1.0, 1.12], "pan": [-20, 20]},
+      "fx": [
+        "rain"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
       "actors": [
-        {"type": "lamp", "x": 860, "y": 1232, "h": 300},
-        {"type": "person", "x": 300, "y": 1232, "h": 400, "d": 1, "hat": "hat", "arm": "point", "coat": true, "color": "#0c0e16", "rim": "#c8d8ff"},
-        {"type": "person", "x": 470, "y": 1232, "h": 380, "d": -1, "hat": "cap", "arm": "pocket", "coat": true, "color": "#0c0e16", "rim": "#c8d8ff"}
+        {
+          "type": "lamp",
+          "x": 860,
+          "y": 1232,
+          "h": 300
+        },
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1232,
+          "h": 400,
+          "d": 1,
+          "hat": "hat",
+          "arm": "point",
+          "coat": true,
+          "color": "#0c0e16",
+          "rim": "#c8d8ff"
+        },
+        {
+          "type": "person",
+          "x": 470,
+          "y": 1232,
+          "h": 380,
+          "d": -1,
+          "hat": "cap",
+          "arm": "pocket",
+          "coat": true,
+          "color": "#0c0e16",
+          "rim": "#c8d8ff"
+        }
       ],
       "overlays": [
-        {"type": "big", "text": "KUPA ÇALINDI", "y": 400, "size": 120, "color": "white", "at": 0, "until": "line:1", "stroke": 9},
-        {"type": "big", "text": "POLİS DEĞİL", "y": 400, "size": 120, "color": "gold", "at": "line:1", "stroke": 9}
+        {
+          "type": "big",
+          "text": "KUPA ÇALINDI",
+          "y": 400,
+          "size": 120,
+          "color": "white",
+          "at": 0,
+          "until": "line:1",
+          "stroke": 9
+        },
+        {
+          "type": "big",
+          "text": "POLİS DEĞİL",
+          "y": 400,
+          "size": 120,
+          "color": "gold",
+          "at": "line:1",
+          "stroke": 9
+        }
       ],
-      "punch": [{"at": "line:1", "amount": 0.08}],
-      "flash": [{"at": "line:1", "dur": 0.12}],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
       "sfx": [
-        {"type": "impact", "at": 0.05, "gain": 0.5},
-        {"type": "riser", "at": "line:1", "length": 1.2},
-        {"type": "impact", "at": "line:1", "gain": 1.0}
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
       ],
       "lines": [
-        {"tts": "Dünya Kupası çalındı ve Scotland Yard peşine düştü.", "cap": "*Dünya Kupası* çalındı ve Scotland Yard peşine düştü."},
-        {"tts": "Ama onu... polis bulmadı.", "cap": "Ama onu... polis bulmadı.", "style": "big"}
+        {
+          "tts": "Dünya Kupası çalındı ve Scotland Yard peşine düştü.",
+          "cap": "*Dünya Kupası* çalındı ve Scotland Yard peşine düştü."
+        },
+        {
+          "tts": "Ama onu... polis bulmadı.",
+          "cap": "Ama onu... polis bulmadı.",
+          "style": "big"
+        }
       ],
       "image": {
         "prompt": "an empty glass display cabinet with a bare dark velvet stand inside, in a grand old hall with tall arched windows and wooden panelling, a guard in a dark uniform coat and peaked cap seen from behind staring at it, overcast daylight through the windows, {setting}, cabinet centered in the upper middle of the frame"
@@ -73,25 +177,166 @@
       "mood": "build",
       "backdrop": {
         "preset": "plain_warm",
-        "sky": [[-200, "#0d0a07"], [900, "#2a1d10"], [1210, "#3a2a18"], [1215, "#120c07"], [1920, "#0a0705"]],
-        "glow": [540, 760, 520, "#ffd890", 0.5, 1.0]
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffd890",
+          0.5,
+          1.0
+        ]
       },
-      "fx": ["motes"],
-      "camera": {"zoom": [1.1, 1.0], "pany": [-20, 20]},
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pany": [
+          -20,
+          20
+        ]
+      },
       "actors": [
-        {"type": "rock", "x": 540, "y": 1215, "h": 230, "w": 260, "color": "#1c140c", "rim": "#ffd890"}
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1215,
+          "h": 230,
+          "w": 260,
+          "color": "#1c140c",
+          "rim": "#ffd890"
+        }
       ],
       "overlays": [
-        {"type": "chip", "text": "20 MART 1966 · LONDRA", "y": 330, "dot": "gold", "at": 0.2},
-        {"type": "big", "text": "VİTRİN BOŞ", "y": 600, "size": 120, "color": "red", "stroke": 9, "at": "line:1:0.55"}
+        {
+          "type": "chip",
+          "text": "20 MART 1966 · LONDRA",
+          "y": 330,
+          "dot": "gold",
+          "at": 0.2
+        }
       ],
-      "sfx": [{"type": "tom", "at": "line:1:0.55"}],
+      "sfx": [],
       "lines": [
-        {"tts": "Kupa, Londra'da bir pul sergisinde duruyor.", "cap": "Kupa, Londra'da bir *pul sergisinde* duruyor."},
-        {"tts": "Bir pazar öğlen bakıyorlar... vitrin bomboş.", "cap": "Bir pazar öğlen bakıyorlar... vitrin *bomboş.*"}
+        {
+          "tts": "Kupa, Londra'da bir pul sergisinde duruyor.",
+          "cap": "Kupa, Londra'da bir *pul sergisinde* duruyor."
+        }
       ],
       "image": {
         "prompt": "a small gold trophy statuette with outstretched wings holding up an octagonal cup on a dark square base, standing alone inside a glass display cabinet in a quiet old exhibition hall, overcast daylight from tall windows, {setting}, trophy centered in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "bosvitrin",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffd890",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          10,
+          -10
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1215,
+          "h": 230,
+          "w": 260,
+          "color": "#1c140c",
+          "rim": "#ffd890"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "VİTRİN BOŞ",
+          "y": 600,
+          "size": 120,
+          "color": "red",
+          "stroke": 9,
+          "at": "line:0:0.55"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": "line:0:0.55"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bir pazar öğlen bakıyorlar... vitrin bomboş.",
+          "cap": "Bir pazar öğlen bakıyorlar... vitrin *bomboş.*"
+        }
+      ],
+      "image": {
+        "prompt": "an empty glass display cabinet with a bare dark velvet stand and nothing on it, rows of small framed stamp albums on tables in the blurred background of a quiet old exhibition hall, overcast daylight from tall windows, {setting}, empty stand centered in the upper middle of the frame"
       }
     },
     {
@@ -99,23 +344,79 @@
       "mood": "tension",
       "backdrop": {
         "preset": "plain_dark",
-        "glow": [540, 760, 560, "#22306a", 0.55, 1.0],
-        "ground": {"type": "flat", "color": "#0a0b10", "y": 1150}
+        "glow": [
+          540,
+          760,
+          560,
+          "#22306a",
+          0.55,
+          1.0
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#0a0b10",
+          "y": 1150
+        }
       },
-      "camera": {"zoom": [1.0, 1.1], "pan": [15, -15]},
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
       "actors": [],
       "overlays": [
-        {"type": "counter", "to": 7, "unit": "", "label": "GÜN · İZ YOK", "y": 560, "size": 170, "color": "white", "dur": 1.6, "at": 0.2},
-        {"type": "big", "text": "BİR BURUN?", "y": 880, "size": 120, "color": "gold", "stroke": 9, "at": "line:1:0.6"}
+        {
+          "type": "counter",
+          "to": 7,
+          "unit": "",
+          "label": "GÜN · İZ YOK",
+          "y": 560,
+          "size": 170,
+          "color": "white",
+          "dur": 1.6,
+          "at": 0.2
+        },
+        {
+          "type": "big",
+          "text": "BİR BURUN?",
+          "y": 880,
+          "size": 120,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:1:0.6"
+        }
       ],
       "sfx": [
-        {"type": "impact", "at": 0.25, "gain": 0.6},
-        {"type": "riser", "at": "line:1:0.6", "length": 1.0},
-        {"type": "impact", "at": "line:1:0.6", "gain": 0.7}
+        {
+          "type": "impact",
+          "at": 0.25,
+          "gain": 0.6
+        },
+        {
+          "type": "riser",
+          "at": "line:1:0.6",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.6",
+          "gain": 0.7
+        }
       ],
       "lines": [
-        {"tts": "Polis günlerce iz sürüyor. Kupa yok.", "cap": "Polis *günlerce* iz sürüyor. Kupa yok."},
-        {"tts": "Ama kupa, hiç beklenmedik bir burna takılacak.", "cap": "Ama kupa, hiç beklenmedik bir *burna* takılacak."}
+        {
+          "tts": "Polis günlerce iz sürüyor. Kupa yok.",
+          "cap": "Polis *günlerce* iz sürüyor. Kupa yok."
+        },
+        {
+          "tts": "Ama kupa, hiç beklenmedik bir burna takılacak.",
+          "cap": "Ama kupa, hiç beklenmedik bir *burna* takılacak."
+        }
       ]
     },
     {
@@ -124,27 +425,130 @@
       "wind": 0.3,
       "backdrop": {
         "preset": "forest_dawn",
-        "sky": [[-200, "#6a7888"], [700, "#a8b4be"], [1150, "#d4d8d8"]],
-        "glow": [540, 900, 600, "#ffffff", 0.35, 0.8],
-        "far": {"type": "spruce", "color": "#5a6a62", "y": 1110},
-        "mid": {"type": "houses", "color": "#2a2826", "y": 1210, "xs": [80, 900]},
-        "ground": {"type": "flat", "color": "#3e5030", "y": 1215},
-        "fg": {"color": "#2a3a20", "y": 1300}
+        "sky": [
+          [
+            -200,
+            "#6a7888"
+          ],
+          [
+            700,
+            "#a8b4be"
+          ],
+          [
+            1150,
+            "#d4d8d8"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          600,
+          "#ffffff",
+          0.35,
+          0.8
+        ],
+        "far": {
+          "type": "spruce",
+          "color": "#5a6a62",
+          "y": 1110
+        },
+        "mid": {
+          "type": "houses",
+          "color": "#2a2826",
+          "y": 1210,
+          "xs": [
+            80,
+            900
+          ]
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#3e5030",
+          "y": 1215
+        },
+        "fg": {
+          "color": "#2a3a20",
+          "y": 1300
+        }
       },
-      "camera": {"zoom": [1.0, 1.12], "pan": [30, -10]},
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          30,
+          -10
+        ]
+      },
       "actors": [
-        {"type": "person", "x": 340, "y": 1222, "h": 400, "d": 1, "hat": "cap", "arm": "hold", "coat": true, "color": "#1a1c20"},
-        {"type": "husky", "x": 600, "y": 1222, "h": 170, "d": 1, "color": "#1a1c20", "motion": "idle"},
-        {"type": "rock", "x": 760, "y": 1222, "h": 40, "w": 70, "color": "#6a6458"}
+        {
+          "type": "person",
+          "x": 340,
+          "y": 1222,
+          "h": 400,
+          "d": 1,
+          "hat": "cap",
+          "arm": "hold",
+          "coat": true,
+          "color": "#1a1c20"
+        },
+        {
+          "type": "husky",
+          "x": 600,
+          "y": 1222,
+          "h": 170,
+          "d": 1,
+          "color": "#1a1c20",
+          "motion": "idle"
+        },
+        {
+          "type": "rock",
+          "x": 760,
+          "y": 1222,
+          "h": 40,
+          "w": 70,
+          "color": "#6a6458"
+        }
       ],
       "overlays": [
-        {"type": "chip", "text": "27 MART 1966 · GÜNEY LONDRA", "y": 330, "dot": "gold", "at": 0.2},
-        {"type": "tag", "text": "PAKET", "x": 760, "y": 1000, "size": 70, "color": "gold", "ring": [760, 1190, 70], "at": "line:1:0.5"}
+        {
+          "type": "chip",
+          "text": "27 MART 1966 · GÜNEY LONDRA",
+          "y": 330,
+          "dot": "gold",
+          "at": 0.2
+        },
+        {
+          "type": "tag",
+          "text": "PAKET",
+          "x": 760,
+          "y": 1000,
+          "size": 70,
+          "color": "gold",
+          "ring": [
+            760,
+            1190,
+            70
+          ],
+          "at": "line:1:0.5"
+        }
       ],
-      "sfx": [{"type": "swish", "at": "line:1:0.5"}],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:1:0.5"
+        }
+      ],
       "lines": [
-        {"tts": "Pazar sabahı, köpeğin Pickles'la yürüyorsun.", "cap": "Pazar sabahı, köpeğin *Pickles'la* yürüyorsun."},
-        {"tts": "Pickles birden durup yerdeki bir paketi kokluyor.", "cap": "Pickles birden durup yerdeki bir *paketi* kokluyor."}
+        {
+          "tts": "Pazar sabahı, köpeğin Pickles'la yürüyorsun.",
+          "cap": "Pazar sabahı, köpeğin *Pickles'la* yürüyorsun."
+        },
+        {
+          "tts": "Pickles birden durup yerdeki bir paketi kokluyor.",
+          "cap": "Pickles birden durup yerdeki bir *paketi* kokluyor."
+        }
       ],
       "image": {
         "prompt": "{subject} on a leash with its nose pressed to a small parcel wrapped in crumpled plain grey paper lying on the ground beside a garden hedge, a man in a dark wool coat and flat cap seen from behind holding the leash, {setting}, dog and parcel in the upper middle of the frame, wide shot from the side"
@@ -155,27 +559,121 @@
       "mood": "drive",
       "backdrop": {
         "preset": "mountain_dawn",
-        "sky": [[-200, "#5a6a7e"], [700, "#9aa8b6"], [1150, "#c8ccc8"]],
-        "glow": [540, 880, 520, "#fff4d0", 0.4, 0.8],
-        "far": {"color": "#7a8890"},
-        "mid": {"type": "bare_trees", "color": "#2e3a2c"},
-        "ground": {"type": "flat", "color": "#4a5a38", "y": 1215}
+        "sky": [
+          [
+            -200,
+            "#5a6a7e"
+          ],
+          [
+            700,
+            "#9aa8b6"
+          ],
+          [
+            1150,
+            "#c8ccc8"
+          ]
+        ],
+        "glow": [
+          540,
+          880,
+          520,
+          "#fff4d0",
+          0.4,
+          0.8
+        ],
+        "far": {
+          "color": "#7a8890"
+        },
+        "mid": {
+          "type": "bare_trees",
+          "color": "#2e3a2c"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#4a5a38",
+          "y": 1215
+        }
       },
-      "camera": {"zoom": [1.12, 1.0], "pan": [-20, 20]},
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
       "actors": [
-        {"type": "person", "x": 380, "y": 1222, "h": 400, "d": 1, "hat": "cap", "arm": "hold", "coat": true, "color": "#1a1c20"},
-        {"type": "husky", "x": 640, "y": 1222, "h": 170, "d": -1, "color": "#1a1c20", "motion": "idle"}
+        {
+          "type": "person",
+          "x": 380,
+          "y": 1222,
+          "h": 400,
+          "d": 1,
+          "hat": "cap",
+          "arm": "hold",
+          "coat": true,
+          "color": "#1a1c20"
+        },
+        {
+          "type": "husky",
+          "x": 640,
+          "y": 1222,
+          "h": 170,
+          "d": -1,
+          "color": "#1a1c20",
+          "motion": "idle"
+        }
       ],
       "overlays": [
-        {"type": "big", "text": "DÜNYA KUPASI", "y": 430, "size": 120, "color": "gold", "stroke": 9, "at": "line:1:0.6", "until": "line:2"},
-        {"type": "big", "text": "TAKİP ET", "y": 430, "size": 120, "color": "gold", "stroke": 9, "at": "line:2", "until": "end:-0.1"}
+        {
+          "type": "big",
+          "text": "DÜNYA KUPASI",
+          "y": 430,
+          "size": 120,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:1:0.6",
+          "until": "line:2"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 430,
+          "size": 120,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:2",
+          "until": "end:-0.1"
+        }
       ],
-      "flash": [{"at": "line:1:0.6", "dur": 0.1}],
-      "sfx": [{"type": "impact", "at": "line:1:0.6", "gain": 0.8}],
+      "flash": [
+        {
+          "at": "line:1:0.6",
+          "dur": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1:0.6",
+          "gain": 0.8
+        }
+      ],
       "lines": [
-        {"tts": "Paket gazeteye sarılı. Kâğıdı açıyorsun.", "cap": "Paket *gazeteye* sarılı. Kâğıdı açıyorsun."},
-        {"tts": "Elinde, bütün ülkenin aradığı kupa duruyor.", "cap": "Elinde, bütün ülkenin aradığı *kupa* duruyor."},
-        {"tts": "Böyle hikâyeler için takip et.", "cap": "Böyle hikâyeler için *takip et.*"}
+        {
+          "tts": "Paket gazeteye sarılı. Kâğıdı açıyorsun.",
+          "cap": "Paket *gazeteye* sarılı. Kâğıdı açıyorsun."
+        },
+        {
+          "tts": "Elinde, bütün ülkenin aradığı kupa duruyor.",
+          "cap": "Elinde, bütün ülkenin aradığı *kupa* duruyor."
+        },
+        {
+          "tts": "Böyle hikâyeler için takip et.",
+          "cap": "Böyle hikâyeler için *takip et.*"
+        }
       ],
       "image": {
         "prompt": "hands only close-up of a man's hands in dark wool coat sleeves unwrapping crumpled plain grey paper from a single small gold trophy cup with two wing-shaped handles on a dark base, blurred garden hedge behind, {setting}, trophy centered in the upper middle of the frame"
@@ -186,47 +684,184 @@
       "mood": "warm",
       "backdrop": {
         "preset": "plain_dark",
-        "sky": [[-200, "#0a0a14"], [1920, "#1a1428"]],
-        "glow": [540, 620, 520, "#c8c8d8", 0.45, 1.0]
+        "sky": [
+          [
+            -200,
+            "#0a0a14"
+          ],
+          [
+            1920,
+            "#1a1428"
+          ]
+        ],
+        "glow": [
+          540,
+          620,
+          520,
+          "#c8c8d8",
+          0.45,
+          1.0
+        ]
       },
-      "fx": ["motes"],
-      "camera": {"zoom": [1.0, 1.1], "pany": [20, -20]},
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          20,
+          -20
+        ]
+      },
       "actors": [],
       "overlays": [
-        {"type": "big", "text": "GÜMÜŞ MADALYA", "y": 460, "size": 95, "color": "white", "stroke": 9, "at": "line:0:0.6"},
-        {"type": "big", "text": "DAVETLİ", "sub": "İngiltere'nin şampiyonluk kutlaması", "y": 760, "size": 150, "color": "gold", "stroke": 9, "at": "line:1:0.5"}
+        {
+          "type": "big",
+          "text": "GÜMÜŞ MADALYA",
+          "y": 460,
+          "size": 95,
+          "color": "white",
+          "stroke": 9,
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "big",
+          "text": "DAVETLİ",
+          "sub": "İngiltere'nin şampiyonluk kutlaması",
+          "y": 760,
+          "size": 150,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:1:0.5"
+        }
       ],
       "sfx": [
-        {"type": "tom", "at": "line:0:0.6"},
-        {"type": "impact", "at": "line:1:0.5", "gain": 0.7}
+        {
+          "type": "tom",
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.5",
+          "gain": 0.7
+        }
       ],
       "lines": [
-        {"tts": "Pickles bir gecede ünlü oluyor. Gümüş madalya alıyor.", "cap": "Pickles bir gecede ünlü oluyor. *Gümüş madalya* alıyor."},
-        {"tts": "İngiltere kupayı kazanınca, kutlamaya o da davet ediliyor.", "cap": "İngiltere kupayı kazanınca, kutlamaya *o da davetli.*"}
-      ]
+        {
+          "tts": "Pickles bir gecede ünlü oluyor. Gümüş madalya alıyor.",
+          "cap": "Pickles bir gecede ünlü oluyor. *Gümüş madalya* alıyor."
+        },
+        {
+          "tts": "İngiltere kupayı kazanınca, kutlamaya o da davet ediliyor.",
+          "cap": "İngiltere kupayı kazanınca, kutlamaya *o da davetli.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject} sitting calmly in a warm indoor room with a round silver medal on a ribbon around its neck, two press photographers seen from behind kneeling in front of it with old flash cameras, bright flashbulb glow, {setting}, dog centered in the upper middle of the frame"
+      }
     },
     {
       "id": "kapanis",
       "mood": "resolve",
       "backdrop": {
         "preset": "savanna_sunset",
-        "sky": [[-200, "#3a4258"], [700, "#8a8a9a"], [1150, "#d8c8b0"]],
-        "glow": [540, 1050, 560, "#ffe0b0", 0.4, 0.5],
-        "mid": {"type": "spruce", "color": "#2a3428", "y": 1200},
-        "ground": {"type": "flat", "color": "#2e3a24", "y": 1215}
+        "sky": [
+          [
+            -200,
+            "#3a4258"
+          ],
+          [
+            700,
+            "#8a8a9a"
+          ],
+          [
+            1150,
+            "#d8c8b0"
+          ]
+        ],
+        "glow": [
+          540,
+          1050,
+          560,
+          "#ffe0b0",
+          0.4,
+          0.5
+        ],
+        "mid": {
+          "type": "spruce",
+          "color": "#2a3428",
+          "y": 1200
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#2e3a24",
+          "y": 1215
+        }
       },
-      "camera": {"zoom": [1.08, 1.0], "pan": [15, -15]},
+      "camera": {
+        "zoom": [
+          1.08,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
       "actors": [
-        {"type": "person", "x": 330, "y": 1222, "h": 330, "d": 1, "hat": "cap", "arm": "down", "coat": true, "color": "#14161a", "rim": "#ffe0b0"},
-        {"type": "husky", "x": 540, "y": 1222, "h": 145, "d": -1, "color": "#14161a", "rim": "#ffe0b0", "motion": "idle"}
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1222,
+          "h": 330,
+          "d": 1,
+          "hat": "cap",
+          "arm": "down",
+          "coat": true,
+          "color": "#14161a",
+          "rim": "#ffe0b0"
+        },
+        {
+          "type": "husky",
+          "x": 540,
+          "y": 1222,
+          "h": 145,
+          "d": -1,
+          "color": "#14161a",
+          "rim": "#ffe0b0",
+          "motion": "idle"
+        }
       ],
       "overlays": [
-        {"type": "big", "text": "PICKLES", "sub": "Londra · 1966", "y": 400, "size": 150, "color": "gold", "stroke": 10, "at": 0.4},
-        {"type": "outro", "at": "line:1", "y": 740, "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"}
+        {
+          "type": "big",
+          "text": "PICKLES",
+          "sub": "Londra · 1966",
+          "y": 400,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1",
+          "y": 740,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
       ],
       "lines": [
-        {"tts": "Kupayı polis değil... bir köpek buldu.", "cap": "Kupayı polis değil... *bir köpek* buldu."},
-        {"tts": "Gerçek kahramanı artık biliyorsun. Yarın yeni hikâye için takip et.", "cap": "Gerçek kahramanı artık biliyorsun. *Takip et.*"}
+        {
+          "tts": "Kupayı polis değil... bir köpek buldu.",
+          "cap": "Kupayı polis değil... *bir köpek* buldu."
+        },
+        {
+          "tts": "Gerçek kahramanı artık biliyorsun. Yarın yeni hikâye için takip et.",
+          "cap": "Gerçek kahramanı artık biliyorsun. *Takip et.*"
+        }
       ],
       "image": {
         "prompt": "{subject} sitting proudly on a grassy slope, a man in a brown tweed jacket and soft flat cloth cap seen from behind kneeling beside it, both looking out over rows of brick rooftops and chimneys, soft overcast light, {setting}, wide shot, dog and man in the upper middle of the frame"
