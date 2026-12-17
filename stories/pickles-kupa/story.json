@@ -178,7 +178,7 @@
         {"tts": "Böyle hikâyeler için takip et.", "cap": "Böyle hikâyeler için *takip et.*"}
       ],
       "image": {
-        "prompt": "hands only close-up of a man's hands in dark wool coat sleeves pulling crumpled plain grey paper away to reveal a small gold trophy statuette with outstretched wings holding up an octagonal cup, {subject} sniffing at it from the side, {setting}, trophy centered in the upper middle of the frame"
+        "prompt": "hands only close-up of a man's hands in dark wool coat sleeves unwrapping crumpled plain grey paper from a single small gold trophy cup with two wing-shaped handles on a dark base, blurred garden hedge behind, {setting}, trophy centered in the upper middle of the frame"
       }
     },
     {
@@ -221,7 +221,7 @@
         {"type": "husky", "x": 540, "y": 1222, "h": 145, "d": -1, "color": "#14161a", "rim": "#ffe0b0", "motion": "idle"}
       ],
       "overlays": [
-        {"type": "title", "text": "PICKLES", "sub": "Londra · 1966", "y": 450, "size": 150, "at": 0.4},
+        {"type": "big", "text": "PICKLES", "sub": "Londra · 1966", "y": 400, "size": 150, "color": "gold", "stroke": 10, "at": 0.4},
         {"type": "outro", "at": "line:1", "y": 740, "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"}
       ],
       "lines": [
@@ -229,7 +229,7 @@
         {"tts": "Gerçek kahramanı artık biliyorsun. Yarın yeni hikâye için takip et.", "cap": "Gerçek kahramanı artık biliyorsun. *Takip et.*"}
       ],
       "image": {
-        "prompt": "{subject} sitting proudly on a grassy slope beside a man in a dark wool coat and flat cap seen from behind, both looking out over rows of brick rooftops and chimneys, soft overcast light, {setting}, wide shot, dog and man in the upper middle of the frame"
+        "prompt": "{subject} sitting proudly on a grassy slope, a man in a brown tweed jacket and soft flat cloth cap seen from behind kneeling beside it, both looking out over rows of brick rooftops and chimneys, soft overcast light, {setting}, wide shot, dog and man in the upper middle of the frame"
       }
     }
   ]
