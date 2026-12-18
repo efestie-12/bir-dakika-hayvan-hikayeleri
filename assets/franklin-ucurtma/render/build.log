@@ -1,0 +1,16 @@
+voice...
+ses: edge-tts tr-TR-AhmetNeural (istenen karma -> ahmet, hiz +0%; 20 istek, 0 onbellek)
+  total 64.7s
+images: 6/6 (cloudflare 6)
+rendering 8 scenes @ 30 fps...
+  done acilis
+  done firtina
+  done anahtar
+  done bekleyis
+  done yaesarpsaydi
+  done kivilcim
+  done kapanis
+  done richmann
+music...
+kare kontrolü (franklin-ucurtma.mp4): 1940 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 255 · en uzun durağan 18 kare (~0.6 sn) · tek kare tekrarı 85
+done -> out/franklin-ucurtma.mp4  (237s)
