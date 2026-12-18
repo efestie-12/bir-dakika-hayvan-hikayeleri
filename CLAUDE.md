@@ -424,6 +424,20 @@ açık olsun ve uydurma alıntı yapma (genel ifadeler kullan).
   `crack`, `whoosh`, `swish`, `tom`
 - Sahne geçişlerinde whoosh otomatik eklenir.
 
+**Çarpıcı olay sesleri (kullanıcı kuralı, 2026-12-19: "gök gürlüyor diyor, bir ses var ama çok az"):**
+Seslendirme duyulabilir bir olay anlatıyorsa (gök gürlemesi, yıldırım, kıvılcım, çarpma, düşme, patlama,
+kırılma, çatlama, fırtına) o satırın başında (`"at": "line:N"`) olaya uyan, **net duyulan** bir efekt olsun.
+Belli belirsiz, "var ama duyulmuyor" ses kabul değil. Motorda ayrı "gök gürültüsü" türü yok; kombinasyon kullan:
+- Gök gürültüsü / ağır çarpma / düşme: `impact` (`gain` 1.2-1.6) + aynı `at`'ta `crack`.
+- Yıldırım, kıvılcım, kırılma, çatlama: `crack` + `impact` (`gain` 0.9-1.2).
+- Hızlı geçiş, savrulma: `whoosh` / `swish`. Gerilim yükselişi: `riser` (`at` = biteceği an) + bitişinde `impact`.
+- Fırtına / rüzgâr / boran ortamı: sahneye `"wind": 0.7-1.0`; `fx` ile (`rain`, `blizzard`) birlikte.
+- Efekti ekrandaki vurguyla eşle: aynı `at`'ta `punch` / `flash` / `shake` (gök gürültüsünde `flash` + `shake`).
+- **Dikkat:** `tom` müzik hattındadır, gücü sabit ve zayıftır, `"music": false` ise hiç duyulmaz: gürültü için
+  `tom`'a güvenme. Efekt hattı en yüksek sese göre normalleşir ve yalnız `impact` için `gain` verilebilir; olay
+  seslerinde `impact` gain'ini yüksek, hızlı geçişlerde (`whoosh`/`swish`) düşük tut, yoksa sesler birbirini
+  bastırır. Her cümleye ses koyma: videoda (ilk sahnenin kanca efektleri hariç) en az 2, en çok ~6 olay sesi.
+
 ## 9. history.json şeması
 
 ```jsonc
@@ -457,6 +471,8 @@ Kayıt yalnızca `python scripts/history.py add ...` ile eklenir; elle düzenlem
 - [ ] İlk sahne bir soru açıyor, cevabı sonraki sahnelerde geliyor.
 - [ ] Orta video takip çağrısı var: %60-75 civarında tek kısa satır ("…takip et.") + aynı satıra `big`/`tag`
       "TAKİP ET"; ilk 20 sn'de ve son sahnede değil. Son cümle kancaya bağlanıp takibe davet ediyor.
+- [ ] Seslendirmedeki her duyulabilir olay (gök gürlüyor, çarpma, kıvılcım, kırılma…) için o satırda net bir
+      olay sesi var (§8 "Çarpıcı olay sesleri": `impact` gain ≥ 1.2 + `crack` gibi); `tom`'a güvenmedim.
 - [ ] (image) Her görselli sahnede yedek backdrop var; promptlarda yasak kelime yok.
 
 **Karelere baktıktan sonra** (`--stills 0.3,1.5,4.0`):
