@@ -846,12 +846,13 @@
       ],
       "overlays": [
         {
-          "type": "title",
+          "type": "big",
           "text": "FRANKLIN",
           "sub": "Philadelphia · 1752",
           "y": 420,
           "size": 150,
           "color": "gold",
+          "stroke": 10,
           "at": 0.4
         },
         {
