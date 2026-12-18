@@ -1,0 +1,60 @@
+{
+ "visual": "image",
+ "scenes": 6,
+ "used": 6,
+ "counts": {
+  "cloudflare": 6
+ },
+ "fallback_all": false,
+ "seconds": 15.4,
+ "details": [
+  {
+   "scene": 0,
+   "id": "acilis",
+   "seed": 17522,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "c45dd053efef4939.jpg"
+  },
+  {
+   "scene": 1,
+   "id": "firtina",
+   "seed": 17523,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "e41447eb6eeb0803.jpg"
+  },
+  {
+   "scene": 2,
+   "id": "anahtar",
+   "seed": 17524,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "2a1ae42d562ca4a2.jpg"
+  },
+  {
+   "scene": 4,
+   "id": "kivilcim",
+   "seed": 17526,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "c9902274ba925820.jpg"
+  },
+  {
+   "scene": 6,
+   "id": "richmann",
+   "seed": 17528,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "8aba96e0152c5c09.jpg"
+  },
+  {
+   "scene": 7,
+   "id": "kapanis",
+   "seed": 17529,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "47625972ceab1df2.jpg"
+  }
+ ]
+}
