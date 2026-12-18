@@ -4518,6 +4518,73 @@
     "images": 5
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "franklin-ucurtma",
+   "date": "2026-12-18",
+   "slot": "manual",
+   "title": "Franklin'in uçurtması… o anı hep yanlış anlattık ⚡",
+   "category": "bilim",
+   "hook": "yanlis-bilinen",
+   "subject": "Benjamin Franklin'in uçurtma deneyi, Philadelphia, 1752 (ve Richmann, 1753)",
+   "hook_text": "\"Franklin'in uçurtmasına yıldırım çarptığını herkes bilir.\" / \"Oysa hiç çarpmadı.\"",
+   "topic": "Haziran 1752'de Philadelphia'da Benjamin Franklin'in fırtınada ipek mendil uçurtma, sivri tel, kenevir ip, metal anahtar ve kulübe kapısında kuru tutulan ipek iple yaptığı deney: yaygın inanışın aksine uçurtmaya yıldırım çarpmadı; bulut geçip sonuç alamadıktan sonra ipin lifleri dikildi, anahtara yaklaştırdığı elde kıvılcım gördü, ıslak ip bulutun elektriğini topluyordu. Ters köşe: bir yıl sonra (1753) St. Petersburg'da Georg Richmann çatıdaki demir çubuğa bağlı ölçüm aletini izlerken çubuktan sıçrayan küçük ışık topuyla hayatını kaybetti. Franklin'in deneyi gerçekten yapıp yapmadığına dair tarihçi tartışması nedeniyle 'Franklin'e göre' ifadesi kullanıldı; Richmann'ın kesin günü (26 Temmuz eski takvim / 6 Ağustos), Dalibard'ın bir ay önceki deneyi, Leyden şişesi ve 'elektriği keşfetti' iddiası kullanılmadı.",
+   "structure": "yanlis-bilinen soğuk açılış (fırtınada uçurtma 'YILDIRIM ÇARPTI?' / 'ÇARPMADI', görsel) → Haziran 1752 Philadelphia chip, ipek mendil uçurtma fırtınada (görsel) → sivri tel / metal anahtar / kuru ipek ip etiketleri (görsel, el yakın çekim) → bulut geçiyor 'HİÇBİR ŞEY' + ikinci kanca ~20 sn 'LİFLER DİKİLİYOR' → anahtara el, 'KIVILCIM!', yıldırım yok ıslak ip topluyor (görsel) → imza veri: plain_dark zaman çizelgesi 1752→1753 'ÇARPSAYDI?' + takip çağrısı (%61) → 1753 St. Petersburg Richmann, demir çubuk, ışık topu (görsel) → kapanış: çarpmadı, çarpsaydı bu hikâyeyi anlatamazdı + takip et (görsel), ~56 sn",
+   "sources": [
+    "https://www.fi.edu/en/benjamin-franklin/kite-key-experiment",
+    "https://www.aps.org/apsnews/2000/05/electricity-from-lightning-1752",
+    "https://www.nps.gov/inde/learn/historyculture/people-franklin-science.htm",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/georg-wilhelm-richmann",
+    "https://www.ushistory.org/Franklin/science/kite.htm",
+    "https://www.smithsonianmag.com/smithsonian-institution/whats-the-real-story-with-ben-franklin-and-the-kite-and-more-questions-from-our-readers-180987855/"
+   ],
+   "style": {
+    "backdrops": [
+     "forest_dawn",
+     "mountain_dawn",
+     "plain_warm",
+     "plain_dark"
+    ],
+    "actors": [
+     "person",
+     "tent",
+     "rock"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "tag",
+     "route",
+     "title",
+     "outro"
+    ],
+    "fx": [
+     "rain",
+     "embers",
+     "motes"
+    ],
+    "moods": [
+     "tension",
+     "build",
+     "build",
+     "tension",
+     "drive",
+     "data",
+     "tension",
+     "resolve"
+    ],
+    "key": "Dm",
+    "voice": "ahmet",
+    "scenes": 8,
+    "opening_backdrop": "forest_dawn",
+    "hook_overlay": [
+     "YILDIRIM ÇARPTI?",
+     "ÇARPMADI"
+    ],
+    "visual": "image",
+    "images": 6
+   },
+   "status": "hazırlandı"
   }
  ]
 }

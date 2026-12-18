@@ -1,0 +1,879 @@
+{
+  "slug": "franklin-ucurtma",
+  "category": "bilim",
+  "hook": "yanlis-bilinen",
+  "subject": "Benjamin Franklin'in uçurtma deneyi, Philadelphia, 1752 (ve Richmann, 1753)",
+  "voice": "karma",
+  "key": "Dm",
+  "youtube_title": "Franklin'in uçurtması… o anı hep yanlış anlattık ⚡",
+  "description": "Fırtınada uçurtma, ipin ucunda bir anahtar… Bu sahneyi herkes bilir. Ama o gün gerçekte ne olduğunu çok az kişi bilir.\n\nSen olsan fırtınada o anahtara elini uzatır mıydın?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.fi.edu/en/benjamin-franklin/kite-key-experiment\n- https://www.aps.org/apsnews/2000/05/electricity-from-lightning-1752\n- https://www.nps.gov/inde/learn/historyculture/people-franklin-science.htm\n- https://www.lindahall.org/about/news/scientist-of-the-day/georg-wilhelm-richmann\n- https://www.ushistory.org/Franklin/science/kite.htm\n\n#shorts #gerçekhikaye #franklin #yıldırım #bilimtarihi",
+  "tags": [
+    "Benjamin Franklin",
+    "uçurtma deneyi",
+    "Franklin uçurtma",
+    "yıldırım",
+    "Georg Richmann",
+    "Philadelphia",
+    "1752",
+    "bilim tarihi",
+    "elektrik",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Richmann": "Rihman",
+    "Georg": "Georg"
+  },
+  "visual": "image",
+  "image_style": {
+    "seed": 17522,
+    "subject": "a gentleman with shoulder-length grey hair tied back, wearing a long plain brown wool coat, white linen shirt and dark knee breeches",
+    "setting": "summer 1752, open grassy field beside a small wooden shed at the edge of a colonial Pennsylvania town, stormy afternoon, no modern objects"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.5,
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#0e1218"
+          ],
+          [
+            600,
+            "#252c38"
+          ],
+          [
+            1100,
+            "#4a5262"
+          ]
+        ],
+        "glow": [
+          700,
+          520,
+          420,
+          "#b8c8ff",
+          0.35,
+          0.8
+        ],
+        "far": {
+          "type": "spruce",
+          "color": "#1a2026",
+          "y": 1130
+        },
+        "mid": {
+          "type": "bare_trees",
+          "color": "#0c1014",
+          "y": 1210
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#0a0e10",
+          "y": 1222
+        }
+      },
+      "fx": [
+        "rain"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.13
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1222,
+          "h": 400,
+          "d": 1,
+          "arm": "point",
+          "coat": true,
+          "color": "#0c0e14",
+          "rim": "#b8c8ff"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "YILDIRIM ÇARPTI?",
+          "y": 400,
+          "size": 95,
+          "color": "white",
+          "stroke": 9,
+          "at": 0,
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "ÇARPMADI",
+          "y": 400,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Franklin'in uçurtmasına yıldırım çarptığını herkes bilir.",
+          "cap": "Franklin'in uçurtmasına *yıldırım* çarptığını herkes bilir."
+        },
+        {
+          "tts": "Oysa hiç çarpmadı.",
+          "cap": "Oysa hiç çarpmadı.",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "exactly one small diamond-shaped kite made of a pale silk handkerchief stretched on two crossed thin wooden sticks, a short sharp metal wire pointing up from its top corner, flying high in a dark grey thunderstorm sky, one thin lightning bolt far away on the distant horizon, far from the kite, {setting}, kite centered in the upper middle of the frame, wide shot looking up"
+      }
+    },
+    {
+      "id": "firtina",
+      "mood": "build",
+      "wind": 0.6,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#1a1e28"
+          ],
+          [
+            600,
+            "#3a4252"
+          ],
+          [
+            1100,
+            "#6a7280"
+          ]
+        ],
+        "glow": [
+          540,
+          1000,
+          520,
+          "#c8d0e0",
+          0.3,
+          0.6
+        ],
+        "far": {
+          "color": "#2a303c"
+        },
+        "mid": {
+          "type": "spruce",
+          "color": "#141a20",
+          "y": 1180
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#1a2218",
+          "y": 1222
+        }
+      },
+      "fx": [
+        "rain"
+      ],
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1222,
+          "h": 380,
+          "d": 1,
+          "arm": "point",
+          "coat": true,
+          "color": "#10141a",
+          "rim": "#c8d0e0"
+        },
+        {
+          "type": "tent",
+          "x": 800,
+          "y": 1222,
+          "h": 220,
+          "w": 280,
+          "lit": "#5a4a30"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "HAZİRAN 1752 · PHILADELPHIA",
+          "y": 330,
+          "dot": "gold",
+          "at": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "type": "tom",
+          "at": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Gök gürlüyor. Franklin, ipek mendilden bir uçurtmayı fırtınaya salıyor.",
+          "cap": "Gök gürlüyor. Franklin, *ipek mendilden* bir uçurtmayı fırtınaya salıyor."
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, seen from behind, standing alone just inside the open doorway of a small wooden shed, under the shed roof, holding a long string that rises up to exactly one small diamond-shaped pale silk kite in a dark grey thunderstorm sky, {setting}, wide shot from behind, kite and figure in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "anahtar",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0806"
+          ],
+          [
+            900,
+            "#1e1610"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          520,
+          "#c8b088",
+          0.45,
+          1.0
+        ]
+      },
+      "fx": [
+        "rain"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "tag",
+          "text": "SİVRİ TEL",
+          "x": 540,
+          "y": 480,
+          "size": 70,
+          "color": "ice",
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "tag",
+          "text": "METAL ANAHTAR",
+          "x": 540,
+          "y": 700,
+          "size": 70,
+          "color": "gold",
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "tag",
+          "text": "KURU İPEK İP",
+          "x": 540,
+          "y": 920,
+          "size": 70,
+          "color": "cream",
+          "at": "line:1:0.5"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.6"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Tepede sivri bir tel, ipin ucunda metal bir anahtar.",
+          "cap": "Tepede *sivri bir tel,* ipin ucunda *metal bir anahtar.*"
+        },
+        {
+          "tts": "Franklin bir kulübenin kapısında, ipek ipi kuru tutuyor.",
+          "cap": "Franklin bir kulübenin kapısında, *ipek ipi* kuru tutuyor."
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up of two hands in brown wool coat cuffs holding a dry pale silk ribbon, the ribbon tied to a long wet hemp string that rises upward, exactly one old-fashioned iron key with a round loop handle hanging on the hemp string just above the hands, raindrops falling outside a wooden shed doorway behind, dim stormy daylight, {setting}, key centered in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "bekleyis",
+      "mood": "tension",
+      "wind": 0.7,
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#05070c"
+          ],
+          [
+            1920,
+            "#121824"
+          ]
+        ],
+        "glow": [
+          540,
+          620,
+          520,
+          "#5a6a88",
+          0.45,
+          1.0
+        ]
+      },
+      "fx": [
+        "rain"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          25,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "HİÇBİR ŞEY",
+          "y": 450,
+          "size": 120,
+          "color": "white",
+          "stroke": 9,
+          "at": "line:0:0.7",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "LİFLER DİKİLİYOR",
+          "y": 450,
+          "size": 95,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:1:0.5"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1:0.5",
+          "dur": 0.4,
+          "amp": 10
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1:0.5",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.5",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Franklin'e göre, kara bir bulut geçiyor... hiçbir şey olmuyor.",
+          "cap": "Franklin'e göre, kara bir bulut geçiyor... *hiçbir şey* olmuyor."
+        },
+        {
+          "tts": "Ama sonra ipin lifleri dikiliyor.",
+          "cap": "Ama sonra ipin lifleri *dikiliyor.*"
+        }
+      ]
+    },
+    {
+      "id": "kivilcim",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#05060c"
+          ],
+          [
+            1920,
+            "#0c1224"
+          ]
+        ],
+        "glow": [
+          540,
+          640,
+          480,
+          "#6a8cff",
+          0.55,
+          1.0
+        ]
+      },
+      "fx": [
+        "embers"
+      ],
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          15,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KIVILCIM!",
+          "y": 520,
+          "size": 150,
+          "color": "ice",
+          "stroke": 10,
+          "at": "line:1"
+        },
+        {
+          "type": "tag",
+          "text": "YILDIRIM YOK",
+          "sub": "ıslak ip elektriği topluyor",
+          "x": 540,
+          "y": 860,
+          "size": 66,
+          "color": "gold",
+          "at": "line:2:0.3"
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.1
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "crack",
+          "at": "line:1"
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Elini anahtara yaklaştırıyor.",
+          "cap": "Elini *anahtara* yaklaştırıyor."
+        },
+        {
+          "tts": "Ve bir kıvılcım!",
+          "cap": "Ve bir kıvılcım!",
+          "style": "big"
+        },
+        {
+          "tts": "Yıldırım düşmemişti. Islak ip, bulutun elektriğini topluyordu.",
+          "cap": "Yıldırım düşmemişti. Islak ip, bulutun *elektriğini* topluyordu."
+        }
+      ],
+      "image": {
+        "prompt": "hands only close-up of one hand in a brown wool coat cuff with its knuckle held near exactly one old-fashioned iron key with a round loop handle hanging on a wet hemp string, a tiny bright blue-white electric spark jumping across the small gap between the knuckle and the key, loose hemp fibers standing straight out from the string, dark stormy background, {setting}, key centered in the upper middle of the frame"
+      }
+    },
+    {
+      "id": "yaesarpsaydi",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "glow": [
+          540,
+          700,
+          560,
+          "#2a3050",
+          0.6,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ],
+        "pan": [
+          -10,
+          10
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "ÇARPSAYDI?",
+          "y": 430,
+          "size": 140,
+          "color": "white",
+          "stroke": 9,
+          "at": 0.1,
+          "until": "line:2"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 430,
+          "size": 120,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:2",
+          "until": "end:-0.1"
+        },
+        {
+          "type": "route",
+          "points": [
+            [
+              180,
+              720,
+              "1752"
+            ],
+            [
+              900,
+              720,
+              "1753"
+            ]
+          ],
+          "at": "line:1",
+          "dur": 1.6
+        },
+        {
+          "type": "chip",
+          "text": "1752 · PHILADELPHIA · UÇURTMA",
+          "y": 900,
+          "dot": "gold",
+          "at": "line:1:0.2"
+        },
+        {
+          "type": "chip",
+          "text": "1753 · RUSYA · DEMİR ÇUBUK",
+          "y": 990,
+          "dot": "red",
+          "at": "line:1:0.6"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Peki ya yıldırım gerçekten çarpsaydı?",
+          "cap": "Peki ya yıldırım *gerçekten* çarpsaydı?"
+        },
+        {
+          "tts": "Cevap bir yıl sonra, Rusya'dan geldi.",
+          "cap": "Cevap bir yıl sonra, *Rusya'dan* geldi."
+        },
+        {
+          "tts": "Böyle hikâyeler için takip et.",
+          "cap": "Böyle hikâyeler için *takip et.*"
+        }
+      ]
+    },
+    {
+      "id": "richmann",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0d0a07"
+          ],
+          [
+            900,
+            "#2a1d10"
+          ],
+          [
+            1210,
+            "#3a2a18"
+          ],
+          [
+            1215,
+            "#120c07"
+          ],
+          [
+            1920,
+            "#0a0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#9ab0ff",
+          0.4,
+          1.0
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pany": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 700,
+          "y": 1215,
+          "h": 150,
+          "w": 420,
+          "color": "#1c140c",
+          "rim": "#9ab0ff"
+        },
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1215,
+          "h": 410,
+          "d": 1,
+          "arm": "point",
+          "coat": true,
+          "color": "#120d08",
+          "rim": "#9ab0ff"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1753 · ST. PETERSBURG",
+          "y": 330,
+          "dot": "red",
+          "at": 0.2
+        },
+        {
+          "type": "tag",
+          "text": "DEMİR ÇUBUK",
+          "x": 700,
+          "y": 700,
+          "size": 66,
+          "color": "ice",
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "big",
+          "text": "IŞIK TOPU",
+          "y": 480,
+          "size": 140,
+          "color": "ice",
+          "stroke": 9,
+          "at": "line:1:0.55"
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1:0.55",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "crack",
+          "at": "line:1:0.55"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.55",
+          "gain": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Fizikçi Georg Richmann, çatıdaki demir çubuğa bir ölçüm aleti bağlamıştı.",
+          "cap": "Fizikçi *Georg Richmann,* çatıdaki demir çubuğa bir ölçüm aleti bağlamıştı."
+        },
+        {
+          "tts": "Fırtınada, çubuktan küçük bir ışık topu sıçradı.",
+          "cap": "Fırtınada, çubuktan *küçük bir ışık topu* sıçradı."
+        },
+        {
+          "tts": "Richmann o an hayatını kaybetti.",
+          "cap": "Richmann o an hayatını kaybetti."
+        }
+      ],
+      "image": {
+        "prompt": "the inside of a dim 18th-century wooden study room during a thunderstorm, exactly one vertical iron rod coming down through the wooden ceiling and ending just above a small brass measuring instrument on a wooden table, a small glowing ball of pale blue light floating in the air beside the rod, rain streaking down a small window, a distant figure in silhouette standing at the far wall, face not visible, no modern objects, rod and glowing ball centered in the upper middle of the frame, wide shot"
+      }
+    },
+    {
+      "id": "kapanis",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#2a3048"
+          ],
+          [
+            600,
+            "#6a6a80"
+          ],
+          [
+            1100,
+            "#d8b890"
+          ]
+        ],
+        "glow": [
+          540,
+          1040,
+          520,
+          "#ffd8a8",
+          0.45,
+          0.6
+        ],
+        "mid": {
+          "type": "spruce",
+          "color": "#1a1e24",
+          "y": 1200
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#1e2418",
+          "y": 1222
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.08,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1222,
+          "h": 330,
+          "d": 1,
+          "arm": "point",
+          "coat": true,
+          "color": "#12141a",
+          "rim": "#ffd8a8"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "title",
+          "text": "FRANKLIN",
+          "sub": "Philadelphia · 1752",
+          "y": 420,
+          "size": 150,
+          "color": "gold",
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1",
+          "y": 760,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Franklin'in uçurtmasına yıldırım çarpmadı. Çarpsaydı, bu hikâyeyi anlatamazdı.",
+          "cap": "Franklin'in uçurtmasına yıldırım *çarpmadı.* Çarpsaydı, bu hikâyeyi *anlatamazdı.*"
+        },
+        {
+          "tts": "Yarın bir hikâye daha... takip et.",
+          "cap": "Yarın bir hikâye daha... *takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "exactly one small diamond-shaped pale silk kite with a short metal wire on its top corner flying high in a clearing evening sky after a thunderstorm, dark storm clouds drifting away on one side, a single long hemp string running down to {subject} seen from behind as a distant figure standing in a wet grassy field, {setting}, kite in the upper middle of the frame, wide shot"
+      }
+    }
+  ]
+}
