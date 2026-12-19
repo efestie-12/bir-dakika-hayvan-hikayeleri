@@ -1037,7 +1037,7 @@
         }
       ],
       "image": {
-        "prompt": "two mountaineers seen from behind sitting side by side on large rocks, {subject} and exactly one second climber in a bright blue hooded down jacket with the hood up, both faces not visible, looking up at a huge steep snow-covered mountain face, the storm clearing, calm blue-grey dusk light, {setting}, both figures and the mountain in the upper middle of the frame, wide shot"
+        "prompt": "exactly two people in total, two mountaineers seen from behind sitting close together on one large flat rock, on the left {subject}, on the right exactly one climber in a bright blue hooded down jacket with the hood up, empty rock and empty snow on both sides of them with nobody else, both faces not visible, they look up at a huge steep snow-covered mountain face in the distance, the storm clearing, calm blue-grey dusk light, {setting}, the two figures and the mountain in the upper middle of the frame, wide shot"
       }
     }
   ]
