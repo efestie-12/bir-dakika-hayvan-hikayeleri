@@ -1,0 +1,68 @@
+{
+ "visual": "image",
+ "scenes": 7,
+ "used": 7,
+ "counts": {
+  "cloudflare": 7
+ },
+ "fallback_all": false,
+ "seconds": 14.0,
+ "details": [
+  {
+   "scene": 0,
+   "id": "acilis",
+   "seed": 19852,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "a4a0e23f4d55a271.jpg"
+  },
+  {
+   "scene": 1,
+   "id": "zirve",
+   "seed": 19853,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "f786e53bfa3dbea0.jpg"
+  },
+  {
+   "scene": 3,
+   "id": "ucurum",
+   "seed": 19855,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "6193eb49801c0e6c.jpg"
+  },
+  {
+   "scene": 5,
+   "id": "yarik",
+   "seed": 19857,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "3e1f06cc319ef383.jpg"
+  },
+  {
+   "scene": 6,
+   "id": "surunme",
+   "seed": 19858,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "bdbad945d28c69bf.jpg"
+  },
+  {
+   "scene": 7,
+   "id": "kamp",
+   "seed": 19859,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "d2c48a828329f651.jpg"
+  },
+  {
+   "scene": 8,
+   "id": "kapanis",
+   "seed": 19860,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "36bcabc8b9092fda.jpg"
+  }
+ ]
+}
