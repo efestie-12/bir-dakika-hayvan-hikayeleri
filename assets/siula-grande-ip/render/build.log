@@ -1,0 +1,17 @@
+voice...
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +0%; 20 istek, 0 onbellek)
+  total 54.6s
+images: 7/7 (cloudflare 7)
+rendering 9 scenes @ 30 fps...
+  done ip
+  done zirve
+  done acilis
+  done yarik
+  done kesis
+  done surunme
+  done ucurum
+  done kamp
+  done kapanis
+music...
+kare kontrolü (siula-grande-ip.mp4): 1638 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 153 · en uzun durağan 7 kare (~0.2 sn) · tek kare tekrarı 85
+done -> out/siula-grande-ip.mp4  (303s)
