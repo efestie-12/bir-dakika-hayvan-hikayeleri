@@ -1,0 +1,1044 @@
+{
+  "slug": "siula-grande-ip",
+  "category": "hayatta-kalma",
+  "hook": "tek-karar",
+  "subject": "Joe Simpson ve Simon Yates, Siula Grande, Peru And Dağları, 1985",
+  "voice": "karma",
+  "key": "Am",
+  "music": false,
+  "youtube_title": "Arkadaşı ipin ucunda asılıydı… çantasında bir çakı vardı 🧗",
+  "description": "Fırtınada bir uçurum, ipin ucunda boşlukta asılı bir dağcı ve yukarıda onu tutmaya çalışan arkadaşı. İkisinin de saatleri sayılıydı.\n\nSen Simon'ın yerinde olsan ne yapardın?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.npr.org/2004/01/27/1619340/climber-and-author-joe-simpson\n- https://en.wikipedia.org/wiki/Touching_the_Void_(book)\n- https://www.redbull.com/int-en/theredbulletin/joe-simpson-touching-the-void-interview\n- https://thecourier.co.uk/fp/entertainment/834260/interview-with-simon-yates-the-man-who-cut-the-rope-in-award-winning-film-touching-the-void\n\n#shorts #gerçekhikaye #dağcılık #hayattakalma #touchingthevoid",
+  "tags": [
+    "Joe Simpson",
+    "Simon Yates",
+    "Siula Grande",
+    "Touching the Void",
+    "And Dağları",
+    "Peru",
+    "1985",
+    "dağcılık",
+    "hayatta kalma",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Joe": "Co",
+    "Simpson": "Simpsın",
+    "Yates": "Yeyts",
+    "Siula": "Siula"
+  },
+  "visual": "image",
+  "image_style": {
+    "seed": 19852,
+    "subject": "a lone young mountaineer in a bright red hooded down jacket with the hood up, dark blue climbing trousers, black helmet and a large grey backpack",
+    "setting": "1985, remote high snowy Andes mountains in Peru, steep ice and snow faces, jagged white peaks, no modern objects"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.8,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#0c1018"
+          ],
+          [
+            700,
+            "#26303e"
+          ],
+          [
+            1150,
+            "#5a6676"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#a8bcd8",
+          0.35,
+          0.8
+        ],
+        "far": {
+          "color": "#2c3644"
+        },
+        "mid": {
+          "color": "#1a222c"
+        },
+        "ground": {
+          "type": "ridge",
+          "color": "#c8d4e0",
+          "y": 1230
+        }
+      },
+      "fx": [
+        "blizzard"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.13
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 760,
+          "y": 1235,
+          "h": 380,
+          "d": -1,
+          "hat": "hood",
+          "arm": "hold",
+          "coat": true,
+          "color": "#1c2430",
+          "rim": "#a8bcd8"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "İPİN UCUNDA",
+          "y": 380,
+          "size": 120,
+          "color": "white",
+          "stroke": 9,
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "BİR ÇAKI",
+          "y": 550,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Arkadaşı fırtınada, bir ipin ucunda boşlukta asılıydı.",
+          "cap": "Arkadaşı fırtınada, bir *ipin ucunda* boşlukta asılıydı."
+        },
+        {
+          "tts": "Ve çantasında bir çakı vardı.",
+          "cap": "Ve çantasında bir çakı vardı.",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "exactly one thin rope hanging straight down over the overhanging edge of a huge ice cliff in a snowstorm, {subject} in silhouette hanging alone in the air at the end of the rope far below the cliff edge, face not visible, only dark blue shadow below him, dim stormy blue-grey dusk light, {setting}, rope and hanging figure in the upper middle of the frame, wide shot from the side"
+      }
+    },
+    {
+      "id": "zirve",
+      "mood": "build",
+      "wind": 0.5,
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#8fb4d8"
+          ],
+          [
+            700,
+            "#c9dcea"
+          ],
+          [
+            1150,
+            "#f2f5f8"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          600,
+          "#ffffff",
+          0.5,
+          0.8
+        ],
+        "far": {
+          "color": "#b8c8d8"
+        },
+        "mid": {
+          "color": "#8ea2b8"
+        },
+        "ground": {
+          "color": "#e8eef4"
+        },
+        "fg": {
+          "color": "#cfd9e4",
+          "y": 1300
+        }
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1230,
+          "h": 360,
+          "d": 1,
+          "hat": "hood",
+          "arm": "point",
+          "coat": true,
+          "color": "#1c2430"
+        },
+        {
+          "type": "person",
+          "x": 760,
+          "y": 1230,
+          "h": 350,
+          "d": -1,
+          "hat": "hood",
+          "arm": "down",
+          "coat": true,
+          "color": "#26303c"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "1985 · SİULA GRANDE · PERU",
+          "y": 330,
+          "dot": "gold",
+          "at": 0.2
+        },
+        {
+          "type": "tag",
+          "text": "SAĞ BACAK KIRIK",
+          "x": 540,
+          "y": 620,
+          "size": 70,
+          "color": "red",
+          "at": "line:1:0.5"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1",
+          "dur": 0.5,
+          "amp": 16
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.07
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.4
+        },
+        {
+          "type": "crack",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Joe Simpson ve Simon Yates zirveye çıkıyor.",
+          "cap": "*Joe Simpson* ve *Simon Yates* zirveye çıkıyor."
+        },
+        {
+          "tts": "İnişte Joe düşüyor, bacağı kırılıyor.",
+          "cap": "İnişte Joe *düşüyor,* bacağı *kırılıyor.*"
+        }
+      ],
+      "image": {
+        "prompt": "two mountaineers seen from behind standing side by side on a narrow snowy summit ridge: {subject}, and beside him exactly one second climber in a bright blue hooded down jacket with the hood up, both faces not visible, grey storm clouds gathering over jagged white peaks, dim stormy blue-grey light, {setting}, both figures in the upper middle of the frame, wide shot"
+      }
+    },
+    {
+      "id": "ip",
+      "mood": "tension",
+      "wind": 0.9,
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#03050a"
+          ],
+          [
+            1920,
+            "#101824"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          520,
+          "#4a6688",
+          0.45,
+          1.0
+        ]
+      },
+      "fx": [
+        "blizzard"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          25,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "tag",
+          "text": "İKİ İP · ~90 METRE",
+          "x": 540,
+          "y": 520,
+          "size": 70,
+          "color": "ice",
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "big",
+          "text": "FIRTINA",
+          "y": 780,
+          "size": 150,
+          "color": "white",
+          "stroke": 9,
+          "at": "line:1"
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": "line:1"
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Simon, Joe'yu iple aşağı indiriyor.",
+          "cap": "Simon, Joe'yu *iple* aşağı indiriyor."
+        },
+        {
+          "tts": "Sonra fırtına başlıyor.",
+          "cap": "Sonra *fırtına* başlıyor."
+        }
+      ]
+    },
+    {
+      "id": "ucurum",
+      "mood": "tension",
+      "wind": 1.0,
+      "backdrop": {
+        "preset": "ice_night",
+        "sky": [
+          [
+            -200,
+            "#030409"
+          ],
+          [
+            900,
+            "#0e1420"
+          ],
+          [
+            1200,
+            "#1e2836"
+          ]
+        ],
+        "aurora": 0.0,
+        "stars": 0,
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#2e3a48",
+          "y": 1180
+        },
+        "fg": {
+          "color": "#0a0e14",
+          "y": 1320
+        }
+      },
+      "fx": [
+        "blizzard"
+      ],
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pany": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 760,
+          "y": 1180,
+          "h": 300,
+          "d": -1,
+          "hat": "hood",
+          "arm": "hold",
+          "coat": true,
+          "color": "#0c1016",
+          "rim": "#9fb8d8"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KAR ÇÖZÜLÜYOR",
+          "y": 420,
+          "size": 95,
+          "color": "white",
+          "stroke": 9,
+          "at": "line:1",
+          "until": "line:2"
+        },
+        {
+          "type": "big",
+          "text": "BİR SAAT+",
+          "y": 420,
+          "size": 150,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:2"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.5",
+          "dur": 0.5,
+          "amp": 12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": "line:0:0.4"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.5",
+          "gain": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Joe bir uçurumdan kayıp boşlukta asılı kalıyor.",
+          "cap": "Joe bir uçurumdan kayıp *boşlukta* asılı kalıyor."
+        },
+        {
+          "tts": "Simon'ın altındaki kar çözülüyor.",
+          "cap": "Simon'ın altındaki kar *çözülüyor.*"
+        },
+        {
+          "tts": "Bir saati aşkın dayanıyor. Sonra çakıyı hatırlıyor.",
+          "cap": "Bir saati aşkın dayanıyor. Sonra *çakıyı* hatırlıyor."
+        }
+      ],
+      "image": {
+        "prompt": "exactly one climber in a bright blue hooded down jacket with the hood up, seen from behind, sitting alone in a shallow seat dug into a steep snow slope, both gloved hands gripping exactly one taut rope that runs down over a dark snowy edge into thick blowing snow, nothing visible beyond the edge, heavy snowstorm at night, dim blue-grey light, {setting}, seated figure in the upper middle of the frame, medium wide shot from behind"
+      }
+    },
+    {
+      "id": "kesis",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#020306"
+          ],
+          [
+            1920,
+            "#0a1018"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#5a7aa8",
+          0.45,
+          1.0
+        ]
+      },
+      "fx": [
+        "snow"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -15,
+          15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "İPİ KESTİ",
+          "y": 420,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": 0.1
+        },
+        {
+          "type": "cracks",
+          "x": 540,
+          "y": 820,
+          "n": 7,
+          "length": 360,
+          "seed": 85,
+          "dur": 0.6,
+          "at": "line:1"
+        }
+      ],
+      "flash": [
+        {
+          "at": 0.1,
+          "dur": 0.12
+        }
+      ],
+      "punch": [
+        {
+          "at": 0.1,
+          "amount": 0.08
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1",
+          "dur": 0.7,
+          "amp": 20
+        }
+      ],
+      "sfx": [
+        {
+          "type": "crack",
+          "at": 0.1
+        },
+        {
+          "type": "impact",
+          "at": 0.1,
+          "gain": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.5
+        },
+        {
+          "type": "crack",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Simon ipi kesiyor.",
+          "cap": "Simon ipi *kesiyor.*",
+          "style": "big"
+        },
+        {
+          "tts": "Joe karanlıkta, derin bir buz yarığına düşüyor.",
+          "cap": "Joe karanlıkta, derin bir *buz yarığına* düşüyor."
+        }
+      ]
+    },
+    {
+      "id": "yarik",
+      "mood": "wonder",
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#6a86a8"
+          ],
+          [
+            700,
+            "#b8c8d8"
+          ],
+          [
+            1150,
+            "#e4eaf0"
+          ]
+        ],
+        "glow": [
+          540,
+          950,
+          560,
+          "#ffffff",
+          0.4,
+          0.8
+        ],
+        "far": {
+          "color": "#9aaabc"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#dfe6ee",
+          "y": 1230
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 760,
+          "y": 1235,
+          "h": 330,
+          "d": -1,
+          "hat": "hood",
+          "arm": "down",
+          "coat": true,
+          "color": "#1c2430",
+          "motion": "walk",
+          "speed": -25
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "YAŞIYORDU",
+          "y": 420,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1",
+          "until": "line:2"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 420,
+          "size": 120,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:2",
+          "until": "end:-0.1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sabah Simon yarığı görüp kampa dönüyor.",
+          "cap": "Sabah Simon *yarığı* görüp kampa dönüyor."
+        },
+        {
+          "tts": "Ama Joe yaşıyordu.",
+          "cap": "Ama Joe *yaşıyordu.*",
+          "style": "big"
+        },
+        {
+          "tts": "Bunun gibi hikâyeler için takip et.",
+          "cap": "Bunun gibi hikâyeler için *takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "a long deep dark blue crack splitting a white glacier in pale early morning light, exactly one climber in a bright blue hooded down jacket with the hood up, seen from behind, face not visible, standing alone several steps back from the edge of the crack and looking down into it, fresh snow all around, dim cold blue-grey light, {setting}, crack and figure in the upper middle of the frame, wide shot"
+      }
+    },
+    {
+      "id": "surunme",
+      "mood": "drive",
+      "wind": 0.5,
+      "backdrop": {
+        "preset": "desert_sunset",
+        "sky": [
+          [
+            -200,
+            "#3a4a5e"
+          ],
+          [
+            700,
+            "#7a8898"
+          ],
+          [
+            1150,
+            "#b8c0c8"
+          ]
+        ],
+        "sun": [
+          540,
+          2400,
+          10,
+          "#c8d0d8"
+        ],
+        "glow": [
+          540,
+          1000,
+          520,
+          "#d8dee6",
+          0.3,
+          0.6
+        ],
+        "far": {
+          "type": "ridge",
+          "color": "#6a7888",
+          "y": 1080,
+          "amp": 140
+        },
+        "mid": {
+          "type": "rocks",
+          "color": "#3a3e44",
+          "y": 1220
+        },
+        "ground": {
+          "type": "ridge",
+          "color": "#5a5e64",
+          "y": 1235
+        }
+      },
+      "fx": [
+        "dust"
+      ],
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 360,
+          "y": 1240,
+          "h": 200,
+          "d": 1,
+          "hat": "hood",
+          "arm": "down",
+          "coat": true,
+          "color": "#1a1c20",
+          "rim": "#d8dee6",
+          "motion": "walk",
+          "speed": 12
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "GÜNLERCE",
+          "y": 440,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.4"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Yarıkta bir çıkış buluyor.",
+          "cap": "Yarıkta bir *çıkış* buluyor."
+        },
+        {
+          "tts": "Sonra kırık bacağıyla günlerce sürünüyor.",
+          "cap": "Sonra kırık bacağıyla *günlerce* sürünüyor."
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, seen from behind, face not visible, crawling alone on hands and knees across a vast grey rocky glacier moraine, one leg stiff and dragging behind him, a single tiny figure with no one else in sight, low grey clouds, dim overcast blue-grey light, {setting}, crawling figure in the upper middle of the frame, wide shot"
+      }
+    },
+    {
+      "id": "kamp",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#05060a"
+          ],
+          [
+            900,
+            "#141018"
+          ],
+          [
+            1220,
+            "#2a1e16"
+          ],
+          [
+            1225,
+            "#0e0a08"
+          ],
+          [
+            1920,
+            "#080605"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          480,
+          "#ffb060",
+          0.5,
+          1.0
+        ]
+      },
+      "fx": [
+        "embers"
+      ],
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          -15,
+          15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 700,
+          "y": 1225,
+          "h": 380,
+          "d": -1,
+          "hat": "hood",
+          "arm": "down",
+          "coat": true,
+          "color": "#120c08",
+          "rim": "#ffb060"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SON GECE",
+          "y": 420,
+          "size": 150,
+          "color": "white",
+          "stroke": 9,
+          "at": 0.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Son gece, Simon onu kampın kenarında buluyor.",
+          "cap": "Son gece, Simon onu *kampın kenarında* buluyor."
+        }
+      ],
+      "image": {
+        "prompt": "a small remote mountain base camp at night on rocky ground beside a still glacial lake, exactly one small dome tent glowing warm orange from a lantern inside, {subject} as a distant figure in silhouette lying on the rocks at the edge of the warm light, face not visible, deep blue night, dark snowy peaks behind, {setting}, tent and figure in the upper middle of the frame, wide shot"
+      }
+    },
+    {
+      "id": "kapanis",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#1e2a44"
+          ],
+          [
+            650,
+            "#5a6a88"
+          ],
+          [
+            1150,
+            "#c8b0a0"
+          ]
+        ],
+        "glow": [
+          540,
+          1050,
+          520,
+          "#ffd0b0",
+          0.45,
+          0.6
+        ],
+        "far": {
+          "color": "#3a4458"
+        },
+        "mid": {
+          "color": "#24283a"
+        },
+        "ground": {
+          "type": "ridge",
+          "color": "#1a1e2a",
+          "y": 1240
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.08,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1245,
+          "h": 300,
+          "d": 1,
+          "hat": "hood",
+          "arm": "down",
+          "coat": true,
+          "color": "#12141c",
+          "rim": "#ffd0b0"
+        },
+        {
+          "type": "person",
+          "x": 820,
+          "y": 1245,
+          "h": 300,
+          "d": -1,
+          "hat": "hood",
+          "arm": "pocket",
+          "coat": true,
+          "color": "#12141c",
+          "rim": "#ffd0b0"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SİULA GRANDE",
+          "sub": "Joe Simpson · Simon Yates · 1985",
+          "y": 400,
+          "size": 120,
+          "color": "gold",
+          "stroke": 10,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:1",
+          "y": 760,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Joe sonradan, kendisinin de ipi keseceğini söyledi.",
+          "cap": "Joe sonradan, Simon'ın yerinde olsa *kendisinin de* ipi keseceğini söyledi."
+        },
+        {
+          "tts": "Yarın bir hikâye daha... takip et.",
+          "cap": "Yarın bir hikâye daha... *takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "two mountaineers seen from behind sitting side by side on large rocks, {subject} and exactly one second climber in a bright blue hooded down jacket with the hood up, both faces not visible, looking up at a huge steep snow-covered mountain face, the storm clearing, calm blue-grey dusk light, {setting}, both figures and the mountain in the upper middle of the frame, wide shot"
+      }
+    }
+  ]
+}

@@ -4585,6 +4585,71 @@
     "images": 6
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "siula-grande-ip",
+   "date": "2026-12-19",
+   "slot": "manual",
+   "title": "Arkadaşı ipin ucunda asılıydı… çantasında bir çakı vardı 🧗",
+   "category": "hayatta-kalma",
+   "hook": "tek-karar",
+   "subject": "Joe Simpson ve Simon Yates, Siula Grande, Peru And Dağları, 1985",
+   "hook_text": "\"Arkadaşı fırtınada, bir ipin ucunda boşlukta asılıydı.\" / \"Ve çantasında bir çakı vardı.\"",
+   "topic": "1985'te Peru And Dağları'nda Siula Grande inişinde sağ bacağı kırılan Joe Simpson'ı Simon Yates'in iki bağlı iple fırtınada aşağı indirmesi; Joe'nun uçurumdan kayıp boşlukta asılı kalması, Simon'ın oturduğu karın çözülmesi, bir saati aşkın dayanıp çantasındaki çakıyla ipi kesmesi; Joe'nun buz yarığına düşmesi, Simon'ın onu kaybettiğini sanıp kampa dönmesi; Joe'nun yarıkta derine inip çıkış bulması, kırık bacakla günlerce sürünüp son gece kampa ulaşması; Joe'nun sonradan kendisinin de ipi keseceğini söylemesi. Tutma süresi (1 sa / 1,5 sa), sürünme süresi (3 / 3,5 / 4 gün), mesafe (8 / 13 km), yarığa düşüş yüksekliği (15 / 60 m) çelişkili olduğu için kullanılmadı; Richard Hawking adı ve yaralanma ayrıntıları yazılmadı.",
+   "structure": "tek-karar soğuk açılış (ipin ucunda asılı arkadaş 'İPİN UCUNDA' / 'BİR ÇAKI', görsel) → 1985 Siula Grande chip, zirve ve düşüş/kırık bacak (görsel) → plain_dark iki ip ~90 m, FIRTINA → uçurumda asılı, kar çözülüyor, ikinci kanca 'çakıyı hatırlıyor' (görsel) → imza veri: plain_dark cracks 'İPİ KESTİ' + yarığa düşüş → sabah yarık, 'YAŞIYORDU' + takip çağrısı (%63, görsel) → günlerce sürünme (görsel) → son gece kamp (görsel) → kapanış: Joe da keserdim dedi, takip et (görsel); müzik yok, ~50 sn Piper",
+   "sources": [
+    "https://www.npr.org/2004/01/27/1619340/climber-and-author-joe-simpson",
+    "https://en.wikipedia.org/wiki/Touching_the_Void_(book)",
+    "https://www.redbull.com/int-en/theredbulletin/joe-simpson-touching-the-void-interview",
+    "https://thecourier.co.uk/fp/entertainment/834260/interview-with-simon-yates-the-man-who-cut-the-rope-in-award-winning-film-touching-the-void"
+   ],
+   "style": {
+    "backdrops": [
+     "mountain_dawn",
+     "plain_dark",
+     "ice_night",
+     "desert_sunset",
+     "plain_warm"
+    ],
+    "actors": [
+     "person"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "tag",
+     "cracks",
+     "outro"
+    ],
+    "fx": [
+     "blizzard",
+     "snow",
+     "dust",
+     "embers"
+    ],
+    "moods": [
+     "tension",
+     "build",
+     "tension",
+     "tension",
+     "drive",
+     "wonder",
+     "drive",
+     "warm",
+     "resolve"
+    ],
+    "key": "Am",
+    "voice": "emel",
+    "scenes": 9,
+    "opening_backdrop": "mountain_dawn",
+    "hook_overlay": [
+     "İPİN UCUNDA",
+     "BİR ÇAKI"
+    ],
+    "visual": "image",
+    "images": 7
+   },
+   "status": "hazırlandı"
   }
  ]
 }
