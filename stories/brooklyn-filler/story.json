@@ -1,0 +1,865 @@
+{
+  "slug": "brooklyn-filler",
+  "category": "hayvan",
+  "hook": "ters-sonuc",
+  "subject": "Barnum'un filleri ve Jumbo, Brooklyn Köprüsü, New York, 1884",
+  "voice": "karma",
+  "key": "Fm",
+  "music": false,
+  "youtube_title": "Bu köprü çökecek sanılıyordu… sonra üstüne filler çıktı 🐘",
+  "description": "Yeni açılan dev bir köprü, ona adım atmaya korkan bir şehir ve bir gece üstüne çıkan bir fil sürüsü.\n\nSen o gece köprüde olsan, fillerin arkasından yürür müydün?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.history.com/articles/brooklyn-bridge-elephant-procession-p-t-barnum-jumbo-1884\n- https://www.cbc.ca/natureofthings/features/jumbos-stroll-over-new-yorks-brooklyn-bridge\n- https://www.6sqft.com/one-week-after-the-brooklyn-bridge-opened-a-rumor-of-its-collapse-caused-a-fatal-stampede/\n- https://en.wikipedia.org/wiki/Brooklyn_Bridge_stampede\n- https://en.wikipedia.org/wiki/Jumbo\n\n#shorts #gerçekhikaye #brooklynköprüsü #jumbo #fil",
+  "tags": [
+    "Brooklyn Köprüsü",
+    "Jumbo",
+    "Barnum",
+    "fil",
+    "New York",
+    "1884",
+    "1883",
+    "sirk",
+    "hayvan hikayeleri",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Brooklyn": "Bruklin",
+    "Barnum": "Barnım",
+    "Jumbo": "Cambo"
+  },
+  "visual": "image",
+  "image_style": {
+    "seed": 18845,
+    "subject": "one enormous adult African bush elephant with huge fan-shaped ears, short ivory tusks and deeply wrinkled dark grey skin, no saddle, no harness, nothing on its back",
+    "setting": "1880s New York on the East River, a newly built long suspension bridge with massive grey granite towers each pierced by two tall pointed gothic arches, thick steel cables, gas lamps, no modern objects, no cars"
+  },
+  "cover": {
+    "title": "BU KÖPRÜ\nÇÖKECEK Mİ?",
+    "accent": "ÇÖKECEK Mİ?",
+    "sub": "Üstünde bir fil sürüsü"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#03050c"
+          ],
+          [
+            800,
+            "#0c1428"
+          ],
+          [
+            1180,
+            "#1e2a40"
+          ]
+        ],
+        "glow": [
+          760,
+          820,
+          480,
+          "#ffb45a",
+          0.45,
+          1.0
+        ],
+        "far": {
+          "type": "city",
+          "color": "#0a101c",
+          "y": 1150,
+          "hmin": 50,
+          "hmax": 150
+        },
+        "mid": {
+          "type": "none"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#2a1e14",
+          "y": 1225
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "elephant",
+          "x": 380,
+          "y": 1225,
+          "h": 430,
+          "d": 1,
+          "color": "#0e1016",
+          "rim": "#ffb45a",
+          "motion": "walk",
+          "speed": 8
+        },
+        {
+          "type": "lamp",
+          "x": 960,
+          "y": 1225,
+          "h": 300
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "ÇÖKECEK Mİ?",
+          "y": 380,
+          "size": 120,
+          "color": "white",
+          "stroke": 9,
+          "at": 0
+        },
+        {
+          "type": "big",
+          "text": "FİLLER ÇIKTI",
+          "y": 550,
+          "size": 120,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Herkes bu köprünün çökeceğinden korkuyordu.",
+          "cap": "Herkes bu köprünün *çökeceğinden* korkuyordu."
+        },
+        {
+          "tts": "Sonra üstüne filler çıktı.",
+          "cap": "Sonra üstüne filler çıktı.",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "{subject} walking straight toward the camera along the wooden deck of a long suspension bridge at night, seen from a very low angle near its front feet so it towers huge over the viewer, behind it exactly one massive granite bridge tower with two tall pointed gothic arches and steel cables fanning down, exactly one warm gas lamp beside the walkway lighting the elephant from the side, deep blue-black night, strong contrast, {setting}, the elephant large in the upper middle of the frame, the lower third dark empty wooden planks"
+      }
+    },
+    {
+      "id": "kopru",
+      "mood": "wonder",
+      "backdrop": {
+        "preset": "ocean_dusk",
+        "sky": [
+          [
+            -200,
+            "#0e1830"
+          ],
+          [
+            700,
+            "#3a4a70"
+          ],
+          [
+            1130,
+            "#c8906a"
+          ]
+        ],
+        "glow": [
+          540,
+          1100,
+          520,
+          "#ffb070",
+          0.45,
+          0.5
+        ],
+        "far": {
+          "type": "city",
+          "color": "#141a28",
+          "y": 1120,
+          "hmin": 50,
+          "hmax": 150
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "ship",
+          "x": 300,
+          "y": 1140,
+          "h": 140,
+          "rim": "#ffb070",
+          "speed": 10
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "MAYIS 1883 · NEW YORK",
+          "y": 330,
+          "dot": "gold",
+          "at": 0.2
+        },
+        {
+          "type": "tag",
+          "text": "EN UZUN ASMA KÖPRÜ",
+          "sub": "o yıl dünyada",
+          "x": 540,
+          "y": 640,
+          "size": 70,
+          "color": "gold",
+          "at": "line:1"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Nehrin üstünde dev bir köprü açılıyor: Brooklyn Köprüsü.",
+          "cap": "Nehrin üstünde dev bir köprü açılıyor: *Brooklyn Köprüsü.*"
+        },
+        {
+          "tts": "O yıl dünyanın en uzun asma köprüsü.",
+          "cap": "O yıl dünyanın *en uzun* asma köprüsü."
+        }
+      ],
+      "image": {
+        "prompt": "a newly finished long suspension bridge spanning a wide river at blue hour dusk, exactly two massive grey granite towers each with two tall pointed gothic arches, thick steel main cables and a web of thin diagonal stay cables, a few small wooden sailing ships on the calm water below, low brick warehouses on both banks, warm gas lamps glowing along the bridge deck, {setting}, the bridge across the upper middle of the frame, wide shot from the riverbank, dark calm water in the lower third"
+      }
+    },
+    {
+      "id": "panik",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#120a06"
+          ],
+          [
+            1000,
+            "#2a1a0e"
+          ],
+          [
+            1920,
+            "#0c0705"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ff9a50",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          25,
+          -25
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "PANİK",
+          "y": 460,
+          "size": 150,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "tag",
+          "text": "KÖPRÜ ÇÖKÜYOR?",
+          "sub": "söylenti",
+          "x": 540,
+          "y": 700,
+          "size": 75,
+          "color": "gold",
+          "at": "line:1:0.3"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.5,
+          "amp": 16
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.6",
+          "amount": 0.07
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 1.4
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "whoosh",
+          "at": "line:1:0.3"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bir hafta dolmadan, merdivende bir kadın düşüyor.",
+          "cap": "Bir hafta dolmadan, merdivende bir kadın *düşüyor.*"
+        },
+        {
+          "tts": "Köprü çöküyor sanılıyor.",
+          "cap": "Köprü *çöküyor* sanılıyor."
+        },
+        {
+          "tts": "İzdihamda insanlar hayatını kaybediyor.",
+          "cap": "İzdihamda insanlar *hayatını kaybediyor.*"
+        }
+      ]
+    },
+    {
+      "id": "korku",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#02040a"
+          ],
+          [
+            1920,
+            "#0c1222"
+          ]
+        ],
+        "glow": [
+          540,
+          700,
+          520,
+          "#3a4e7a",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pany": [
+          20,
+          -20
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "GÜVEN YOK",
+          "y": 440,
+          "size": 150,
+          "color": "white",
+          "stroke": 9,
+          "at": 0.2,
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "ÇÖZÜM?",
+          "y": 440,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.0
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Şehir artık köprüye güvenmiyor.",
+          "cap": "Şehir artık köprüye *güvenmiyor.*"
+        },
+        {
+          "tts": "Çözüm ise hiç beklenmedik bir yerden geliyor.",
+          "cap": "Çözüm ise *hiç beklenmedik* bir yerden geliyor."
+        }
+      ]
+    },
+    {
+      "id": "barnum",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#140c08"
+          ],
+          [
+            800,
+            "#3a2414"
+          ],
+          [
+            1200,
+            "#6a4426"
+          ]
+        ],
+        "glow": [
+          540,
+          900,
+          520,
+          "#ffc070",
+          0.5,
+          1.0
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#1a120c",
+          "y": 1225
+        },
+        "far": {
+          "type": "city",
+          "color": "#24160e",
+          "y": 1180,
+          "hmin": 50,
+          "hmax": 140
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "elephant",
+          "x": 620,
+          "y": 1225,
+          "h": 460,
+          "d": -1,
+          "color": "#120c08",
+          "rim": "#ffc070"
+        },
+        {
+          "type": "person",
+          "x": 270,
+          "y": 1225,
+          "h": 300,
+          "d": 1,
+          "hat": "hat",
+          "arm": "point",
+          "coat": true,
+          "color": "#120c08",
+          "rim": "#ffc070"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "tag",
+          "text": "JUMBO · ~6 TON",
+          "x": 540,
+          "y": 520,
+          "size": 75,
+          "color": "gold",
+          "at": "line:0:0.5"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sirkçi Barnum'un altı tonluk bir fili var: Jumbo.",
+          "cap": "Sirkçi *Barnum'un* altı tonluk bir fili var: *Jumbo.*"
+        },
+        {
+          "tts": "Teklifi daha önce reddedilmişti. Bu kez cevap evet.",
+          "cap": "Teklifi daha önce *reddedilmişti.* Bu kez cevap *evet.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject} standing calmly inside a large dim circus tent lit by warm oil lanterns, beside it exactly one man in a long black frock coat and a black top hat seen from behind, face not visible, the man barely half as tall as the elephant, straw on the ground, blue hour light coming through the open tent flap, 1880s, no modern objects, the elephant and the man in the upper middle of the frame, medium wide shot, dark straw floor in the lower third"
+      }
+    },
+    {
+      "id": "yuruyus",
+      "mood": "drive",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#02040c"
+          ],
+          [
+            800,
+            "#0a1430"
+          ],
+          [
+            1150,
+            "#24345a"
+          ]
+        ],
+        "stars": 200,
+        "glow": [
+          540,
+          1000,
+          520,
+          "#ffb45a",
+          0.35,
+          0.6
+        ],
+        "far": {
+          "type": "city",
+          "color": "#060a14",
+          "y": 1130,
+          "hmin": 50,
+          "hmax": 150
+        },
+        "mid": {
+          "type": "none"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#22180e",
+          "y": 1215
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pan": [
+          -30,
+          30
+        ]
+      },
+      "actors": [
+        {
+          "type": "elephant",
+          "x": -60,
+          "y": 1215,
+          "h": 270,
+          "d": 1,
+          "color": "#0a0c12",
+          "rim": "#ffb45a",
+          "motion": "walk",
+          "speed": 30
+        },
+        {
+          "type": "elephant",
+          "x": 300,
+          "y": 1215,
+          "h": 270,
+          "d": 1,
+          "color": "#0a0c12",
+          "rim": "#ffb45a",
+          "motion": "walk",
+          "speed": 30
+        },
+        {
+          "type": "elephant",
+          "x": 660,
+          "y": 1215,
+          "h": 270,
+          "d": 1,
+          "color": "#0a0c12",
+          "rim": "#ffb45a",
+          "motion": "walk",
+          "speed": 30
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "17 MAYIS 1884 · AKŞAM",
+          "y": 330,
+          "dot": "gold",
+          "at": 0.2
+        },
+        {
+          "type": "big",
+          "text": "20+ FİL",
+          "y": 560,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.5",
+          "until": "line:2"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 560,
+          "size": 120,
+          "color": "gold",
+          "stroke": 9,
+          "at": "line:2",
+          "until": "end:-0.1"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.6,
+          "amp": 14
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.6",
+          "amount": 0.06
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 1.4
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.6"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bir akşam, yirmiden fazla fil köprüye adım atıyor.",
+          "cap": "Bir akşam, *yirmiden fazla fil* köprüye adım atıyor."
+        },
+        {
+          "tts": "Arkalarında on yedi deve.",
+          "cap": "Arkalarında *17 deve.*"
+        },
+        {
+          "tts": "Böyle hikâyeler her gün burada. Takip et.",
+          "cap": "Böyle hikâyeler her gün burada. *Takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "a long single-file line of many African elephants walking slowly across the wooden deck of a long suspension bridge at night, seen from the side, exactly one massive granite tower with two tall pointed gothic arches rising behind them with steel cables, warm gas lamps along the railing, dark distant figures in silhouette watching along the railing, deep blue night sky, {setting}, the line of elephants and the tower in the upper middle of the frame, wide shot, dark river in the lower third"
+      }
+    },
+    {
+      "id": "karsi-kiyi",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "plain_dark",
+        "sky": [
+          [
+            -200,
+            "#03050a"
+          ],
+          [
+            1920,
+            "#101a2a"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb45a",
+          0.35,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KARŞIDA",
+          "sub": "köprü dayandı",
+          "y": 560,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.2,
+          "gain": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ve filler, karşıya sağ salim geçiyor.",
+          "cap": "Ve filler, karşıya *sağ salim* geçiyor."
+        }
+      ],
+      "punch": [
+        {
+          "at": 0.2,
+          "amount": 0.06
+        }
+      ]
+    },
+    {
+      "id": "kapanis",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "ocean_dusk",
+        "sky": [
+          [
+            -200,
+            "#1a2440"
+          ],
+          [
+            700,
+            "#6a6a88"
+          ],
+          [
+            1130,
+            "#f0b088"
+          ]
+        ],
+        "glow": [
+          540,
+          1100,
+          560,
+          "#ffd0a0",
+          0.5,
+          0.5
+        ],
+        "far": {
+          "type": "city",
+          "color": "#2a2838",
+          "y": 1120,
+          "hmin": 50,
+          "hmax": 150
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ],
+        "pany": [
+          15,
+          -15
+        ]
+      },
+      "actors": [],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "BROOKLYN",
+          "sub": "Barnum'un filleri · 1884",
+          "y": 400,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": 0.4
+        },
+        {
+          "type": "outro",
+          "at": "line:2",
+          "y": 760,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bu, Barnum'un sirkine de dev bir reklamdı.",
+          "cap": "Bu, Barnum'un sirkine de *dev bir reklamdı.*"
+        },
+        {
+          "tts": "Ama korkulan köprüye güveni, bir fil sürüsü getirdi.",
+          "cap": "Ama korkulan köprüye güveni, *bir fil sürüsü* getirdi."
+        },
+        {
+          "tts": "Yarın bir hikâye daha... takip et.",
+          "cap": "Yarın bir hikâye daha... *takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "a long suspension bridge with massive grey granite towers with two tall pointed gothic arches at calm blue hour dawn, soft pink and gold light rising over the river, the wooden walkway open and peaceful with a few distant figures in silhouette strolling across, warm gas lamps still glowing, {setting}, the bridge tower in the upper middle of the frame, wide shot, calm dark water in the lower third"
+      }
+    }
+  ]
+}

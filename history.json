@@ -4650,6 +4650,68 @@
     "images": 7
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "brooklyn-filler",
+   "date": "2026-12-21",
+   "slot": "manual",
+   "title": "Bu köprü çökecek sanılıyordu… sonra üstüne filler çıktı 🐘",
+   "category": "hayvan",
+   "hook": "ters-sonuc",
+   "subject": "Barnum'un filleri ve Jumbo, Brooklyn Köprüsü, New York, 1884",
+   "hook_text": "\"Herkes bu köprünün çökeceğinden korkuyordu.\" / \"Sonra üstüne filler çıktı.\"",
+   "topic": "Mayıs 1883'te açılan, o yıl dünyanın en uzun asma köprüsü olan Brooklyn Köprüsü'nde bir hafta dolmadan merdivende bir kadının düşmesi ve 'köprü çöküyor' paniğiyle izdiham; halkın köprüye güvenmemesi; daha önce reddedilen teklifiyle sirkçi P. T. Barnum'un 17 Mayıs 1884 akşamı Jumbo (~6 ton) dahil yirmiden fazla fil ve 17 deveyi köprüden geçirmesi, fillerin karşıya sağ salim varması, gazetelerin övgüsü; ters köşe: aynı zamanda sirke dev reklam, güveni bir fil sürüsü getirdi. Fil sayısı (20/21), Jumbo'nun yeri (önde/arkada), izdihamda ölü sayısı (12/15), 5.000 $ geçiş ücreti teklifi ve mahkeme kararı çelişkili/tek kaynaklı olduğu için kullanılmadı.",
+   "structure": "ters-sonuc soğuk açılış (gece köprüde dev fil 'ÇÖKECEK Mİ?' / 'FİLLER ÇIKTI', görsel, kapak kurgusu) → Mayıs 1883 New York chip, köprü açılıyor 'EN UZUN ASMA KÖPRÜ' (görsel) → plain_warm 'PANİK' + 'KÖPRÜ ÇÖKÜYOR?' söylenti etiketi, düşme sesi → plain_dark 'GÜVEN YOK' / 'ÇÖZÜM?' ikinci kanca ~20 sn → Barnum ve Jumbo, teklif reddedilmişti, bu kez evet (görsel) → 17 Mayıs 1884 akşam '20+ FİL', 17 deve + takip çağrısı (%67, görsel) → plain_dark 'KARŞIDA' sağ salim → kapanış: aynı zamanda reklam, güveni fil sürüsü getirdi + takip et (görsel); müzik yok, ~52 sn Piper",
+   "sources": [
+    "https://www.history.com/articles/brooklyn-bridge-elephant-procession-p-t-barnum-jumbo-1884",
+    "https://www.cbc.ca/natureofthings/features/jumbos-stroll-over-new-yorks-brooklyn-bridge",
+    "https://www.6sqft.com/one-week-after-the-brooklyn-bridge-opened-a-rumor-of-its-collapse-caused-a-fatal-stampede/",
+    "https://en.wikipedia.org/wiki/Brooklyn_Bridge_stampede",
+    "https://en.wikipedia.org/wiki/Jumbo"
+   ],
+   "style": {
+    "backdrops": [
+     "night_city",
+     "ocean_dusk",
+     "plain_warm",
+     "plain_dark",
+     "station_dusk"
+    ],
+    "actors": [
+     "elephant",
+     "lamp",
+     "ship",
+     "person"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "tag",
+     "outro"
+    ],
+    "fx": [],
+    "moods": [
+     "tension",
+     "wonder",
+     "tension",
+     "build",
+     "warm",
+     "drive",
+     "resolve",
+     "resolve"
+    ],
+    "key": "Fm",
+    "voice": "ahmet",
+    "scenes": 8,
+    "opening_backdrop": "night_city",
+    "hook_overlay": [
+     "ÇÖKECEK Mİ?",
+     "FİLLER ÇIKTI"
+    ],
+    "visual": "image",
+    "images": 5
+   },
+   "status": "hazırlandı"
   }
  ]
 }
