@@ -1,0 +1,50 @@
+# Depodaki tek bir görsel/dosyayı Telegram'a gönderir (ör. video kapağı). Claude KULLANMAZ.
+# Çalıştırma: Actions > "Telegram - dosya gönder" > yol: stories/<slug>/kapak.png
+# TELEGRAM_BOT_TOKEN ve TELEGRAM_CHAT_ID depo sırlarından okunur, günlüğe yazılmaz.
+name: Telegram - dosya gönder
+
+on:
+  workflow_dispatch:
+    inputs:
+      path:
+        description: 'Gönderilecek dosya (stories/<slug>/dosya.png|jpg)'
+        type: string
+        required: true
+      caption:
+        description: 'Açıklama (isteğe bağlı)'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      FILE_PATH: ${{ inputs.path }}
+      CAPTION: ${{ inputs.caption }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Gönder
+        run: |
+          set +x
+          if ! [[ "$FILE_PATH" =~ ^stories/[a-z0-9-]+/[a-z0-9_.-]+\.(png|jpg)$ ]]; then
+            echo "Geçersiz yol: stories/<slug>/dosya.png|jpg olmalı." >&2; exit 1
+          fi
+          test -f "$FILE_PATH" || { echo "Bulunamadı: $FILE_PATH" >&2; exit 1; }
+          test -n "$TELEGRAM_BOT_TOKEN" -a -n "$TELEGRAM_CHAT_ID" || { echo "Telegram sırları tanımlı değil." >&2; exit 1; }
+          code=$(curl -sS -o resp.json -w '%{http_code}' \
+            "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendDocument" \
+            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
+            --form-string "caption=${CAPTION}" \
+            -F "document=@${FILE_PATH}")
+          echo "Telegram yanıt kodu: $code"
+          python3 -c "import json;d=json.load(open('resp.json'));print('ok' if d.get('ok') else 'hata: '+str(d.get('description')))"
+          test "$code" = "200"
