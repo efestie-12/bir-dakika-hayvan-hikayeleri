@@ -1,0 +1,16 @@
+voice...
+ses: edge-tts tr-TR-AhmetNeural (istenen karma -> ahmet, hiz +0%; 19 istek, 0 onbellek)
+  total 58.6s
+images: 5/5 (cloudflare 5)
+rendering 8 scenes @ 30 fps...
+  done acilis
+  done kopru
+  done panik
+  done korku
+  done barnum
+  done karsi-kiyi
+  done yuruyus
+  done kapanis
+music...
+kare kontrolü (brooklyn-filler.mp4): 1757 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 651 · en uzun durağan 24 kare (~0.8 sn) · tek kare tekrarı 179
+done -> out/brooklyn-filler.mp4  (272s)
