@@ -1,0 +1,52 @@
+{
+ "visual": "image",
+ "scenes": 5,
+ "used": 5,
+ "counts": {
+  "cloudflare": 5
+ },
+ "fallback_all": false,
+ "seconds": 13.5,
+ "details": [
+  {
+   "scene": 0,
+   "id": "acilis",
+   "seed": 18845,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "8eff6e7231ed615f.jpg"
+  },
+  {
+   "scene": 1,
+   "id": "kopru",
+   "seed": 18846,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "49051e7b5a893791.jpg"
+  },
+  {
+   "scene": 4,
+   "id": "barnum",
+   "seed": 18849,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "13c91d062c34ca2e.jpg"
+  },
+  {
+   "scene": 5,
+   "id": "yuruyus",
+   "seed": 18850,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "71603bbb9d4f4f9e.jpg"
+  },
+  {
+   "scene": 7,
+   "id": "kapanis",
+   "seed": 18852,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "03eb355daa7b373f.jpg"
+  }
+ ]
+}
