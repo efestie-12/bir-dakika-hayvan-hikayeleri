@@ -26,7 +26,7 @@
   "visual": "image",
   "image_style": {
     "seed": 19801,
-    "subject": "a single tall slender steel lattice oil drilling tower painted faded red, standing on one small square rusty steel platform",
+    "subject": "a single tall steel lattice oil drilling tower painted faded red on a square rusty steel platform",
     "setting": "rural southern Louisiana in November 1980, flat wetland country, overcast muted daylight, no modern objects"
   },
   "cover": {
@@ -160,7 +160,7 @@
         }
       ],
       "image": {
-        "prompt": "{subject}, tilted steeply to one side and half sunk in the middle of a wide shallow lake of murky brown water ringed by low dark green trees, muddy water swirling around it in one broad shallow spiral with streaks of pale foam, exactly one tower, {setting}, wide shot from slightly above, the tower and the spiral in the center of the frame, empty grey sky across the top third, plain brown water in the bottom third"
+        "prompt": "a gigantic violent whirlpool in a wide muddy brown lake, steep spinning walls of churning brown water and white foam, and in the middle of it {subject}, the tower tilted diagonally at forty-five degrees like a falling tree, its platform already under the water, exactly one tower, dark stormy grey sky, {setting}, dramatic low aerial view, the tilted tower large in the center of the frame"
       }
     },
     {
@@ -261,7 +261,7 @@
         }
       ],
       "image": {
-        "prompt": "{subject}, leaning far over to the left and about to topple, warm work lamps still glowing on it, standing in a wide shallow lake of murky brown water ringed by low dark green trees, in the foreground exactly one small open metal motorboat moving away from the tower with a few workers in orange life vests and hard hats seen from behind, dark blue first light before dawn, {setting}, wide shot from water level, tower and boat in the center of the frame, empty dark sky across the top third"
+        "prompt": "{subject}, the whole tower tilted diagonally at forty-five degrees like a falling tree, one corner of its platform sunk under the muddy lake water with splashing foam, warm work lamps still glowing on it, in the foreground exactly one small open metal motorboat speeding away with three workers in orange life vests and hard hats seen from behind, dark blue first light before dawn, {setting}, wide shot from water level, the tilted tower in the center of the frame"
       }
     },
     {
@@ -372,7 +372,7 @@
         }
       ],
       "image": {
-        "prompt": "inside a vast underground salt mine, a huge dark hall with a high flat ceiling held up by thick square pillars of grey-white rock salt, exactly one thick column of muddy brown water pouring down from a single ragged hole in the ceiling and splashing onto the white salt floor, a row of warm work lamps along the walls, empty hall of bare salt, wide shot, the falling water in the center of the frame, dark plain ceiling across the top quarter, flat wet salt floor in the bottom third"
+        "prompt": "a dark underground cave tunnel carved in rough sparkling white rock salt, jagged crystalline salt walls and thick rough salt pillars, a huge roaring waterfall of foaming muddy brown water bursting through a broken black hole in the rough salt ceiling, spray and mist, brown flood water spreading over the salt floor, a few warm work lamps on the walls, no daylight, wide shot, the falling water in the center of the frame"
       }
     },
     {
@@ -601,7 +601,7 @@
         }
       ],
       "image": {
-        "prompt": "one enormous broad shallow whirlpool turning in a wide shallow lake of murky brown water ringed by low dark green trees, spiral streaks of pale foam and broken branches curling toward a dark center where the tip of {subject} is sinking, exactly one small white and red tugboat and exactly two long flat rusty steel cargo barges being dragged along the spiral, tilting toward the center, {setting}, high aerial view at an angle, the whirlpool in the center of the frame, plain brown water across the top third and the bottom third"
+        "prompt": "a gigantic violent whirlpool in a wide muddy brown lake seen from the air, steep spinning walls of churning brown water and white foam around a black center, exactly two long flat rusty steel cargo barges tilted steeply on the spinning slope, exactly one small white and red tugboat tipping over beside them, broken trees in the foam, dark stormy grey daylight, {setting}, high aerial view at an angle, the whirlpool filling the center of the frame"
       }
     },
     {
@@ -898,7 +898,7 @@
         }
       ],
       "image": {
-        "prompt": "a calm wide shallow lake of murky brown water ringed by low dark green trees, full to its banks again, several long flat rusty steel cargo barges floating empty and still on the smooth surface, wet and streaked with dried mud, soft light breaking through grey clouds, {setting}, wide shot from the shore, the barges just below the middle of the frame, empty pale sky filling the whole top half, smooth plain water in the bottom third"
+        "prompt": "exactly three long flat empty steel cargo barges with plain bare rust-brown sides floating still on a calm wide muddy brown lake ringed by low dark green trees, wet and streaked with dried mud, soft golden light breaking through dark grey clouds, {setting}, wide shot from the shore, the barges just below the middle of the frame, dark cloudy sky filling the top half, smooth plain water in the bottom third"
       }
     }
   ]
