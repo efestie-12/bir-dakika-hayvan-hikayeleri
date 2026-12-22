@@ -228,36 +228,36 @@
       ],
       "shake": [
         {
-          "at": "line:1:0.55",
+          "at": "line:1",
           "dur": 0.7,
           "amp": 18
         }
       ],
       "punch": [
         {
-          "at": "line:1:0.55",
+          "at": "line:1",
           "amount": 0.07
         }
       ],
       "sfx": [
         {
           "type": "impact",
-          "at": "line:1:0.55",
+          "at": "line:1",
           "gain": 1.4
         },
         {
           "type": "crack",
-          "at": "line:1:0.55"
+          "at": "line:1"
         }
       ],
       "lines": [
         {
-          "tts": "Kule petrol arıyordu. Matkabı sıkıştı, yan yattı.",
-          "cap": "Kule *petrol* arıyordu. Matkabı sıkıştı, *yan yattı.*"
+          "tts": "Kule petrol arıyordu. Birden matkabı sıkıştı.",
+          "cap": "Kule *petrol* arıyordu. Birden *matkabı sıkıştı.*"
         },
         {
-          "tts": "İşçiler kaçtı, kule devrildi.",
-          "cap": "İşçiler kaçtı, kule *devrildi.*"
+          "tts": "Yan yatmaya başlayınca, işçiler kaçtı.",
+          "cap": "*Yan yatmaya* başlayınca, işçiler kaçtı."
         }
       ],
       "image": {
@@ -438,7 +438,7 @@
         {
           "type": "big",
           "text": "MADENDE 50 KİŞİ",
-          "y": 340,
+          "y": 1010,
           "size": 95,
           "color": "white",
           "stroke": 10,
@@ -453,12 +453,13 @@
           "color": "gold",
           "stroke": 10,
           "at": "line:1:0.7",
-          "until": "line:2"
+          "until": "line:2",
+          "x": 320
         },
         {
           "type": "big",
           "text": "HEPSİ KURTULDU",
-          "y": 340,
+          "y": 1010,
           "size": 95,
           "color": "gold",
           "stroke": 10,
