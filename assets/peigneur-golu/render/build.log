@@ -1,0 +1,16 @@
+voice...
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +0%; 19 istek, 0 onbellek)
+  total 59.2s
+images: 7/7 (cloudflare 7)
+rendering 8 scenes @ 30 fps...
+  done acilis
+  done kule
+  done elektrikci
+  done girdap
+  done bos
+  done selale
+  done maden
+  done kapanis
+music...
+kare kontrolü (peigneur-golu.mp4): 1776 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 322 · en uzun durağan 12 kare (~0.4 sn) · tek kare tekrarı 79
+done -> out/peigneur-golu.mp4  (236s)
