@@ -4712,6 +4712,69 @@
     "images": 5
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "peigneur-golu",
+   "date": "2026-12-22",
+   "slot": "manual",
+   "title": "Dev bir kule, sığ bir gölde kayboldu… peki nereye gitti? 🌀",
+   "category": "tuhaf-olay",
+   "hook": "imkansiz-olcu",
+   "subject": "Peigneur Gölü'nün tuz madenine boşalması, Louisiana, 1980",
+   "hook_text": "\"Kırk metrelik kule, üç metre derinliğindeki gölde kayboldu.\" / \"Peki nereye gitti?\"",
+   "topic": "20 Kasım 1980'de Louisiana'daki sığ Peigneur Gölü'nde petrol arayan 40 metrelik kulenin yan yatıp gölde kaybolması; gölün altındaki tuz madenine su boşalması, madendeki yaklaşık 50 kişinin alarmla kurtulması, girdabın kuleyi, römorkörü ve mavnaları çekmesi, gölün birkaç saatte boşalması, denize giden kanalın ters akması ve göl dolunca bazı mavnaların geri çıkması. Resmî rapor kesin nedeni belirleyemedi. Kişi sayısı (50/51/55), mavna sayısı, şelale yüksekliği, geri akış süresi ve kusur iddiaları çelişkili olduğu için kullanılmadı; şirket ve kişi adı yazılmadı.",
+   "structure": "imkansiz-olcu soğuk açılış (40 metre kule / 3 metre göl / nereye gitti) → kule yan yatıyor → alttaki tuz madeni → madende 50 kişi, alarm → girdap → plain_dark sayaç 500 futbol sahası, boşaldı → kanal ters akıyor, şelale + takip çağrısı → mavnalar geri çıkıyor, 60 metre, nedeni kesinleşmedi; müzik yok",
+   "sources": [
+    "https://usminedisasters.miningquiz.com/saxsewell/1980_jefferson_island.pdf",
+    "https://digitalcommons.latech.edu/cgi/viewcontent.cgi?article=1036&context=engineering-science-magazine",
+    "https://newsweek.com/2013/12/20/sinkhole-thats-eating-louisiana.html",
+    "https://64parishes.org/entry/lake-peigneur-drilling-accident",
+    "https://en.wikipedia.org/wiki/Lake_Peigneur"
+   ],
+   "style": {
+    "backdrops": [
+     "ocean_dusk",
+     "plain_warm",
+     "plain_dark",
+     "forest_dawn"
+    ],
+    "actors": [
+     "ship",
+     "rock",
+     "person"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "counter",
+     "outro"
+    ],
+    "fx": [
+     "dust"
+    ],
+    "moods": [
+     "tension",
+     "build",
+     "tension",
+     "tension",
+     "drive",
+     "data",
+     "wonder",
+     "resolve"
+    ],
+    "key": "Cm",
+    "voice": "emel",
+    "scenes": 8,
+    "opening_backdrop": "ocean_dusk",
+    "hook_overlay": [
+     "40 METRE KULE",
+     "3 METRE GÖL",
+     "NEREYE GİTTİ?"
+    ],
+    "visual": "image",
+    "images": 7
+   },
+   "status": "hazırlandı"
   }
  ]
 }
