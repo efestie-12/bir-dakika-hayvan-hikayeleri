@@ -363,12 +363,12 @@
           "cap": "Gölün altında dev bir *tuz madeni* vardı."
         },
         {
-          "tts": "Göl tabanı delinmişti. Bunun nedeni hiç kesinleşmedi.",
-          "cap": "Göl tabanı *delinmişti.* Bunun nedeni hiç kesinleşmedi."
+          "tts": "Göl tabanı delinmişti. Nedeni hiç kesinleşmedi.",
+          "cap": "Göl tabanı *delinmişti.* Nedeni hiç kesinleşmedi."
         },
         {
-          "tts": "Su madene boşalıyor, tuzu erittikçe delik büyüyordu.",
-          "cap": "Su *madene* boşalıyor, tuzu erittikçe *delik büyüyordu.*"
+          "tts": "Su madene aktı, tuzu eritip deliği büyüttü.",
+          "cap": "Su *madene* aktı, tuzu eritip *deliği büyüttü.*"
         }
       ],
       "image": {
@@ -881,16 +881,16 @@
       ],
       "lines": [
         {
-          "tts": "Göl yeniden dolunca, batan bazı mavnalar geri çıktı.",
-          "cap": "Göl yeniden dolunca, batan bazı mavnalar *geri çıktı.*"
+          "tts": "Göl dolunca, batan bazı mavnalar geri çıktı.",
+          "cap": "Göl dolunca, batan bazı mavnalar *geri çıktı.*"
         },
         {
           "tts": "Üç metrelik gölün en derin yeri artık altmış metre.",
           "cap": "*3 metrelik* gölün en derin yeri artık *60 metre.*"
         },
         {
-          "tts": "Kule mi? Onu, göl tabanındaki o delik yuttu.",
-          "cap": "Kule mi? Onu, göl tabanındaki *o delik* yuttu."
+          "tts": "Kuleyi ise, tabandaki o delik yuttu.",
+          "cap": "Kuleyi ise, tabandaki *o delik* yuttu."
         },
         {
           "tts": "Yeni hikâyeler için takip et.",
