@@ -1,0 +1,15 @@
+voice...
+ses: edge-tts tr-TR-AhmetNeural (istenen karma -> ahmet, hiz +0%; 16 istek, 0 onbellek)
+  total 57.5s
+images: 7/7 (cloudflare 7)
+rendering 7 scenes @ 30 fps...
+  done sut
+  done acilis
+  done agsiz
+  done cep
+  done deneme
+  done hakem
+  done kapanis
+music...
+kare kontrolü (kale-agi-brodie.mp4): 1724 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 338 · en uzun durağan 7 kare (~0.2 sn) · tek kare tekrarı 180
+done -> out/kale-agi-brodie.mp4  (207s)
