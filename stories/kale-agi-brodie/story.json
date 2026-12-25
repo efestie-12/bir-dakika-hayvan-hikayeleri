@@ -274,7 +274,7 @@
         {
           "type": "big",
           "text": "AĞ YOK",
-          "y": 490,
+          "y": 960,
           "size": 150,
           "color": "gold",
           "stroke": 10,
@@ -425,7 +425,7 @@
         }
       ],
       "image": {
-        "prompt": "a footballer seen from behind, face not visible, striking a single old brown leather football made of long stitched leather strips with a laced slit hard with his heavy brown leather boot, leg fully swung, mud flying, the ball in the air on its way toward {subject} seen at a sharp angle on the right, a dense cheering crowd in dark coats and flat caps with raised arms behind a wooden rail, the footballer in a plain long-sleeved dark wool jersey and long white shorts, {setting}, dynamic low angle wide shot, action in the center of the frame, plain grey sky across the top third"
+        "prompt": "exactly one footballer in a plain dark wool jersey and long white shorts seen from behind, face not visible, leg fully swung, mud flying, one perfectly round antique brown leather soccer ball flying away from his boot straight ahead toward a simple hollow frame of two bare white wooden posts and a crossbar, clear open air inside the frame, a dense cheering crowd in dark coats and flat caps beyond it, {setting}, low angle wide shot, the ball in the center of the frame, grey sky at the top, muddy grass below"
       }
     },
     {
@@ -644,7 +644,11 @@
         }
       ],
       "image": {
-        "prompt": "a tall soccer goal with two white wooden posts and one white crossbar, a deep pocket of coarse brown rope netting stretched behind it down to the grass, one perfectly round spherical antique soccer ball, round like a globe, made of smooth brown leather panels lying on the grass inside the netting, exactly one man in a dark overcoat and black bowler hat seen from behind, standing outside beside the left post and touching the mesh with one hand, {setting}, wide shot at eye level, the goal in the center of the frame, plain grey sky at the top, plain grass in the lower third"
+        "prompt": "a tall soccer goal with two white wooden posts and one white crossbar, a deep pocket of coarse brown rope netting stretched behind it down to the grass, one perfectly round spherical antique soccer ball, round like a globe, made of smooth brown leather panels lying on the grass inside the netting, exactly one man in a dark overcoat and black bowler hat seen from behind, standing outside beside the left post and touching the mesh with one hand, {setting}, wide shot at eye level, the goal in the center of the frame, plain grey sky at the top, plain grass in the lower third",
+        "focus": [
+          0.25,
+          0.45
+        ]
       }
     },
     {
@@ -731,7 +735,7 @@
           "type": "big",
           "text": "FRED GEARY",
           "sub": "Everton",
-          "y": 490,
+          "y": 1010,
           "size": 120,
           "color": "white",
           "stroke": 10,
@@ -741,7 +745,7 @@
         {
           "type": "big",
           "text": "TAKİP ET",
-          "y": 490,
+          "y": 1010,
           "size": 120,
           "color": "gold",
           "stroke": 10,
@@ -876,7 +880,7 @@
         {
           "type": "outro",
           "at": "line:1:0.3",
-          "y": 640,
+          "y": 1080,
           "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
         }
       ],
