@@ -4775,6 +4775,67 @@
     "images": 7
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "kale-agi-brodie",
+   "date": "2026-12-25",
+   "slot": "manual",
+   "title": "Kaledeki ağ topu durdurmak için takılmadı… peki neden? 🥅",
+   "category": "tarih",
+   "hook": "yanlis-bilinen",
+   "subject": "Kale ağının doğuşu, John Alexander Brodie, Liverpool, 1889-1891",
+   "hook_text": "\"Top ağlarda, gol! Peki kalede neden ağ var?\" / \"Topu durdurmak için değil.\"",
+   "topic": "Kale ağının doğuşu: 26 Ekim 1889 Everton-Accrington (2-2) maçında Latta'nın şutuna hakemin 'direklerin arasından geçmedi' diyerek gol vermemesi, seyircinin yuhalaması; mühendis John Brodie'nin kalenin arkasına ağdan 'cep' fikri; Ocak 1891 Nottingham Kuzey-Güney maçında denenmesi ve ağa ilk golü, tartışmalı maçta da oynayan Everton'lı Fred Geary'nin atması. Brodie'nin tribünde olduğu (yalnız 'anlatılana göre'), Nottingham maçının günü (10/12 Ocak), ağın zorunlu olup olmadığı, pantolon cebi ve ilk deneme yeri çelişkili/zayıf olduğu için kullanılmadı.",
+   "structure": "yanlis-bilinen açılış (tanıdık an: top ağlarda, ağ neden var?) → ağsız kale → tartışmalı şut → hakem gol vermiyor, kanıt yok → ağdan dev cep → ilk gol kimden + takip çağrısı (%70) → kancaya cevap: golü kanıtlamak; 7 görselli sahne, müzik yok",
+   "sources": [
+    "https://bluecorrespondent.co.uk/October%201889.htm",
+    "https://efcheritagesociety.com/?p=15444",
+    "https://www.fourfourtwo.com/features/weird-and-wonderful-history-goal-posts",
+    "https://gracesguide.co.uk/J._A._Brodie",
+    "https://www.pressreader.com/uk/the-daily-telegraph/20170621/281973197651590",
+    "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html",
+    "https://leicestershirefootballarchive.com/?p=6167"
+   ],
+   "style": {
+    "backdrops": [
+     "mountain_dawn",
+     "forest_dawn",
+     "plain_warm",
+     "plain_dark",
+     "savanna_sunset"
+    ],
+    "actors": [
+     "rock",
+     "person"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "outro"
+    ],
+    "fx": [],
+    "moods": [
+     "tension",
+     "calm",
+     "build",
+     "tension",
+     "wonder",
+     "drive",
+     "resolve"
+    ],
+    "key": "Gm",
+    "voice": "ahmet",
+    "scenes": 7,
+    "opening_backdrop": "mountain_dawn",
+    "hook_overlay": [
+     "GOL!",
+     "NEDEN AĞ VAR?",
+     "DURDURMAK DEĞİL"
+    ],
+    "visual": "image",
+    "images": 7
+   },
+   "status": "hazırlandı"
   }
  ]
 }
