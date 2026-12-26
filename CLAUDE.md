@@ -221,7 +221,13 @@ bir soru/çözülmemiş gizem bırakıyor; alttakiler sonucu, rekor sayısını 
   bağla, sonra kısa davet ("Artık gerçek kahramanı sen de biliyorsun. Yarın bir hikâye daha… takip et.").
   CTA y≈1040'ta çizilir: son sahnede bu bantta (y 990-1090) aktör/yazı olmasın; olacaksa `outro`'ya `"y": 960`
   gibi bir değer ver.
-- **Orta video takip çağrısı (zorunlu, tek sefer):** abone dönüşümü zayıf (≈4.300 görüntülenmede 5 abone,
+- **"Takip et" YOK (kullanıcı kuralı, 2026-12-27; bu dosyadaki bütün takip çağrısı kurallarının yerine geçer):**
+  seslendirmede ve ekranda "takip et" deme. Orta video takip çağrısı koyma. Son cümle kancanın cevabını versin,
+  ardından yalnız `"Yarın bir hikâye daha."` densin; `outro`'ya `"cta": "Yarın bir hikâye daha"` yaz.
+  Doğrulayıcının "takip çağrısı yok" ve "outro.cta yazılmış" UYARIları bu yüzden beklenir, düzeltme.
+- **Akıcı anlatım (kullanıcı kuralı, 2026-12-27):** art arda 2-4 kelimelik kopuk cümle kurma; "ama, çünkü, derken"
+  gibi bağlaçlarla bağla, cümle başına çoğunlukla 8-13 kelime. Kısa vurucu cümle yalnız kancada ve sürprizde.
+- (GEÇERSİZ, yukarıdaki kural geçerli) **Eski orta video takip çağrısı:** abone dönüşümü zayıf (≈4.300 görüntülenmede 5 abone,
   2026-11-18). Videonun **%60-75**'i civarında (asla ilk 20 sn'de değil; son sahnede değil) normal bir sahnenin
   içine **tek kısa satır** ekle, 1,5-2,5 sn (≈25-40 karakter): `"Böyle hikâyeler her gün burada. Takip et."`
   ya da `"Bunun gibi hikâyeler için takip et."`. Hikâyenin akışını kesmesin; bir merak cümlesinden hemen
@@ -469,7 +475,7 @@ Kayıt yalnızca `python scripts/history.py add ...` ile eklenir; elle düzenlem
 - [ ] Başlık cevabı vermiyor (§7 merak boşluğu öz-testi: sonuç/rekor sayısı/son başlıkta yok);
       `outro` içinde `cta`/`footer` yok (§11 istisnası hariç).
 - [ ] İlk sahne bir soru açıyor, cevabı sonraki sahnelerde geliyor.
-- [ ] Orta video takip çağrısı var: %60-75 civarında tek kısa satır ("…takip et.") + aynı satıra `big`/`tag`
+- [ ] Hiçbir yerde "takip et" yok, son cümle "Yarın bir hikâye daha." (§6). (GEÇERSİZ eski madde:) Orta video takip çağrısı var: %60-75 civarında tek kısa satır ("…takip et.") + aynı satıra `big`/`tag`
       "TAKİP ET"; ilk 20 sn'de ve son sahnede değil. Son cümle kancaya bağlanıp takibe davet ediyor.
 - [ ] Seslendirmedeki her duyulabilir olay (gök gürlüyor, çarpma, kıvılcım, kırılma…) için o satırda net bir
       olay sesi var (§8 "Çarpıcı olay sesleri": `impact` gain ≥ 1.2 + `crack` gibi); `tom`'a güvenmedim.
@@ -482,7 +488,7 @@ Kayıt yalnızca `python scripts/history.py add ...` ile eklenir; elle düzenlem
 - [ ] Aktörler zeminde; koyu zeminde `rim` var; açık zeminde aktör rengi koyu.
 - [ ] Sahneler birbirinin kopyası değil; en az 4 farklı backdrop.
 - [ ] `total` 50-68 sn.
-- [ ] Takip çağrısı karesi (`--stills` ile o satırın zamanı): "TAKİP ET" yazısı y 300-1100'de, başka overlay'e,
+- [ ] (GEÇERSİZ, §6) Takip çağrısı karesi (`--stills` ile o satırın zamanı): "TAKİP ET" yazısı y 300-1100'de, başka overlay'e,
       aktöre ve altyazıya değmiyor; satır 1,5-2,5 sn.
 - [ ] (image) Bozuk görsel kalmadı; yeniden üretim sayısı sınırı aşmadı.
 

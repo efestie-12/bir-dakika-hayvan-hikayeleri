@@ -751,16 +751,6 @@
           "color": "gold",
           "stroke": 10,
           "at": "line:0:0.3"
-        },
-        {
-          "type": "big",
-          "text": "TAKİP ET",
-          "y": 960,
-          "size": 120,
-          "color": "gold",
-          "stroke": 10,
-          "at": "line:1",
-          "until": "end:-0.1"
         }
       ],
       "sfx": [
@@ -791,10 +781,6 @@
         {
           "tts": "Polis ona, maçın on beş dakika önce yarıda kesildiğini söyledi.",
           "cap": "Polis ona, maçın *15 dakika önce* yarıda *kesildiğini* söyledi."
-        },
-        {
-          "tts": "Böyle hikâyeler için takip et.",
-          "cap": "Böyle hikâyeler için *takip et.*"
         }
       ]
     },
@@ -993,7 +979,8 @@
           "type": "outro",
           "at": "line:1:0.2",
           "y": 1050,
-          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir",
+          "cta": "Yarın bir hikâye daha"
         }
       ],
       "sfx": [
@@ -1009,8 +996,8 @@
           "cap": "Kimse gelmiyordu, çünkü sahada *yalnız o* kalmıştı."
         },
         {
-          "tts": "Takip et.",
-          "cap": "*Takip et.*"
+          "tts": "Yarın bir hikâye daha.",
+          "cap": "*Yarın* bir hikâye daha."
         }
       ],
       "image": {
