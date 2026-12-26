@@ -585,7 +585,7 @@
         }
       ],
       "image": {
-        "prompt": "close-up of exactly two brown leather soccer boots with dark wool socks, one pair, in mid-step walking sideways along a single straight white chalk line painted on wet muddy grass, one boot lifted slightly, trampled footprints along the line, the base of one white wooden goalpost blurred at the side, behind them nothing but dense white fog, {setting}, very low ground level camera, the boots in the center of the frame, blank fog in the top third, dark blurred grass in the lower third"
+        "prompt": "{subject}, standing still on the white goal line close to one white wooden goalpost, one hand resting on the post, leaning forward to look into dense white fog, seen from the side and slightly behind, both feet flat on the grass, nobody else, only blank white fog in front of him, {setting}, full body side view, medium wide shot, the goalkeeper in the center of the frame, blank fog above, plain wet grass below"
       }
     },
     {
