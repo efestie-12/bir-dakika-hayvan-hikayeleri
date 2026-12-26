@@ -124,7 +124,7 @@
         {
           "type": "big",
           "text": "SİSTE BEKLİYOR",
-          "y": 340,
+          "y": 1050,
           "size": 95,
           "color": "white",
           "stroke": 10,
@@ -134,7 +134,7 @@
         {
           "type": "big",
           "text": "KİMSE GELMİYOR",
-          "y": 340,
+          "y": 1050,
           "size": 95,
           "color": "gold",
           "stroke": 10,
@@ -412,7 +412,7 @@
         {
           "type": "big",
           "text": "HÜCUM!",
-          "y": 340,
+          "y": 1050,
           "size": 150,
           "color": "white",
           "stroke": 10,
@@ -422,7 +422,7 @@
         {
           "type": "big",
           "text": "KAYBOLDULAR",
-          "y": 340,
+          "y": 1050,
           "size": 115,
           "color": "gold",
           "stroke": 10,
@@ -432,7 +432,7 @@
         {
           "type": "big",
           "text": "BASTIRIYORLAR MI?",
-          "y": 340,
+          "y": 1050,
           "size": 85,
           "color": "white",
           "stroke": 10,
@@ -545,7 +545,7 @@
         {
           "type": "big",
           "text": "BEKLİYOR",
-          "y": 340,
+          "y": 1050,
           "size": 140,
           "color": "white",
           "stroke": 10,
@@ -555,7 +555,7 @@
         {
           "type": "big",
           "text": "DÖNEN YOK",
-          "y": 340,
+          "y": 1050,
           "size": 130,
           "color": "gold",
           "stroke": 10,
@@ -652,7 +652,7 @@
         {
           "type": "big",
           "text": "KİM BU?",
-          "y": 340,
+          "y": 1050,
           "size": 150,
           "color": "white",
           "stroke": 10,
@@ -662,7 +662,7 @@
         {
           "type": "big",
           "text": "POLİS",
-          "y": 340,
+          "y": 1050,
           "size": 150,
           "color": "gold",
           "stroke": 10,
@@ -702,7 +702,7 @@
         }
       ],
       "image": {
-        "prompt": "the dark silhouette of exactly one British police constable in a tall rounded helmet and long overcoat walking out of the fog toward the camera, and nearer at the left {subject}, turned toward him, on an empty grass pitch, {setting}, medium wide shot, the constable in the center, blank fog in the top third, plain grass in the lower third"
+        "prompt": "exactly one British police constable in a tall rounded helmet and a long dark buttoned overcoat with a row of metal buttons down the front, walking straight toward the camera out of dense white fog, front view, one arm raised in greeting, face not visible in deep shadow under the helmet, nobody else, on an empty grass soccer pitch, {setting}, full body wide shot from low angle, the constable in the center of the frame, blank fog above, plain wet grass below"
       }
     },
     {
@@ -879,7 +879,7 @@
         }
       ],
       "image": {
-        "prompt": "a group of five laughing men in dark 1930s suits, overcoats and flat caps, bent over and slapping their knees with laughter, faces hidden in soft steam and shadow, in silhouette against one warm lamp, inside a simple old changing room with bare wooden benches and plain empty wall hooks, thin steam in the air, 1930s England, warm amber lamp light, no modern objects, medium wide shot from the doorway, the men in the center of the frame, plain dark ceiling in the top third, bare wooden floor in the lower third"
+        "prompt": "four men roaring with laughter together, heads thrown far back, mouths wide open, one slapping his knee, one leaning on another man's shoulder and pointing at the camera, all in 1930s wool suits and overcoats, faces not visible in warm shadow and steam, joyful relaxed mood, inside a simple old changing room with wooden benches and a plain brick wall, bright warm amber lamp light, 1930s England, no modern objects, medium shot at eye level, the men in the center of the frame, plain dark ceiling above, bare wooden floor below"
       }
     },
     {
