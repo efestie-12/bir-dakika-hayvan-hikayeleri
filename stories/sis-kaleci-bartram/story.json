@@ -623,7 +623,11 @@
       "camera": {
         "zoom": [
           1.0,
-          1.15
+          1.06
+        ],
+        "pan": [
+          0,
+          0
         ]
       },
       "actors": [
@@ -656,8 +660,8 @@
           "size": 150,
           "color": "white",
           "stroke": 10,
-          "at": "line:1:0.3",
-          "until": "line:1:0.8"
+          "at": "line:0:0.3",
+          "until": "line:0:0.8"
         },
         {
           "type": "big",
@@ -666,36 +670,32 @@
           "size": 150,
           "color": "gold",
           "stroke": 10,
-          "at": "line:1:0.8"
+          "at": "line:0:0.8"
         }
       ],
       "sfx": [
         {
           "type": "riser",
-          "at": "line:1:0.8",
+          "at": "line:0:0.8",
           "length": 1.3
         },
         {
           "type": "impact",
-          "at": "line:1:0.8",
+          "at": "line:0:0.8",
           "gain": 1.4
         },
         {
           "type": "crack",
-          "at": "line:1:0.8"
+          "at": "line:0:0.8"
         }
       ],
       "punch": [
         {
-          "at": "line:1:0.8",
+          "at": "line:0:0.8",
           "amount": 0.07
         }
       ],
       "lines": [
-        {
-          "tts": "Birkaç kez ceza sahasının ucuna gidip sise baktı.",
-          "cap": "Birkaç kez *ceza sahasının* ucuna gidip *sise* baktı."
-        },
         {
           "tts": "Derken sisten bir karaltı çıktı, ama oyuncu değil, polisti.",
           "cap": "Derken sisten bir *karaltı* çıktı, ama oyuncu değil, *polisti.*"
@@ -841,7 +841,7 @@
         {
           "type": "big",
           "text": "GİYİNMİŞLER",
-          "y": 340,
+          "y": 1050,
           "size": 115,
           "color": "white",
           "stroke": 10,
@@ -851,7 +851,7 @@
         {
           "type": "big",
           "text": "KAHKAHA!",
-          "y": 340,
+          "y": 1050,
           "size": 140,
           "color": "gold",
           "stroke": 10,
