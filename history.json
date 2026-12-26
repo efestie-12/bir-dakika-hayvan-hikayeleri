@@ -4836,6 +4836,68 @@
     "images": 7
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "sis-kaleci-bartram",
+   "date": "2026-12-27",
+   "slot": "manual",
+   "title": "Kaleci siste bekliyordu… peki neden kimse gelmiyordu? ⚽",
+   "category": "tuhaf-olay",
+   "hook": "gizem",
+   "subject": "Kaleci Sam Bartram ve sis, Chelsea-Charlton, Londra, 1937",
+   "hook_text": "\"Kaleci, yoğun siste dikkatle kalesini bekliyordu.\" / \"Ama kimse gelmiyordu. Neden?\"",
+   "topic": "25 Aralık 1937'de Stamford Bridge'deki Chelsea-Charlton maçında yoğun siste oyunun bir kez durdurulup yeniden başlatılması, sonra yarıda kesilmesi; Charlton kalecisi Sam Bartram'ın bunu fark etmeyip takımının bastırdığını sanarak kalesinde beklemesi, sisten çıkan bir polisin maçın çeyrek saat önce kesildiğini söylemesi, soyunma odasında arkadaşlarının gülmesi. Ayrıntılar Bartram'ın otobiyografisine dayanır; olay 27 Aralık 1937 AP haberiyle de belgeli. Kimin bulduğu (polis/arama ekibi) çelişkili olduğu için polis anlatımı ona atfedildi; internetteki fotoğraf 1954'te Arsenal kalecisi Jack Kelsey'e ait.",
+   "structure": "gizem soğuk açılış (kaleci siste bekliyor, kimse gelmiyor, neden?) → Bartram ve sis, oyun durup başlıyor → hücum, oyuncular siste kayboluyor → kale çizgisi, dönen yok → sisten karaltı: polis → plain_dark zaman çizelgesi 15 dakika önce + takip çağrısı (%73) → soyunma odası kahkaha → kancaya cevap: sahada yalnız o kalmıştı; 7 görselli sahne, müzik yok",
+   "sources": [
+    "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/",
+    "https://www.votvonline.com/home/the-2013-14-blogs/happy-100th-birthday-mr-bartram/",
+    "https://www.footballsite.co.uk/Statistics/Seasons/1937-38/ClubResults/1937-38.CharltonAthletic.html",
+    "https://fourfourtwo.com/gallery/amazing-history-christmas-day-football",
+    "https://www.bexley.gov.uk/sites/default/files/2020-07/Bartram-The-Blitz-and-Beyond-Story.pdf"
+   ],
+   "style": {
+    "backdrops": [
+     "forest_dawn",
+     "station_dusk",
+     "savanna_sunset",
+     "snow_village",
+     "desert_sunset",
+     "plain_dark",
+     "plain_warm"
+    ],
+    "actors": [
+     "rock",
+     "person"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "route",
+     "outro"
+    ],
+    "fx": [],
+    "moods": [
+     "tension",
+     "build",
+     "build",
+     "tension",
+     "tension",
+     "data",
+     "warm",
+     "resolve"
+    ],
+    "key": "Em",
+    "voice": "emel",
+    "scenes": 8,
+    "opening_backdrop": "forest_dawn",
+    "hook_overlay": [
+     "SİSTE BEKLİYOR",
+     "KİMSE GELMİYOR"
+    ],
+    "visual": "image",
+    "images": 7
+   },
+   "status": "hazırlandı"
   }
  ]
 }

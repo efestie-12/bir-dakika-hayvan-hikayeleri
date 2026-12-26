@@ -1,0 +1,1021 @@
+{
+  "slug": "sis-kaleci-bartram",
+  "category": "tuhaf-olay",
+  "hook": "gizem",
+  "subject": "Kaleci Sam Bartram ve sis, Chelsea-Charlton, Londra, 1937",
+  "voice": "karma",
+  "key": "Em",
+  "music": false,
+  "youtube_title": "Kaleci siste bekliyordu… peki neden kimse gelmiyordu? ⚽",
+  "description": "Yoğun siste bir kaleci, gözünü karşıya dikmiş topu bekliyordu. Dakikalar geçti ama ne top geldi ne de bir oyuncu.\n\nSen olsan kalende ne kadar beklerdin?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/\n- https://www.votvonline.com/home/the-2013-14-blogs/happy-100th-birthday-mr-bartram/\n- https://www.footballsite.co.uk/Statistics/Seasons/1937-38/ClubResults/1937-38.CharltonAthletic.html\n- https://fourfourtwo.com/gallery/amazing-history-christmas-day-football\n- https://www.bexley.gov.uk/sites/default/files/2020-07/Bartram-The-Blitz-and-Beyond-Story.pdf\n\n#shorts #gerçekhikaye #futbol #kaleci #futboltarihi",
+  "tags": [
+    "Sam Bartram",
+    "kaleci",
+    "sis",
+    "Charlton",
+    "Chelsea",
+    "Stamford Bridge",
+    "1937",
+    "futbol tarihi",
+    "futbol",
+    "tuhaf olay",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Bartram": "Bartrım",
+    "Sam": "Sem",
+    "Charlton": "Çarltın",
+    "Chelsea": "Çelsi"
+  },
+  "visual": "image",
+  "image_style": {
+    "seed": 19371,
+    "subject": "one goalkeeper in a thick dark green wool sweater, long white shorts, dark wool socks and brown leather boots, seen from behind, face not visible",
+    "setting": "1930s England, cold winter afternoon, very dense white fog, soft grey daylight, no modern objects"
+  },
+  "cover": {
+    "title": "KİMSE NEDEN\nGELMİYOR?",
+    "accent": "NEDEN",
+    "sub": "Kaleci siste bekliyor"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "wind": 0.35,
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#7f8a92"
+          ],
+          [
+            700,
+            "#a9b2b6"
+          ],
+          [
+            1150,
+            "#c9cfd0"
+          ]
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#4a5a44"
+        },
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -12,
+          12
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 330,
+          "y": 1235,
+          "h": 230,
+          "w": 18,
+          "color": "#f4f2ea"
+        },
+        {
+          "type": "rock",
+          "x": 750,
+          "y": 1235,
+          "h": 230,
+          "w": 18,
+          "color": "#f4f2ea"
+        },
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1018,
+          "h": 16,
+          "w": 438,
+          "color": "#f4f2ea"
+        },
+        {
+          "type": "person",
+          "x": 520,
+          "y": 1235,
+          "h": 190,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": 8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "SİSTE BEKLİYOR",
+          "y": 340,
+          "size": 95,
+          "color": "white",
+          "stroke": 10,
+          "at": 0,
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "KİMSE GELMİYOR",
+          "y": 340,
+          "size": 95,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.8
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kaleci, yoğun siste dikkatle kalesini bekliyordu.",
+          "cap": "Kaleci, *yoğun siste* dikkatle kalesini bekliyordu."
+        },
+        {
+          "tts": "Ama kimse gelmiyordu. Neden?",
+          "cap": "Ama *kimse* gelmiyordu. *Neden?*",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing alone in the center between the two white wooden posts of a soccer goal, facing an enormous blank wall of dense white fog that hides the whole pitch, {setting}, wide shot from inside the goal, the goalkeeper in the middle of the frame, only empty pale fog in the top third, plain dark grass in the lower third"
+      }
+    },
+    {
+      "id": "mac",
+      "mood": "build",
+      "wind": 0.5,
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#5a666e"
+          ],
+          [
+            700,
+            "#8d989c"
+          ],
+          [
+            1150,
+            "#c0c6c4"
+          ]
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#3c4f38"
+        },
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 330,
+          "y": 1235,
+          "h": 250,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": 25
+        },
+        {
+          "type": "person",
+          "x": 560,
+          "y": 1235,
+          "h": 240,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": 20,
+          "d": -1
+        },
+        {
+          "type": "person",
+          "x": 780,
+          "y": 1235,
+          "h": 250,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "arm": "wave"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "CHELSEA - CHARLTON · 25 ARALIK 1937",
+          "y": 300,
+          "dot": "gold",
+          "at": 0.2
+        },
+        {
+          "type": "big",
+          "text": "SAM BARTRAM",
+          "y": 510,
+          "size": 115,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.25",
+          "until": "line:1",
+          "sub": "Charlton kalecisi"
+        },
+        {
+          "type": "big",
+          "text": "OYUN DURDU",
+          "y": 510,
+          "size": 120,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:1:0.3",
+          "until": "line:1:0.75"
+        },
+        {
+          "type": "big",
+          "text": "DEVAM!",
+          "y": 510,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.75"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1:0.3",
+          "gain": 1.3
+        },
+        {
+          "type": "crack",
+          "at": "line:1:0.3"
+        },
+        {
+          "type": "whoosh",
+          "at": "line:1"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1:0.3",
+          "dur": 0.3,
+          "amp": 8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Adı Sam Bartram'dı ve Charlton'ın kalesindeydi.",
+          "cap": "Adı *Sam Bartram*'dı ve *Charlton*'ın kalesindeydi."
+        },
+        {
+          "tts": "Sis çökünce hakem oyunu durdurdu, ama sonra yeniden başlattı.",
+          "cap": "*Sis* çökünce hakem oyunu *durdurdu*, ama sonra *yeniden* başlattı."
+        }
+      ],
+      "image": {
+        "prompt": "a huge thick bank of white fog rolling low across a grass soccer pitch and swallowing it, about eight distant figures of players in long-sleeved wool shirts and long shorts half dissolved in the fog, faces not visible, in silhouette, behind them only the vague blurred shape of a wooden grandstand full of tiny blurred spectators, {setting}, wide side view from the touchline, the players in the center of the frame, plain pale fog in the top third, plain wet grass in the lower third"
+      }
+    },
+    {
+      "id": "hucum",
+      "mood": "build",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "savanna_sunset",
+        "sky": [
+          [
+            -200,
+            "#8a9498"
+          ],
+          [
+            700,
+            "#b4bbbc"
+          ],
+          [
+            1150,
+            "#d4d8d6"
+          ]
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#53654c"
+        },
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.13
+        ],
+        "pany": [
+          10,
+          -10
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1235,
+          "h": 210,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": 22
+        },
+        {
+          "type": "person",
+          "x": 600,
+          "y": 1235,
+          "h": 180,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": 18
+        },
+        {
+          "type": "person",
+          "x": 740,
+          "y": 1235,
+          "h": 150,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": 15
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "HÜCUM!",
+          "y": 340,
+          "size": 150,
+          "color": "white",
+          "stroke": 10,
+          "at": 0.1,
+          "until": "line:0:0.6"
+        },
+        {
+          "type": "big",
+          "text": "KAYBOLDULAR",
+          "y": 340,
+          "size": 115,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.6",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "BASTIRIYORLAR MI?",
+          "y": 340,
+          "size": 85,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:1:0.4"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.6"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Charlton hücuma çıkınca, oyuncular birer birer siste kayboldu.",
+          "cap": "Charlton *hücuma* çıkınca, oyuncular birer birer siste *kayboldu.*"
+        },
+        {
+          "tts": "Bartram, kendi anlattığına göre, takımının bastırdığını düşündü.",
+          "cap": "Bartram, *kendi anlattığına göre*, takımının *bastırdığını* düşündü."
+        }
+      ],
+      "image": {
+        "prompt": "exactly three soccer players running away from the camera into dense white fog, seen from behind, faces not visible, the nearest one a soft grey silhouette, the next one paler, the farthest one almost completely dissolved into white, plain long-sleeved wool shirts without any markings and long white shorts, wet grass, {setting}, low angle shot from ground level, the running figures in the center of the frame, only blank fog in the top third, blurred plain grass in the lower third"
+      }
+    },
+    {
+      "id": "cizgi",
+      "mood": "tension",
+      "wind": 0.3,
+      "backdrop": {
+        "preset": "snow_village",
+        "sky": [
+          [
+            -200,
+            "#6d777c"
+          ],
+          [
+            700,
+            "#9aa3a6"
+          ],
+          [
+            1150,
+            "#bcc3c2"
+          ]
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#41533b"
+        },
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "stars": 0,
+        "fg": {
+          "color": "#1c261a",
+          "y": 1300
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.02
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 300,
+          "y": 1235,
+          "h": 230,
+          "w": 18,
+          "color": "#f4f2ea"
+        },
+        {
+          "type": "rock",
+          "x": 780,
+          "y": 1235,
+          "h": 230,
+          "w": 18,
+          "color": "#f4f2ea"
+        },
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1018,
+          "h": 16,
+          "w": 498,
+          "color": "#f4f2ea"
+        },
+        {
+          "type": "person",
+          "x": 430,
+          "y": 1235,
+          "h": 200,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": 40
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "BEKLİYOR",
+          "y": 340,
+          "size": 140,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.6",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "DÖNEN YOK",
+          "y": 340,
+          "size": 130,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.6"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1:0.6",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.6",
+          "gain": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bu yüzden kale çizgisinde gidip gelerek bekledi.",
+          "cap": "Bu yüzden *kale çizgisinde* gidip gelerek bekledi."
+        },
+        {
+          "tts": "Gol olsa oyuncular geri dönerdi, ama dönen yoktu.",
+          "cap": "*Gol* olsa oyuncular geri dönerdi, ama *dönen yoktu.*"
+        }
+      ],
+      "image": {
+        "prompt": "close-up of exactly two brown leather soccer boots with dark wool socks, one pair, in mid-step walking sideways along a single straight white chalk line painted on wet muddy grass, one boot lifted slightly, trampled footprints along the line, the base of one white wooden goalpost blurred at the side, behind them nothing but dense white fog, {setting}, very low ground level camera, the boots in the center of the frame, blank fog in the top third, dark blurred grass in the lower third"
+      }
+    },
+    {
+      "id": "polis",
+      "mood": "tension",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "desert_sunset",
+        "sky": [
+          [
+            -200,
+            "#4e585e"
+          ],
+          [
+            700,
+            "#838d91"
+          ],
+          [
+            1150,
+            "#b2b9b8"
+          ]
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#36482f"
+        },
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 360,
+          "y": 1235,
+          "h": 300,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea"
+        },
+        {
+          "type": "person",
+          "x": 700,
+          "y": 1235,
+          "h": 230,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": -14,
+          "d": -1,
+          "hat": "hat"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KİM BU?",
+          "y": 340,
+          "size": 150,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:1:0.3",
+          "until": "line:1:0.8"
+        },
+        {
+          "type": "big",
+          "text": "POLİS",
+          "y": 340,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.8"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1:0.8",
+          "length": 1.3
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.8",
+          "gain": 1.4
+        },
+        {
+          "type": "crack",
+          "at": "line:1:0.8"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.8",
+          "amount": 0.07
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Birkaç kez ceza sahasının ucuna gidip sise baktı.",
+          "cap": "Birkaç kez *ceza sahasının* ucuna gidip *sise* baktı."
+        },
+        {
+          "tts": "Derken sisten bir karaltı çıktı, ama oyuncu değil, polisti.",
+          "cap": "Derken sisten bir *karaltı* çıktı, ama oyuncu değil, *polisti.*"
+        }
+      ],
+      "image": {
+        "prompt": "the dark silhouette of exactly one British police constable in a tall rounded helmet and long overcoat walking out of the fog toward the camera, and nearer at the left {subject}, turned toward him, on an empty grass pitch, {setting}, medium wide shot, the constable in the center, blank fog in the top third, plain grass in the lower third"
+      }
+    },
+    {
+      "id": "ceyrek",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "glow": [
+          540,
+          700,
+          560,
+          "#5a6a70",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ]
+      },
+      "overlays": [
+        {
+          "type": "route",
+          "points": [
+            [
+              250,
+              720,
+              "MAÇ KESİLDİ"
+            ],
+            [
+              830,
+              720,
+              "POLİS GELDİ"
+            ]
+          ],
+          "at": 0.1,
+          "dur": 1.8
+        },
+        {
+          "type": "big",
+          "text": "15 DAKİKA ÖNCE",
+          "y": 430,
+          "size": 100,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.3"
+        },
+        {
+          "type": "big",
+          "text": "TAKİP ET",
+          "y": 960,
+          "size": 120,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1",
+          "until": "end:-0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.3",
+          "gain": 1.5
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.3"
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:0:0.3",
+          "dur": 0.12
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.3",
+          "dur": 0.4,
+          "amp": 12
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Polis ona, maçın on beş dakika önce yarıda kesildiğini söyledi.",
+          "cap": "Polis ona, maçın *15 dakika önce* yarıda *kesildiğini* söyledi."
+        },
+        {
+          "tts": "Böyle hikâyeler için takip et.",
+          "cap": "Böyle hikâyeler için *takip et.*"
+        }
+      ]
+    },
+    {
+      "id": "soyunma",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "plain_warm",
+        "glow": [
+          540,
+          700,
+          560,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1235,
+          "h": 330,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "hat": "hat"
+        },
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1235,
+          "h": 350,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "arm": "wave"
+        },
+        {
+          "type": "person",
+          "x": 780,
+          "y": 1235,
+          "h": 330,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea",
+          "hat": "cap"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "GİYİNMİŞLER",
+          "y": 340,
+          "size": 115,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.45",
+          "until": "line:0:0.72"
+        },
+        {
+          "type": "big",
+          "text": "KAHKAHA!",
+          "y": 340,
+          "size": 140,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.72"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.72",
+          "gain": 1.2
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.72",
+          "dur": 0.4,
+          "amp": 8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Soyunma odasına döndüğünde arkadaşları çoktan giyinmiş, kahkahalarla gülüyordu.",
+          "cap": "*Soyunma odasına* döndüğünde arkadaşları çoktan giyinmiş, *kahkahalarla* gülüyordu."
+        }
+      ],
+      "image": {
+        "prompt": "a group of five laughing men in dark 1930s suits, overcoats and flat caps, bent over and slapping their knees with laughter, faces hidden in soft steam and shadow, in silhouette against one warm lamp, inside a simple old changing room with bare wooden benches and plain empty wall hooks, thin steam in the air, 1930s England, warm amber lamp light, no modern objects, medium wide shot from the doorway, the men in the center of the frame, plain dark ceiling in the top third, bare wooden floor in the lower third"
+      }
+    },
+    {
+      "id": "kapanis",
+      "mood": "resolve",
+      "wind": 0.25,
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#9aa3a4"
+          ],
+          [
+            700,
+            "#c2c8c4"
+          ],
+          [
+            1150,
+            "#e6e2d2"
+          ]
+        ],
+        "ground": {
+          "type": "flat",
+          "color": "#5a6c50"
+        },
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 480,
+          "y": 1235,
+          "h": 110,
+          "w": 18,
+          "color": "#f4f2ea"
+        },
+        {
+          "type": "rock",
+          "x": 600,
+          "y": 1235,
+          "h": 110,
+          "w": 18,
+          "color": "#f4f2ea"
+        },
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1131,
+          "h": 10,
+          "w": 138,
+          "color": "#f4f2ea"
+        },
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1235,
+          "h": 70,
+          "color": "#1c2a24",
+          "rim": "#e0e4ea"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "YALNIZ O KALDI",
+          "y": 340,
+          "size": 95,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.55",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "SAM BARTRAM",
+          "y": 340,
+          "size": 120,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1",
+          "sub": "25 Aralık 1937"
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.2",
+          "y": 1050,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.55",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kimse gelmiyordu, çünkü sahada yalnız o kalmıştı.",
+          "cap": "Kimse gelmiyordu, çünkü sahada *yalnız o* kalmıştı."
+        },
+        {
+          "tts": "Takip et.",
+          "cap": "*Takip et.*"
+        }
+      ],
+      "image": {
+        "prompt": "high aerial view looking down at a vast empty grass soccer pitch covered in drifting white fog, exactly one tiny distant figure in a thick dark green wool sweater and long white shorts standing alone in front of one small white wooden goal, face not visible, nobody else anywhere, bare grass all around, faint white chalk lines fading into the fog, {setting}, a little pale golden light breaking through, the tiny lone figure in the center of the frame, blank fog in the top third, plain foggy grass in the lower third"
+      }
+    }
+  ]
+}
