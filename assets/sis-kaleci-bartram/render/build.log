@@ -1,0 +1,16 @@
+voice...
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +10%; 13 istek, 0 onbellek)
+  total 47.2s
+images: 7/7 (cloudflare 7)
+rendering 8 scenes @ 30 fps...
+  done acilis
+  done mac
+  done hucum
+  done polis
+  done cizgi
+  done ceyrek
+  done soyunma
+  done kapanis
+music...
+kare kontrolü (sis-kaleci-bartram.mp4): 1417 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 343 · en uzun durağan 9 kare (~0.3 sn) · tek kare tekrarı 95
+done -> out/sis-kaleci-bartram.mp4  (218s)
