@@ -24,6 +24,7 @@ jobs:
     timeout-minutes: 45
     env:
       TR_VOICE_DIR: /home/runner/tts
+      BD_EDGE_RATE: "+10%"   # daha akıcı anlatım (kullanıcı isteği, 2026-12-27)
       TZ: Europe/Istanbul
       PYTHONUNBUFFERED: '1'
       STORY: ${{ inputs.story }}
