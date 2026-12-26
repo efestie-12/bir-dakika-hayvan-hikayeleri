@@ -6,7 +6,7 @@
   "cloudflare": 7
  },
  "fallback_all": false,
- "seconds": 5.7,
+ "seconds": 2.0,
  "details": [
   {
    "scene": 0,
@@ -37,15 +37,15 @@
    "id": "cizgi",
    "seed": 19374,
    "provider": "cloudflare",
-   "cached": true,
-   "file": "f679aba52726d312.jpg"
+   "cached": false,
+   "file": "ba42119dac429f98.jpg"
   },
   {
    "scene": 4,
    "id": "polis",
    "seed": 19375,
    "provider": "cloudflare",
-   "cached": false,
+   "cached": true,
    "file": "94e1818a55c4ea50.jpg"
   },
   {
@@ -53,7 +53,7 @@
    "id": "soyunma",
    "seed": 19377,
    "provider": "cloudflare",
-   "cached": false,
+   "cached": true,
    "file": "4be7cafc92ad7eff.jpg"
   },
   {
