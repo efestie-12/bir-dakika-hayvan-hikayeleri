@@ -1,0 +1,850 @@
+{
+  "slug": "ilk-cep-telefonu",
+  "category": "bilim",
+  "hook": "gizli-kimlik",
+  "subject": "Martin Cooper'ın elde taşınan cep telefonuyla ilk halka açık araması, New York, 1973",
+  "voice": "karma",
+  "key": "Bm",
+  "music": false,
+  "youtube_title": "İlk cep telefonuyla sokaktan birini aradı… peki kimi? ☎️",
+  "description": "1973'te bir mühendis, New York'ta kaldırımda durup tuğla gibi bir telefonla birini aradı. Telefonun ucundaki kişi, akla ilk gelecek isimlerden değildi.\n\nSen olsan ilk kimi arardın?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://www.smithsonianmag.com/innovation/from-the-brick-to-the-iphone-the-cellphone-celebrates-50-years-180981910/\n- https://spectrum.ieee.org/first-portable-telephone-call-made-40-years-ago-today\n- https://www.guinnessworldrecords.com/news/2015/8/60/1973-first-mobile-phone-call-392969\n- https://www.rte.ie/brainstorm/2020/0819/1159986-marty-cooper-inventor-mobile-phone-motorola-1972\n- https://www.npr.org/transcripts/1167664777\n- https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)\n\n#shorts #gerçekhikaye #ceptelefonu #teknoloji #icat",
+  "tags": [
+    "ilk cep telefonu",
+    "Martin Cooper",
+    "Joel Engel",
+    "cep telefonu",
+    "telefonun icadı",
+    "New York",
+    "1973",
+    "icatlar",
+    "teknoloji tarihi",
+    "bilim",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Martin": "Martin",
+    "Cooper": "Kupır",
+    "Joel": "Coul"
+  },
+  "visual": "image",
+  "image_style": {
+    "seed": 19734,
+    "subject": "one man with short grey hair in a dark brown 1970s suit with wide lapels, seen from behind, face not visible",
+    "setting": "1973 Manhattan sidewalk, overcast spring daylight, blurred boxy 1970s cars and old stone buildings far behind, no modern objects"
+  },
+  "cover": {
+    "title": "İLK KİMİ\nARADI?",
+    "accent": "KİMİ",
+    "sub": "İlk cep telefonu, 1973"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "wonder",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#6f7f8e"
+          ],
+          [
+            700,
+            "#a5afb5"
+          ],
+          [
+            1150,
+            "#d6d2c6"
+          ]
+        ],
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -12,
+          12
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 520,
+          "y": 1235,
+          "h": 430,
+          "color": "#1a2028",
+          "rim": "#dfe4ea",
+          "arm": "hold",
+          "motion": "walk",
+          "speed": 10
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "İLK CEP TELEFONU",
+          "y": 1050,
+          "size": 92,
+          "color": "white",
+          "stroke": 10,
+          "at": 0,
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "KİMİ ARADI?",
+          "y": 1050,
+          "size": 130,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.8
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bu adam kaldırımda, ilk cep telefonuyla birini arıyordu.",
+          "cap": "Bu adam kaldırımda, *ilk cep telefonuyla* birini arıyordu."
+        },
+        {
+          "tts": "Peki ilk kimi aradı?",
+          "cap": "Peki ilk *kimi* aradı?",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "A huge thick cream plastic radio-like telephone handset, as long as a brick, with one short thick black antenna on top and no screen, held to the ear by {subject}, his arm raised in a simple grip, {setting}, medium close shot from behind and slightly to the side, the handset and his head in the upper center of the frame, plain dark coat fabric in the lower third"
+      }
+    },
+    {
+      "id": "araba",
+      "mood": "build",
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#3c4654"
+          ],
+          [
+            700,
+            "#7c8790"
+          ],
+          [
+            1150,
+            "#b9b6ac"
+          ]
+        ],
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          25,
+          -25
+        ]
+      },
+      "actors": [
+        {
+          "type": "truck",
+          "x": 540,
+          "y": 1235,
+          "h": 240,
+          "rim": "#dfe4ea"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "NEW YORK · 3 NİSAN 1973",
+          "y": 300,
+          "dot": "gold",
+          "at": 0.2
+        },
+        {
+          "type": "big",
+          "text": "ARACA BAĞLI",
+          "y": 1050,
+          "size": 125,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.55",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "BAGAJDA 15 KİLO",
+          "y": 1050,
+          "size": 95,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.2"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1:0.2",
+          "gain": 1.3
+        },
+        {
+          "type": "crack",
+          "at": "line:1:0.2"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1:0.2",
+          "dur": 0.3,
+          "amp": 8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "O yıllarda taşınabilir telefon, araç telefonu demekti.",
+          "cap": "O yıllarda taşınabilir telefon, *araç telefonu* demekti."
+        },
+        {
+          "tts": "Cihazın bagajdaki kısmı yaklaşık on beş kiloydu.",
+          "cap": "Cihazın *bagajdaki* kısmı yaklaşık *15 kiloydu.*"
+        }
+      ],
+      "image": {
+        "prompt": "The open trunk of one large boxy dark green 1970s sedan, and INSIDE the trunk a single big heavy plain grey metal radio box with thick black cables, filling most of the trunk, nobody around, rear bumper out of frame, {setting}, high three-quarter view from behind the car, the metal box in the upper center of the frame, plain dark car body in the lower third"
+      }
+    },
+    {
+      "id": "cihaz",
+      "mood": "wonder",
+      "backdrop": {
+        "preset": "plain_warm",
+        "glow": [
+          540,
+          700,
+          560,
+          "#ffc46a",
+          0.55,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pany": [
+          10,
+          -10
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 600,
+          "y": 1235,
+          "h": 130,
+          "w": 560
+        },
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1235,
+          "h": 400,
+          "color": "#1a2028",
+          "rim": "#dfe4ea",
+          "arm": "hold"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "MARTIN COOPER",
+          "y": 1050,
+          "size": 105,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.1",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "TUĞLA GİBİ",
+          "y": 1050,
+          "size": 130,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:1:0.3",
+          "until": "line:1:0.52"
+        },
+        {
+          "type": "big",
+          "text": "1 KİLO",
+          "y": 1050,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.52"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1:0.3",
+          "gain": 1.4
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:1:0.3",
+          "dur": 0.3,
+          "amp": 8
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Mühendis Martin Cooper ise elde taşınan bir telefon istiyordu.",
+          "cap": "Mühendis *Martin Cooper* ise *elde taşınan* bir telefon istiyordu."
+        },
+        {
+          "tts": "Ekibi birkaç ayda, tuğla gibi, bir kiloluk bu telefonu yaptı.",
+          "cap": "Ekibi birkaç ayda, *tuğla gibi*, *1 kiloluk* bu telefonu yaptı."
+        }
+      ],
+      "image": {
+        "prompt": "A huge thick cream plastic radio-like telephone handset, as long as a brick, with one short thick black antenna on top and no screen, exactly one, lying face down on a bare wooden workbench so only its smooth plain back is visible, a soldering iron and loose colored wires beside it, dark 1970s electronics workshop behind, warm amber lamp light, low close view from the side, the handset in the upper center of the frame, bare plain wood in the lower third"
+      }
+    },
+    {
+      "id": "pil",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "glow": [
+          540,
+          700,
+          560,
+          "#3d5f86",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ]
+      },
+      "overlays": [
+        {
+          "type": "counter",
+          "to": 10,
+          "unit": "SAAT",
+          "label": "ŞARJ",
+          "y": 480,
+          "size": 160,
+          "color": "white",
+          "dur": 1.0,
+          "at": 0.1
+        },
+        {
+          "type": "big",
+          "text": "KONUŞMA:",
+          "y": 780,
+          "size": 95,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "big",
+          "text": "1 SAAT BİLE DEĞİL",
+          "y": 920,
+          "size": 88,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.6"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "On saat şarj oluyor, ama bir saat bile konuşturmuyordu.",
+          "cap": "*10 saat* şarj oluyor, ama *1 saat* bile konuşturmuyordu."
+        }
+      ]
+    },
+    {
+      "id": "numara",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "desert_sunset",
+        "sky": [
+          [
+            -200,
+            "#75838f"
+          ],
+          [
+            700,
+            "#aab3b6"
+          ],
+          [
+            1150,
+            "#d8d3c4"
+          ]
+        ],
+        "far": {
+          "type": "city",
+          "color": "#4a5560"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#3a3d40"
+        },
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1235,
+          "h": 300,
+          "color": "#1a2028",
+          "rim": "#dfe4ea",
+          "arm": "hold"
+        },
+        {
+          "type": "person",
+          "x": 660,
+          "y": 1235,
+          "h": 290,
+          "color": "#1a2028",
+          "rim": "#dfe4ea",
+          "hat": "hat",
+          "d": -1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "NUMARAYI TUŞLADI",
+          "y": 1050,
+          "size": 86,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.55",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "AİLESİ DEĞİL",
+          "y": 1050,
+          "size": 115,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:1:0.25",
+          "until": "line:1:0.7"
+        },
+        {
+          "type": "big",
+          "text": "PATRONU DEĞİL",
+          "y": 1050,
+          "size": 105,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.7"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.55"
+        },
+        {
+          "type": "riser",
+          "at": "line:1:0.7",
+          "length": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Cooper, bir gazetecinin yanında numarayı tuşladı.",
+          "cap": "Cooper, bir *gazetecinin* yanında *numarayı* tuşladı."
+        },
+        {
+          "tts": "Ama aradığı ne ailesiydi, ne de patronu.",
+          "cap": "Ama aradığı *ne ailesiydi*, ne de *patronu.*"
+        }
+      ],
+      "image": {
+        "prompt": "Exactly two men standing side by side on a wide sidewalk, full body, seen from behind, faces not visible, the left one in a dark brown wide-lapel suit with short grey hair holding one brick-sized cream radio-like handset with a short thick black antenna upright in his hand, the right one in a tan raincoat, {setting}, wide shot from a distance, the men in the center of the frame, plain grey pavement in the lower third"
+      }
+    },
+    {
+      "id": "rakip",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "glow": [
+          540,
+          640,
+          520,
+          "#c9d6e2",
+          0.4,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          -20,
+          20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 520,
+          "y": 1235,
+          "h": 420,
+          "color": "#1a2028",
+          "rim": "#dfe4ea",
+          "arm": "hold",
+          "hat": "none"
+        },
+        {
+          "type": "lamp",
+          "x": 860,
+          "y": 1235,
+          "h": 420
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "JOEL ENGEL",
+          "y": 1050,
+          "size": 130,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.45",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "RAKİBİ!",
+          "y": 1050,
+          "size": 150,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1:0.1",
+          "amount": 0.07
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1:0.1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.05",
+          "gain": 1.2
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.05"
+        },
+        {
+          "type": "riser",
+          "at": "line:1:0.1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.1",
+          "gain": 1.4
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Telefonu, mühendis Joel Engel açtı.",
+          "cap": "Telefonu, mühendis *Joel Engel* açtı."
+        },
+        {
+          "tts": "O da rakip bir laboratuvarda araç telefonu geliştiriyordu.",
+          "cap": "O da *rakip* bir laboratuvarda *araç telefonu* geliştiriyordu."
+        }
+      ],
+      "image": {
+        "prompt": "One man in a white shirt and dark tie sitting at a wooden office desk, seen from behind, face not visible, holding the black receiver of a classic black rotary desk telephone to his ear, the coiled cord running down to the telephone on the desk, nobody else, plain 1973 office with a bright window and half-closed blinds, soft overcast daylight, no modern objects, medium shot, the man in the upper center of the frame, plain dark chair back in the lower third"
+      }
+    },
+    {
+      "id": "sessizlik",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "ocean_dusk",
+        "sky": [
+          [
+            -200,
+            "#5c6a78"
+          ],
+          [
+            700,
+            "#929da3"
+          ],
+          [
+            1150,
+            "#c9c6ba"
+          ]
+        ],
+        "far": {
+          "type": "city",
+          "color": "#3e4853"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#33373b"
+        },
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "pany": [
+          -10,
+          10
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1235,
+          "h": 330,
+          "color": "#1a2028",
+          "rim": "#dfe4ea",
+          "arm": "hold",
+          "d": -1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "CEPTEN ARIYOR",
+          "y": 1050,
+          "size": 105,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.25",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "SESSİZLİK",
+          "y": 1050,
+          "size": 135,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.2",
+          "until": "line:1:0.6"
+        },
+        {
+          "type": "big",
+          "text": "HATIRLAMIYOR",
+          "y": 1050,
+          "size": 112,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:1:0.6"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:1:0.2",
+          "length": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Cooper ona cep telefonundan aradığını söyledi.",
+          "cap": "Cooper ona *cep telefonundan* aradığını söyledi."
+        },
+        {
+          "tts": "Cooper'a göre hatta sessizlik oldu, ama Engel bu aramayı hatırlamıyormuş.",
+          "cap": "Cooper'a göre hatta *sessizlik* oldu, ama Engel bu aramayı *hatırlamıyormuş.*"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing still on the sidewalk in full side profile in silhouette, holding one cream brick-sized radio-like telephone handset with a short thick black antenna to his ear, {setting}, low angle full body shot from across the pavement, the man in the center of the frame, pale sky above, plain grey pavement in the lower third"
+      }
+    },
+    {
+      "id": "kapanis",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "savanna_sunset",
+        "sky": [
+          [
+            -200,
+            "#7d8a94"
+          ],
+          [
+            700,
+            "#c4bfae"
+          ],
+          [
+            1150,
+            "#ecd9b0"
+          ]
+        ],
+        "far": {
+          "type": "city",
+          "color": "#4d5358"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "ground": {
+          "type": "flat",
+          "color": "#3b3a38"
+        },
+        "stars": 0
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1235,
+          "h": 130,
+          "color": "#1a2028",
+          "rim": "#dfe4ea",
+          "arm": "hold",
+          "motion": "walk",
+          "speed": 6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "RAKİBİNİ ARADI",
+          "y": 340,
+          "size": 100,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.6",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "MARTIN COOPER",
+          "y": 340,
+          "size": 105,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1",
+          "sub": "New York, 3 Nisan 1973"
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.2",
+          "y": 1050,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir",
+          "cta": "Yarın bir hikâye daha"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Yani ilk aradığı kişi, kendi rakibiydi.",
+          "cap": "Yani *ilk aradığı* kişi, kendi *rakibiydi.*"
+        },
+        {
+          "tts": "Yarın bir hikâye daha.",
+          "cap": "*Yarın* bir hikâye daha."
+        }
+      ],
+      "image": {
+        "prompt": "High wide view down a long 1973 Manhattan avenue between tall old stone buildings, one tiny distant figure of a man in a dark brown suit walking away along the wide sidewalk, seen from behind, face not visible, holding a small cream block with a short black antenna to his ear, blurred boxy 1970s cars far away, overcast spring daylight with a soft golden glow, no modern objects, the figure in the center of the frame, plain grey pavement in the lower third"
+      }
+    }
+  ]
+}

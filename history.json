@@ -4898,6 +4898,71 @@
     "images": 7
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "ilk-cep-telefonu",
+   "date": "2026-12-27",
+   "slot": "manual",
+   "title": "İlk cep telefonuyla sokaktan birini aradı… peki kimi? ☎️",
+   "category": "bilim",
+   "hook": "gizli-kimlik",
+   "subject": "Martin Cooper'ın elde taşınan cep telefonuyla ilk halka açık araması, New York, 1973",
+   "hook_text": "\"Bu adam kaldırımda, ilk cep telefonuyla birini arıyordu.\" / \"Peki ilk kimi aradı?\"",
+   "topic": "3 Nisan 1973'te New York'ta mühendis Martin Cooper'ın, elde taşınan yaklaşık bir kiloluk cep telefonu prototipiyle kaldırımdan ilk halka açık aramayı yapması ve aradığı kişinin, araç telefonu üzerinde çalışan rakip laboratuvardaki mühendis Joel Engel olması. Sessizlik ve Engel'in aramayı hatırlamadığı bilgisi yalnız Cooper'ın anlatımına dayanır",
+   "structure": "gizli-kimlik açılış (ilk kimi aradı?) → bagajda 15 kiloluk araç telefonu → tuğla gibi telefon → plain_dark sayaç 10 saat şarj → numarayı tuşluyor, ailesi/patronu değil → telefonu açan rakibi → sessizlik, Engel hatırlamıyormuş → kancaya cevap: rakibiydi; 7 görselli sahne, müzik yok",
+   "sources": [
+    "https://www.smithsonianmag.com/innovation/from-the-brick-to-the-iphone-the-cellphone-celebrates-50-years-180981910/",
+    "https://spectrum.ieee.org/first-portable-telephone-call-made-40-years-ago-today",
+    "https://www.guinnessworldrecords.com/news/2015/8/60/1973-first-mobile-phone-call-392969",
+    "https://www.rte.ie/brainstorm/2020/0819/1159986-marty-cooper-inventor-mobile-phone-motorola-1972",
+    "https://www.npr.org/transcripts/1167664777",
+    "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)"
+   ],
+   "style": {
+    "backdrops": [
+     "station_dusk",
+     "night_city",
+     "plain_warm",
+     "plain_dark",
+     "desert_sunset",
+     "ocean_dusk",
+     "savanna_sunset"
+    ],
+    "actors": [
+     "person",
+     "truck",
+     "rock",
+     "lamp"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "counter",
+     "outro"
+    ],
+    "fx": [],
+    "moods": [
+     "wonder",
+     "build",
+     "wonder",
+     "data",
+     "tension",
+     "tension",
+     "tension",
+     "resolve"
+    ],
+    "key": "Bm",
+    "voice": "ahmet",
+    "scenes": 8,
+    "opening_backdrop": "station_dusk",
+    "hook_overlay": [
+     "İLK CEP TELEFONU",
+     "KİMİ ARADI?"
+    ],
+    "visual": "image",
+    "images": 7
+   },
+   "status": "hazırlandı"
   }
  ]
 }
