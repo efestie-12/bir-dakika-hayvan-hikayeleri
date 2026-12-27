@@ -1,0 +1,68 @@
+{
+ "visual": "image",
+ "scenes": 7,
+ "used": 7,
+ "counts": {
+  "cloudflare": 7
+ },
+ "fallback_all": false,
+ "seconds": 14.5,
+ "details": [
+  {
+   "scene": 0,
+   "id": "acilis",
+   "seed": 19734,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "08d34c35e303c93e.jpg"
+  },
+  {
+   "scene": 1,
+   "id": "araba",
+   "seed": 19735,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "ea9601354afa0bb2.jpg"
+  },
+  {
+   "scene": 2,
+   "id": "cihaz",
+   "seed": 19736,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "ad71ec57d5d6a5d1.jpg"
+  },
+  {
+   "scene": 4,
+   "id": "numara",
+   "seed": 19738,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "4f7de931df1b70b3.jpg"
+  },
+  {
+   "scene": 5,
+   "id": "rakip",
+   "seed": 19739,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "e654386d845ac593.jpg"
+  },
+  {
+   "scene": 6,
+   "id": "sessizlik",
+   "seed": 19740,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "5baf3ada20f8cc36.jpg"
+  },
+  {
+   "scene": 7,
+   "id": "kapanis",
+   "seed": 19741,
+   "provider": "cloudflare",
+   "cached": false,
+   "file": "abb7fd2ae52c58b5.jpg"
+  }
+ ]
+}
