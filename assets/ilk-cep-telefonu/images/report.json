@@ -6,14 +6,14 @@
   "cloudflare": 7
  },
  "fallback_all": false,
- "seconds": 14.5,
+ "seconds": 7.7,
  "details": [
   {
    "scene": 0,
    "id": "acilis",
    "seed": 19734,
    "provider": "cloudflare",
-   "cached": false,
+   "cached": true,
    "file": "08d34c35e303c93e.jpg"
   },
   {
@@ -22,7 +22,7 @@
    "seed": 19735,
    "provider": "cloudflare",
    "cached": false,
-   "file": "ea9601354afa0bb2.jpg"
+   "file": "6dfaa13983dae170.jpg"
   },
   {
    "scene": 2,
@@ -30,7 +30,7 @@
    "seed": 19736,
    "provider": "cloudflare",
    "cached": false,
-   "file": "ad71ec57d5d6a5d1.jpg"
+   "file": "e62e46417d28ea12.jpg"
   },
   {
    "scene": 4,
@@ -38,14 +38,14 @@
    "seed": 19738,
    "provider": "cloudflare",
    "cached": false,
-   "file": "4f7de931df1b70b3.jpg"
+   "file": "7569d653c8e8ef9e.jpg"
   },
   {
    "scene": 5,
    "id": "rakip",
    "seed": 19739,
    "provider": "cloudflare",
-   "cached": false,
+   "cached": true,
    "file": "e654386d845ac593.jpg"
   },
   {
@@ -54,14 +54,14 @@
    "seed": 19740,
    "provider": "cloudflare",
    "cached": false,
-   "file": "5baf3ada20f8cc36.jpg"
+   "file": "76c9be7ca1753384.jpg"
   },
   {
    "scene": 7,
    "id": "kapanis",
    "seed": 19741,
    "provider": "cloudflare",
-   "cached": false,
+   "cached": true,
    "file": "abb7fd2ae52c58b5.jpg"
   }
  ]
