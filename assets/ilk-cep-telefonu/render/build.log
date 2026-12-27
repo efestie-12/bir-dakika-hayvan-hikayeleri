@@ -1,0 +1,16 @@
+voice...
+ses: edge-tts tr-TR-AhmetNeural (istenen karma -> ahmet, hiz +10%; 15 istek, 0 onbellek)
+  total 49.0s
+images: 7/7 (cloudflare 7)
+rendering 8 scenes @ 30 fps...
+  done acilis
+  done araba
+  done cihaz
+  done pil
+  done numara
+  done rakip
+  done sessizlik
+  done kapanis
+music...
+kare kontrolü (ilk-cep-telefonu.mp4): 1469 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 225 · en uzun durağan 16 kare (~0.5 sn) · tek kare tekrarı 98
+done -> out/ilk-cep-telefonu.mp4  (222s)
