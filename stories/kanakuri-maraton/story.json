@@ -6,7 +6,7 @@
   "voice": "karma",
   "key": "Dm",
   "music": false,
-  "youtube_title": "Maratonun ortasında bir bahçeye girdi… bitişe neden gelmedi? 🏃",
+  "youtube_title": "Maratonda bir bahçeye girdi… bitişe neden gelmedi? 🏃",
   "description": "Bir koşucu, olimpiyat maratonunun ortasında kendini bir bahçede meyve suyu içerken buldu. Yarışa geri dönmedi ama hikâye orada bitmedi.\n\nSen o sıcakta koşmaya devam eder miydin?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://via.tt.se/pressmeddelande/3493605/shiso-kanakuri-japanen-som-inte-forsvann?lang=sv\n- https://www.olympedia.org/athletes/72486\n- https://worldathletics.org/news/series/land-of-rising-run-japans-father-of-the-marathon\n- https://www.guinnessworldrecords.com/news/2019/8/longest-marathon-in-history-the-athlete-that-took-more-than-half-a-century\n- https://www.mentalfloss.com/sports/olympics/shizo-kanakuri-father-japanese-marathon\n\n#shorts #gerçekhikaye #maraton #olimpiyat #koşu",
   "tags": [
     "Shizo Kanakuri",
@@ -37,7 +37,7 @@
   "cover": {
     "title": "KOŞUCU\nNEREDE?",
     "accent": "NEREDE?",
-    "sub": "Bitişe hiç gelmedi"
+    "sub": "O gün bitişe gelmedi"
   },
   "scenes": [
     {
@@ -160,7 +160,7 @@
         }
       ],
       "image": {
-        "prompt": "{subject}, standing at a small garden table and drinking a glass of juice, exactly one glass pitcher of juice on the white tablecloth, two blurred ladies in long white dresses and straw hats at the table, green villa garden, {setting}, medium wide shot from behind the runner, the runner in the center of the frame, plain green trees in the top third, plain lawn in the lower third"
+        "prompt": "one lone marathon runner in a sweat-soaked plain white sleeveless running vest, white knee-length shorts and a white cloth sun hat, seen from behind, face not visible, stopped in the middle of an empty dusty country road under blazing sun, shoulders slumped with exhaustion, turning toward an open white garden gate with lush green trees beside the road, far ahead a small group of other runners disappearing in golden dust, {setting}, dramatic low angle, the lone runner large in the center of the frame, plain pale dust in the lower third"
       }
     },
     {
@@ -394,7 +394,12 @@
         }
       ],
       "image": {
-        "prompt": "{subject}, exhausted, shoulders slumped, leaning on the arm of one kind man in a pale summer suit and straw hat, both walking slowly from a dusty road through an open white wooden garden gate into a green garden, {setting}, full body wide shot from behind, both figures in the center of the frame, leafy trees in the top third, plain pale dust in the lower third"
+        "prompt": "{subject}, standing at a small garden table and drinking a glass of juice, exactly one glass pitcher of juice on the white tablecloth, two blurred ladies in long white dresses and straw hats at the table, green villa garden, {setting}, medium wide shot from behind the runner, the runner in the center of the frame, plain green trees in the top third, plain lawn in the lower third",
+        "seed": 19127,
+        "focus": [
+          0.6,
+          0.45
+        ]
       }
     },
     {
@@ -797,7 +802,7 @@
         {
           "type": "big",
           "text": "54 YIL 8 AY",
-          "y": 340,
+          "y": 1050,
           "size": 130,
           "color": "gold",
           "stroke": 10,
@@ -807,7 +812,7 @@
         {
           "type": "big",
           "text": "SHIZO KANAKURI",
-          "y": 340,
+          "y": 930,
           "size": 100,
           "color": "gold",
           "stroke": 10,
