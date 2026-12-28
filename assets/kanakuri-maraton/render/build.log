@@ -1,0 +1,16 @@
+voice...
+ses: edge-tts tr-TR-EmelNeural (istenen karma -> emel, hiz +10%; 13 istek, 0 onbellek)
+  total 47.8s
+images: 7/7 (cloudflare 7)
+rendering 8 scenes @ 30 fps...
+  done yaris
+  done tren
+  done sicak
+  done acilis
+  done efsane
+  done gercek
+  done davet
+  done kapanis
+music...
+kare kontrolü (kanakuri-maraton.mp4): 1433 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 246 · en uzun durağan 12 kare (~0.4 sn) · tek kare tekrarı 106
+done -> out/kanakuri-maraton.mp4  (157s)
