@@ -4963,6 +4963,72 @@
     "images": 7
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "kanakuri-maraton",
+   "date": "2026-12-28",
+   "slot": "manual",
+   "title": "Maratonda bahçeye girdi… peki bitişe ne zaman vardı? 🏃",
+   "category": "tarih",
+   "hook": "ters-sonuc",
+   "subject": "Shizo Kanakuri, 1912 Stockholm Olimpiyat maratonu",
+   "hook_text": "\"Bu koşucu, maratonun ortasında bir bahçede meyve suyu içiyordu.\" / \"Peki bitişe ne zaman vardı?\"",
+   "topic": "1912 Stockholm Olimpiyat maratonunda Shizo Kanakuri'nin sıcaktan tükenip yarışı bırakması, bir ailenin bahçesinde içecek ve çörekle toparlanması, trenle şehre dönmesi; İsveç'te 1950'lerde doğan 'kaybolan Japon' efsanesi (aslında kaybolmadı, 1920 ve 1924'te de koştu); 1967'de İsveç Olimpiyat Komitesi'nin davetiyle sembolik bitiş, 54 yıl 8 ay sonra. Durduğu kilometre, uyuyakalma, polis araması/resmî kayıp listesi, 1967'deki yaşı ve koştuğu mesafe çelişkili olduğu için kullanılmadı.",
+   "structure": "ters-sonuc açılış (maratonda bahçe molası, bitişe ne zaman vardı?) → 1912 sıcak → tükeniş ve aile → tren → efsane → kaybolmadı → davet → kancaya cevap: 54 yıl 8 ay; 7 görselli sahne, müzik yok",
+   "sources": [
+    "https://via.tt.se/pressmeddelande/3493605/shiso-kanakuri-japanen-som-inte-forsvann?lang=sv",
+    "https://www.olympedia.org/athletes/72486",
+    "https://worldathletics.org/news/series/land-of-rising-run-japans-father-of-the-marathon",
+    "https://www.guinnessworldrecords.com/news/2019/8/longest-marathon-in-history-the-athlete-that-took-more-than-half-a-century",
+    "https://www.mentalfloss.com/sports/olympics/shizo-kanakuri-father-japanese-marathon"
+   ],
+   "style": {
+    "backdrops": [
+     "mountain_dawn",
+     "station_dusk",
+     "savanna_sunset",
+     "desert_sunset",
+     "forest_dawn",
+     "plain_dark",
+     "night_city",
+     "snow_village"
+    ],
+    "actors": [
+     "person",
+     "rock",
+     "train"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "outro"
+    ],
+    "fx": [
+     "motes",
+     "dust"
+    ],
+    "moods": [
+     "wonder",
+     "build",
+     "tension",
+     "build",
+     "tension",
+     "data",
+     "build",
+     "resolve"
+    ],
+    "key": "Dm",
+    "voice": "emel",
+    "scenes": 8,
+    "opening_backdrop": "mountain_dawn",
+    "hook_overlay": [
+     "BAHÇEDE MOLA",
+     "BİTİŞ NE ZAMAN?"
+    ],
+    "visual": "image",
+    "images": 7
+   },
+   "status": "hazırlandı"
   }
  ]
 }

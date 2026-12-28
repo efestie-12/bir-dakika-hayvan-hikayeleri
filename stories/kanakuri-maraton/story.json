@@ -1,0 +1,863 @@
+{
+  "slug": "kanakuri-maraton",
+  "category": "tarih",
+  "hook": "ters-sonuc",
+  "subject": "Shizo Kanakuri, 1912 Stockholm Olimpiyat maratonu",
+  "voice": "karma",
+  "key": "Dm",
+  "music": false,
+  "youtube_title": "Maratonun ortasında bir bahçeye girdi… bitişe neden gelmedi? 🏃",
+  "description": "Bir koşucu, olimpiyat maratonunun ortasında kendini bir bahçede meyve suyu içerken buldu. Yarışa geri dönmedi ama hikâye orada bitmedi.\n\nSen o sıcakta koşmaya devam eder miydin?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://via.tt.se/pressmeddelande/3493605/shiso-kanakuri-japanen-som-inte-forsvann?lang=sv\n- https://www.olympedia.org/athletes/72486\n- https://worldathletics.org/news/series/land-of-rising-run-japans-father-of-the-marathon\n- https://www.guinnessworldrecords.com/news/2019/8/longest-marathon-in-history-the-athlete-that-took-more-than-half-a-century\n- https://www.mentalfloss.com/sports/olympics/shizo-kanakuri-father-japanese-marathon\n\n#shorts #gerçekhikaye #maraton #olimpiyat #koşu",
+  "tags": [
+    "Shizo Kanakuri",
+    "maraton",
+    "olimpiyat",
+    "Stockholm",
+    "1912",
+    "1967",
+    "Japonya",
+    "İsveç",
+    "koşu",
+    "tarih",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "pron": {
+    "Shizo": "Şizo",
+    "Stockholm": "Stokholm"
+  },
+  "visual": "image",
+  "image_style": {
+    "seed": 19127,
+    "subject": "one slim young marathon runner in a plain white short-sleeved cotton shirt, knee-length white shorts and a white cloth sun hat, seen from behind, face not visible",
+    "setting": "1910s Sweden, hot July afternoon, bright golden sunlight, no modern objects"
+  },
+  "cover": {
+    "title": "KOŞUCU\nNEREDE?",
+    "accent": "NEREDE?",
+    "sub": "Bitişe hiç gelmedi"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "wonder",
+      "backdrop": {
+        "preset": "mountain_dawn",
+        "sky": [
+          [
+            -200,
+            "#6fa3c8"
+          ],
+          [
+            700,
+            "#b9d2d6"
+          ],
+          [
+            1150,
+            "#f3e3b4"
+          ]
+        ],
+        "stars": 0,
+        "ground": {
+          "type": "flat",
+          "color": "#4d6b3c"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pan": [
+          -12,
+          12
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "actors": [
+        {
+          "type": "person",
+          "x": 400,
+          "y": 1235,
+          "h": 330,
+          "color": "#1c2430",
+          "rim": "#ffe2ae",
+          "arm": "hold",
+          "hat": "hat"
+        },
+        {
+          "type": "rock",
+          "x": 650,
+          "y": 1235,
+          "h": 110,
+          "w": 260,
+          "color": "#e8e2d2"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "BAHÇEYE GİRDİ",
+          "y": 1050,
+          "size": 110,
+          "color": "white",
+          "stroke": 10,
+          "at": 0,
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "BİTİŞE GELMEDİ",
+          "y": 1050,
+          "size": 105,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.8
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Bu koşucu, olimpiyat maratonunun ortasında bir bahçeye girdi.",
+          "cap": "Bu koşucu, *olimpiyat maratonunun* ortasında bir *bahçeye* girdi."
+        },
+        {
+          "tts": "O gün bitişe hiç gelmedi. Neden?",
+          "cap": "O gün bitişe *hiç gelmedi.* Neden?",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing at a small garden table and drinking a glass of juice, exactly one glass pitcher of juice on the white tablecloth, two blurred ladies in long white dresses and straw hats at the table, green villa garden, {setting}, medium wide shot from behind the runner, the runner in the center of the frame, plain green trees in the top third, plain lawn in the lower third"
+      }
+    },
+    {
+      "id": "yaris",
+      "mood": "build",
+      "backdrop": {
+        "preset": "station_dusk",
+        "sky": [
+          [
+            -200,
+            "#5f9ac6"
+          ],
+          [
+            700,
+            "#a9cbd8"
+          ],
+          [
+            1150,
+            "#f0dfb0"
+          ]
+        ],
+        "stars": 0,
+        "ground": {
+          "type": "flat",
+          "color": "#a48a5e"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          20,
+          -20
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 300,
+          "y": 1235,
+          "h": 250,
+          "color": "#1c2430",
+          "rim": "#ffe2ae",
+          "motion": "walk",
+          "speed": 40
+        },
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1235,
+          "h": 265,
+          "color": "#1c2430",
+          "rim": "#ffe2ae",
+          "motion": "walk",
+          "speed": 40
+        },
+        {
+          "type": "person",
+          "x": 780,
+          "y": 1235,
+          "h": 250,
+          "color": "#1c2430",
+          "rim": "#ffe2ae",
+          "motion": "walk",
+          "speed": 40
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "STOCKHOLM · 14 TEMMUZ 1912",
+          "y": 300,
+          "dot": "gold",
+          "at": 0.2
+        },
+        {
+          "type": "big",
+          "text": "SHIZO KANAKURI",
+          "y": 1050,
+          "size": 100,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.1",
+          "until": "line:1",
+          "sub": "Japon maratoncu"
+        },
+        {
+          "type": "big",
+          "text": "30 DERECEDEN SICAK",
+          "y": 1050,
+          "size": 82,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.4"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": "line:0"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.4",
+          "gain": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Shizo Kanakuri, olimpiyat maratonu için Japonya'dan Stockholm'e gelmişti.",
+          "cap": "*Shizo Kanakuri*, olimpiyat maratonu için Japonya'dan *Stockholm*'e gelmişti."
+        },
+        {
+          "tts": "Ama yarış günü sıcaklık otuz dereceyi aşmıştı.",
+          "cap": "Ama yarış günü sıcaklık *30 dereceyi* aşmıştı."
+        }
+      ],
+      "image": {
+        "prompt": "about ten marathon runners in plain white cotton shirts, knee-length white shorts and white cloth sun hats, running together down a wide dusty dirt road away from the camera, seen from behind, faces not visible, blurred spectators in straw hats and long dresses along both sides, {setting}, wide shot from a high angle, the runners in the center of the frame, plain hazy sky in the top third, plain pale dust in the lower third"
+      }
+    },
+    {
+      "id": "sicak",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "savanna_sunset",
+        "sky": [
+          [
+            -200,
+            "#d9a552"
+          ],
+          [
+            700,
+            "#ecc77c"
+          ],
+          [
+            1150,
+            "#f8e6b4"
+          ]
+        ],
+        "stars": 0,
+        "ground": {
+          "type": "flat",
+          "color": "#94794d"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.13
+        ],
+        "pany": [
+          10,
+          -10
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "actors": [
+        {
+          "type": "person",
+          "x": 430,
+          "y": 1235,
+          "h": 300,
+          "color": "#1c2430",
+          "rim": "#ffe2ae",
+          "arm": "hold"
+        },
+        {
+          "type": "person",
+          "x": 650,
+          "y": 1235,
+          "h": 320,
+          "color": "#1c2430",
+          "rim": "#ffe2ae",
+          "d": -1,
+          "arm": "point",
+          "hat": "hat"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "TÜKENDİ",
+          "y": 1050,
+          "size": 140,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.35",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "BİR AİLE YARDIM ETTİ",
+          "y": 1050,
+          "size": 78,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.35",
+          "gain": 1.4
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.35"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.35",
+          "dur": 0.4,
+          "amp": 10
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Kanakuri yolda sıcaktan tükendi ve koşmayı bıraktı.",
+          "cap": "Kanakuri yolda *sıcaktan tükendi* ve koşmayı bıraktı."
+        },
+        {
+          "tts": "Oradaki bir aile onu bahçesine alıp içecek ve çörek verdi.",
+          "cap": "Oradaki bir aile onu *bahçesine* alıp *içecek ve çörek* verdi."
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, exhausted, shoulders slumped, leaning on the arm of one kind man in a pale summer suit and straw hat, both walking slowly from a dusty road through an open white wooden garden gate into a green garden, {setting}, full body wide shot from behind, both figures in the center of the frame, leafy trees in the top third, plain pale dust in the lower third"
+      }
+    },
+    {
+      "id": "tren",
+      "mood": "build",
+      "backdrop": {
+        "preset": "desert_sunset",
+        "sky": [
+          [
+            -200,
+            "#4c6f96"
+          ],
+          [
+            700,
+            "#c99a72"
+          ],
+          [
+            1150,
+            "#f1c98a"
+          ]
+        ],
+        "stars": 0,
+        "ground": {
+          "type": "flat",
+          "color": "#54492f"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ],
+        "pan": [
+          -25,
+          25
+        ]
+      },
+      "actors": [
+        {
+          "type": "train",
+          "x": 540,
+          "y": 1235,
+          "h": 200,
+          "cars": 2,
+          "rim": "#ffe2ae",
+          "speed": 25
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "YARIŞA DÖNMEDİ",
+          "y": 1050,
+          "size": 98,
+          "color": "white",
+          "stroke": 10,
+          "at": 0.1,
+          "until": "line:0:0.5"
+        },
+        {
+          "type": "big",
+          "text": "TRENE BİNDİ",
+          "y": 1050,
+          "size": 120,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.5"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.5",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ama Kanakuri yarışa dönmedi, trenle şehre gidip sonra ülkesine döndü.",
+          "cap": "Ama Kanakuri yarışa *dönmedi*, *trenle* şehre gidip sonra ülkesine döndü."
+        }
+      ],
+      "image": {
+        "prompt": "exactly one old black steam locomotive pulling three wooden passenger carriages, thick white steam, travelling through empty green summer fields and birch trees, {setting}, long shot from the side on a low hill, the train in the center of the frame, plain warm sky in the top third, plain meadow grass in the lower third"
+      }
+    },
+    {
+      "id": "efsane",
+      "mood": "tension",
+      "wind": 0.4,
+      "backdrop": {
+        "preset": "forest_dawn",
+        "sky": [
+          [
+            -200,
+            "#59676d"
+          ],
+          [
+            700,
+            "#94a2a2"
+          ],
+          [
+            1150,
+            "#c8cec4"
+          ]
+        ],
+        "stars": 0,
+        "ground": {
+          "type": "flat",
+          "color": "#4b4c3c"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.12
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1235,
+          "h": 130,
+          "color": "#1c2430",
+          "rim": "#e0e4ea",
+          "motion": "walk",
+          "speed": 5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KAYBOLAN JAPON",
+          "y": 1050,
+          "size": 98,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.3",
+          "until": "line:0:0.75"
+        },
+        {
+          "type": "big",
+          "text": "EFSANE DOĞDU",
+          "y": 1050,
+          "size": 105,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.75"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:0:0.3",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.3",
+          "gain": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "İsveç'te ise yıllar sonra, onun yarışta kaybolduğu efsanesi yayıldı.",
+          "cap": "İsveç'te ise yıllar sonra, onun yarışta *kaybolduğu efsanesi* yayıldı."
+        }
+      ],
+      "image": {
+        "prompt": "exactly one tiny distant figure of a marathon runner in a plain white shirt, white knee-length shorts and a white cloth sun hat, seen from behind, half dissolved in pale mist at the far end of a long empty dirt road through a tall pine forest, nobody else, {setting}, soft morning haze, very wide shot, the tiny runner in the center of the frame, misty treetops in the top third, bare empty road in the lower third"
+      }
+    },
+    {
+      "id": "gercek",
+      "mood": "data",
+      "backdrop": {
+        "preset": "plain_dark",
+        "glow": [
+          540,
+          640,
+          560,
+          "#7a5a24",
+          0.5,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.08
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KAYBOLMADI",
+          "y": 460,
+          "size": 125,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.05"
+        },
+        {
+          "type": "chip",
+          "text": "1920 OLİMPİYATI · KOŞTU",
+          "y": 690,
+          "dot": "gold",
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "chip",
+          "text": "1924 OLİMPİYATI · KOŞTU",
+          "y": 800,
+          "dot": "gold",
+          "at": "line:0:0.7"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.05",
+          "gain": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Oysa hiç kaybolmamıştı, iki olimpiyatta daha koşmuştu.",
+          "cap": "Oysa hiç *kaybolmamıştı*, *iki olimpiyatta* daha koşmuştu."
+        }
+      ]
+    },
+    {
+      "id": "davet",
+      "mood": "build",
+      "backdrop": {
+        "preset": "night_city",
+        "sky": [
+          [
+            -200,
+            "#7d95a8"
+          ],
+          [
+            700,
+            "#b7c4c9"
+          ],
+          [
+            1150,
+            "#e4dcc8"
+          ]
+        ],
+        "stars": 0,
+        "ground": {
+          "type": "flat",
+          "color": "#6d4a38"
+        },
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "none"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.13
+        ],
+        "pan": [
+          15,
+          -15
+        ]
+      },
+      "actors": [
+        {
+          "type": "rock",
+          "x": 300,
+          "y": 1235,
+          "h": 190,
+          "w": 18,
+          "color": "#3a2a22"
+        },
+        {
+          "type": "rock",
+          "x": 780,
+          "y": 1235,
+          "h": 190,
+          "w": 18,
+          "color": "#3a2a22"
+        },
+        {
+          "type": "rock",
+          "x": 540,
+          "y": 1110,
+          "h": 10,
+          "w": 480,
+          "color": "#f4f2ea"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "YARIM KALAN YARIŞ",
+          "y": 1050,
+          "size": 85,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.0",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "DAVET VAR!",
+          "y": 1050,
+          "size": 130,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:1:0.1",
+          "gain": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Ama Stockholm'deki maratonu yarım kalmıştı.",
+          "cap": "Ama Stockholm'deki maratonu *yarım* kalmıştı."
+        },
+        {
+          "tts": "Sonunda İsveç Olimpiyat Komitesi, yarışı törenle bitirmesi için onu çağırdı.",
+          "cap": "Sonunda *İsveç Olimpiyat Komitesi*, yarışı *törenle* bitirmesi için onu çağırdı."
+        }
+      ],
+      "image": {
+        "prompt": "exactly one thin white ribbon stretched straight across an empty reddish cinder running track between two short wooden posts at chest height, nobody on the track, an old dark brick stadium with arches and one square brick tower behind it, 1960s northern Europe, cold early spring, soft daylight, no modern objects, low angle wide shot along the track, the ribbon in the center of the frame, plain pale sky in the top third, plain bare cinder in the lower third"
+      }
+    },
+    {
+      "id": "kapanis",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "snow_village",
+        "sky": [
+          [
+            -200,
+            "#8aa6bb"
+          ],
+          [
+            700,
+            "#c8d2d2"
+          ],
+          [
+            1150,
+            "#f4e6c6"
+          ]
+        ],
+        "stars": 0,
+        "ground": {
+          "type": "flat",
+          "color": "#7a5240"
+        },
+        "far": {
+          "type": "none"
+        },
+        "mid": {
+          "type": "none"
+        },
+        "fg": {
+          "color": "#4a3026",
+          "y": 1300
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1235,
+          "h": 90,
+          "color": "#1c2430",
+          "rim": "#ffe2ae",
+          "coat": true,
+          "arm": "wave"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "54 YIL 8 AY",
+          "y": 340,
+          "size": 130,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.33",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "SHIZO KANAKURI",
+          "y": 340,
+          "size": 100,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1",
+          "sub": "1912'de başladı, 1967'de bitirdi"
+        },
+        {
+          "type": "outro",
+          "at": "line:1:0.2",
+          "y": 1110,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir",
+          "cta": "Yarın bir hikâye daha"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.3",
+          "gain": 1.4
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.3"
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:0:0.3",
+          "dur": 0.12
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.3",
+          "amount": 0.07
+        }
+      ],
+      "lines": [
+        {
+          "tts": "O da bitişe elli dört yıl sekiz ay sonra vardı.",
+          "cap": "O da bitişe *54 yıl 8 ay* sonra vardı."
+        },
+        {
+          "tts": "Yarın bir hikâye daha.",
+          "cap": "*Yarın* bir hikâye daha."
+        }
+      ],
+      "image": {
+        "prompt": "exactly one elderly man with thin white hair, in a long dark wool overcoat and dark trousers, jogging through a thin white finish ribbon across his chest, both arms slightly raised, seen from behind, face not visible, on a reddish cinder track inside an old dark brick stadium, a few blurred people in 1960s coats and hats clapping far away, cold early spring, soft daylight, no modern objects, full body wide shot, the man in the center of the frame, plain pale sky above, bare cinder below"
+      }
+    }
+  ]
+}
