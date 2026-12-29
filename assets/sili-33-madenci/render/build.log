@@ -1,0 +1,59 @@
+voice...
+ses: edge-tts tr-TR-AhmetNeural (istenen karma -> ahmet, hiz +10%; 19 istek, 0 onbellek)
+  total 54.0s
+images: 4/4 (cloudflare 4)
+3d: tarayıcı /usr/bin/google-chrome (1.2 sn)
+  3d: sahne[2] kare 1/205 (6.72 sn/kare)
+  3d: sahne[2] kare 31/205 (2.33 sn/kare)
+  3d: sahne[2] kare 61/205 (2.29 sn/kare)
+  3d: sahne[2] kare 91/205 (2.30 sn/kare)
+  3d: sahne[2] kare 121/205 (2.30 sn/kare)
+  3d: sahne[2] kare 151/205 (2.31 sn/kare)
+  3d: sahne[2] kare 181/205 (2.32 sn/kare)
+  3d: sahne[2] kare 205/205 (2.32 sn/kare)
+3d: sahne[2] yiyecek: 205 kare (205 yeni, 0 önbellek) 495.0 sn = 2.41 sn/kare
+  3d: sahne[3] kare 1/128 (6.62 sn/kare)
+  3d: sahne[3] kare 31/128 (2.73 sn/kare)
+  3d: sahne[3] kare 61/128 (2.68 sn/kare)
+  3d: sahne[3] kare 91/128 (2.68 sn/kare)
+  3d: sahne[3] kare 121/128 (2.69 sn/kare)
+  3d: sahne[3] kare 128/128 (2.70 sn/kare)
+3d: sahne[3] iska: 128 kare (128 yeni, 0 önbellek) 355.3 sn = 2.78 sn/kare
+  3d: sahne[4] kare 1/140 (9.07 sn/kare)
+  3d: sahne[4] kare 31/140 (4.07 sn/kare)
+  3d: sahne[4] kare 61/140 (4.01 sn/kare)
+  3d: sahne[4] kare 91/140 (4.01 sn/kare)
+  3d: sahne[4] kare 121/140 (4.02 sn/kare)
+  3d: sahne[4] kare 140/140 (4.02 sn/kare)
+3d: sahne[4] matkap: 140 kare (140 yeni, 0 önbellek) 572.7 sn = 4.09 sn/kare
+  3d: sahne[5] kare 1/164 (9.63 sn/kare)
+  3d: sahne[5] kare 31/164 (4.33 sn/kare)
+  3d: sahne[5] kare 61/164 (4.26 sn/kare)
+  3d: sahne[5] kare 91/164 (4.25 sn/kare)
+  3d: sahne[5] kare 121/164 (4.25 sn/kare)
+  3d: sahne[5] kare 151/164 (4.25 sn/kare)
+  3d: sahne[5] kare 164/164 (4.25 sn/kare)
+3d: sahne[5] not: 164 kare (164 yeni, 0 önbellek) 706.1 sn = 4.31 sn/kare
+  3d: sahne[6] kare 1/193 (7.21 sn/kare)
+  3d: sahne[6] kare 31/193 (3.20 sn/kare)
+  3d: sahne[6] kare 61/193 (3.14 sn/kare)
+  3d: sahne[6] kare 91/193 (3.12 sn/kare)
+  3d: sahne[6] kare 121/193 (3.12 sn/kare)
+  3d: sahne[6] kare 151/193 (3.12 sn/kare)
+  3d: sahne[6] kare 181/193 (3.12 sn/kare)
+  3d: sahne[6] kare 193/193 (3.12 sn/kare)
+3d: sahne[6] yuzey: 193 kare (193 yeni, 0 önbellek) 612.8 sn = 3.18 sn/kare
+3d: toplam 2742.2 sn
+rendering 9 scenes @ 30 fps...
+  done yiyecek
+  done iska
+  done acilis
+  done cokme
+  done not
+  done matkap
+  done son
+  done yuzey
+  done kapsul
+music...
+kare kontrolü (sili-33-madenci.mp4): 1621 kare @ 30.00 fps · birebir aynı ardışık 0 · mpdecimate tekrar 160 · en uzun durağan 7 kare (~0.2 sn) · tek kare tekrarı 89
+done -> out/sili-33-madenci.mp4  (3016s)
