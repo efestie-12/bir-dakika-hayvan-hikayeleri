@@ -1,0 +1,3259 @@
+{
+  "slug": "sili-33-madenci",
+  "category": "hayatta-kalma",
+  "hook": "imkansiz-olcu",
+  "subject": "33 madencinin kurtuluşu, San José madeni, Şili, 2010",
+  "voice": "karma",
+  "key": "Am",
+  "music": false,
+  "youtube_title": "Yerin altında mahsursun… sesini yukarı nasıl duyurursun? ⛏️",
+  "description": "Yerin yedi yüz metre altındasın, çıkış yolu kapandı ve elinde yalnız birkaç günlük yiyecek var. Yukarıda kimse yaşadığını bilmiyor.\n\nSen olsan yukarıya nasıl haber verirdin?\n\nGörseller temsilidir, anlatılan olay gerçektir.\nGörseller yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- https://theweek.com/articles/490078/chilean-miners-what-happened-first-17-days\n- https://www.smithsonianmag.com/innovation/the-capsule-that-saved-the-chilean-miners-5620851/\n- https://www.pbs.org/wgbh/nova/tech/hall-chile-au.html\n- https://www.npr.org/2010/10/13/130525146/rescuers-pull-last-trapped-chilean-miner-to-surface\n- https://www.irishtimes.com/news/how-did-the-chilean-miners-survive-1.865638\n- https://www.csmonitor.com/From-the-news-wires/2010/0823/Chile-miners-alive-but-rescue-may-be-months-away\n- https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident\n\n#shorts #gerçekhikaye #şili #madenciler #hayattakalma",
+  "tags": [
+    "Şili madencileri",
+    "33 madenci",
+    "San José madeni",
+    "Los 33",
+    "2010",
+    "Atacama",
+    "Şili",
+    "maden",
+    "kurtarma",
+    "hayatta kalma",
+    "gerçek hikaye",
+    "inanılmaz ama gerçek",
+    "Bir Dakika",
+    "shorts"
+  ],
+  "visual": "image",
+  "image_style": {
+    "seed": 20229,
+    "subject": "exactly one miner in a dirty orange work overall and a white hard hat with a small glowing headlamp, seen from behind, face not visible",
+    "setting": "deep grey rock mine tunnel in 2010, dusty air, warm lamp light"
+  },
+  "cover": {
+    "title": "SESİNİ NASIL\nDUYURURSUN?",
+    "accent": "NASIL",
+    "sub": "Yerin 700 metre altında"
+  },
+  "scenes": [
+    {
+      "id": "acilis",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a0d"
+          ],
+          [
+            900,
+            "#2a221c"
+          ],
+          [
+            1210,
+            "#2a221c"
+          ],
+          [
+            1215,
+            "#0c0908"
+          ],
+          [
+            1920,
+            "#070505"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb060",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.14
+        ],
+        "pany": [
+          12,
+          -12
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "actors": [
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1215,
+          "h": 420,
+          "hat": "cap",
+          "rim": "#ffc46a"
+        },
+        {
+          "type": "rock",
+          "x": 820,
+          "y": 1215,
+          "h": 330,
+          "w": 380,
+          "color": "#26201c"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "700 METRE DERİN",
+          "y": 1050,
+          "size": 100,
+          "color": "white",
+          "stroke": 10,
+          "at": 0,
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "SESİNİ DUYUR!",
+          "y": 1050,
+          "size": 110,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1"
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:1",
+          "amount": 0.08
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:1",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": 0.05,
+          "gain": 0.8
+        },
+        {
+          "type": "riser",
+          "at": "line:1",
+          "length": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1",
+          "gain": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Yerin yedi yüz metre altında mahsursun.",
+          "cap": "Yerin *700 metre* altında *mahsursun.*"
+        },
+        {
+          "tts": "Yaşadığını yukarıya nasıl duyurursun?",
+          "cap": "Yaşadığını yukarıya *nasıl* duyurursun?",
+          "style": "big"
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing small in front of an enormous wall of fallen grey boulders that completely blocks the whole mine tunnel from floor to ceiling, the headlamp beam lighting the boulders, dust hanging in the air, {setting}, dramatic low wide shot, the miner in the center of the frame, dark bare rock floor in the lower third"
+      }
+    },
+    {
+      "id": "cokme",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#08080b"
+          ],
+          [
+            900,
+            "#241c18"
+          ],
+          [
+            1210,
+            "#241c18"
+          ],
+          [
+            1215,
+            "#0c0908"
+          ],
+          [
+            1920,
+            "#070505"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ff9a50",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pan": [
+          12,
+          -12
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "actors": [
+        {
+          "type": "person",
+          "x": 480,
+          "y": 1215,
+          "h": 420,
+          "hat": "cap",
+          "rim": "#ffc46a",
+          "arm": "point"
+        },
+        {
+          "type": "rock",
+          "x": 860,
+          "y": 1215,
+          "h": 420,
+          "w": 200,
+          "color": "#1e1916"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "chip",
+          "text": "5 AĞUSTOS 2010 · ŞİLİ",
+          "y": 300,
+          "dot": "red",
+          "at": 0.1
+        },
+        {
+          "type": "big",
+          "text": "MERDİVEN BİTTİ",
+          "y": 1050,
+          "size": 105,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.55"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.7,
+          "amp": 20
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 1.6
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.55",
+          "gain": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Otuz üç madenciden birisin ve maden çöktü.",
+          "cap": "*33 madenciden* birisin ve maden *çöktü.*"
+        },
+        {
+          "tts": "Bacaya tırmanıyorsun, ama merdivenler eksik, çıkamıyorsun.",
+          "cap": "Bacaya tırmanıyorsun, ama *merdivenler eksik,* çıkamıyorsun."
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing at the bottom of a narrow round vertical shaft cut in bare grey rock, looking straight up at a short rusty steel ladder that ends halfway up the rock wall, above the ladder only bare rock fading into blackness, the headlamp beam shining up, {setting}, low angle wide shot, the miner in the center of the frame, plain dark rock floor in the lower third"
+      }
+    },
+    {
+      "id": "yiyecek",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a0d"
+          ],
+          [
+            900,
+            "#2a221c"
+          ],
+          [
+            1210,
+            "#2a221c"
+          ],
+          [
+            1215,
+            "#0c0908"
+          ],
+          [
+            1920,
+            "#070505"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb060",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "dungeon",
+          "light": "#ffb870",
+          "fog": "#15120f",
+          "exposure": 1.15
+        },
+        "camera": {
+          "pos": [
+            0.95,
+            2.7,
+            4.6
+          ],
+          "look": [
+            0.95,
+            0.86,
+            -0.7
+          ],
+          "fov": 42,
+          "to": {
+            "pos": [
+              0.95,
+              2.6,
+              4.3
+            ],
+            "look": [
+              0.95,
+              0.86,
+              -0.7
+            ],
+            "fov": 42,
+            "at": 0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "m1",
+            "x": 0.95,
+            "z": -1.45,
+            "yaw": 0,
+            "outfit": "worker",
+            "do": [
+              {
+                "at": "line:0:0.7",
+                "anim": "wave",
+                "dur": 1.0
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "x": 0.1,
+            "z": -1.9,
+            "yaw": 25,
+            "outfit": "worker"
+          },
+          {
+            "id": "m3",
+            "x": 1.75,
+            "z": -1.9,
+            "yaw": -25,
+            "outfit": "worker"
+          }
+        ],
+        "props": [
+          {
+            "id": "k0",
+            "shape": "cylinder",
+            "size": [
+              0.29,
+              0.13,
+              0.29
+            ],
+            "color": "#c9ced4",
+            "pos": [
+              0.2,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "at": "line:0:0.2",
+            "pop": 0.3
+          },
+          {
+            "id": "kb0",
+            "shape": "cylinder",
+            "size": [
+              0.297,
+              0.075,
+              0.297
+            ],
+            "color": "#2f7fc8",
+            "pos": [
+              0.2,
+              0.028,
+              -0.55
+            ],
+            "attach": "bench",
+            "at": "line:0:0.2",
+            "pop": 0.3
+          },
+          {
+            "id": "kh0",
+            "shape": "torus",
+            "size": [
+              0.25,
+              0.015,
+              0.25
+            ],
+            "color": "#7f868d",
+            "pos": [
+              0.2,
+              0.125,
+              -0.55
+            ],
+            "attach": "bench",
+            "at": "line:0:0.2",
+            "pop": 0.3
+          },
+          {
+            "id": "k1",
+            "shape": "cylinder",
+            "size": [
+              0.29,
+              0.13,
+              0.29
+            ],
+            "color": "#c9ced4",
+            "pos": [
+              0.52,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "at": "line:0:0.24",
+            "pop": 0.3
+          },
+          {
+            "id": "kb1",
+            "shape": "cylinder",
+            "size": [
+              0.297,
+              0.075,
+              0.297
+            ],
+            "color": "#2f7fc8",
+            "pos": [
+              0.52,
+              0.028,
+              -0.55
+            ],
+            "attach": "bench",
+            "at": "line:0:0.24",
+            "pop": 0.3
+          },
+          {
+            "id": "kh1",
+            "shape": "torus",
+            "size": [
+              0.25,
+              0.015,
+              0.25
+            ],
+            "color": "#7f868d",
+            "pos": [
+              0.52,
+              0.125,
+              -0.55
+            ],
+            "attach": "bench",
+            "at": "line:0:0.24",
+            "pop": 0.3
+          },
+          {
+            "id": "k2",
+            "shape": "cylinder",
+            "size": [
+              0.29,
+              0.13,
+              0.29
+            ],
+            "color": "#c9ced4",
+            "pos": [
+              0.84,
+              0,
+              -0.55
+            ],
+            "attach": "bench",
+            "at": "line:0:0.28",
+            "pop": 0.3
+          },
+          {
+            "id": "kb2",
+            "shape": "cylinder",
+            "size": [
+              0.297,
+              0.075,
+              0.297
+            ],
+            "color": "#2f7fc8",
+            "pos": [
+              0.84,
+              0.028,
+              -0.55
+            ],
+            "attach": "bench",
+            "at": "line:0:0.28",
+            "pop": 0.3
+          },
+          {
+            "id": "kh2",
+            "shape": "torus",
+            "size": [
+              0.25,
+              0.015,
+              0.25
+            ],
+            "color": "#7f868d",
+            "pos": [
+              0.84,
+              0.125,
+              -0.55
+            ],
+            "attach": "bench",
+            "at": "line:0:0.28",
+            "pop": 0.3
+          },
+          {
+            "id": "k3",
+            "shape": "cylinder",
+            "size": [
+              0.29,
+              0.13,
+              0.29
+            ],
+            "color": "#c9ced4",
+            "pos": [
+              0.36,
+              0,
+              -0.24
+            ],
+            "attach": "bench",
+            "at": "line:0:0.32",
+            "pop": 0.3
+          },
+          {
+            "id": "kb3",
+            "shape": "cylinder",
+            "size": [
+              0.297,
+              0.075,
+              0.297
+            ],
+            "color": "#2f7fc8",
+            "pos": [
+              0.36,
+              0.028,
+              -0.24
+            ],
+            "attach": "bench",
+            "at": "line:0:0.32",
+            "pop": 0.3
+          },
+          {
+            "id": "kh3",
+            "shape": "torus",
+            "size": [
+              0.25,
+              0.015,
+              0.25
+            ],
+            "color": "#7f868d",
+            "pos": [
+              0.36,
+              0.125,
+              -0.24
+            ],
+            "attach": "bench",
+            "at": "line:0:0.32",
+            "pop": 0.3
+          },
+          {
+            "id": "s0",
+            "shape": "box",
+            "size": [
+              0.22,
+              0.36,
+              0.22
+            ],
+            "color": "#f6f6f2",
+            "pos": [
+              1.3,
+              0,
+              -0.45
+            ],
+            "attach": "bench",
+            "at": "line:0:0.48",
+            "pop": 0.3
+          },
+          {
+            "id": "sb0",
+            "shape": "box",
+            "size": [
+              0.226,
+              0.12,
+              0.226
+            ],
+            "color": "#3f9fe0",
+            "pos": [
+              1.3,
+              0.09,
+              -0.45
+            ],
+            "attach": "bench",
+            "at": "line:0:0.48",
+            "pop": 0.3
+          },
+          {
+            "id": "su0",
+            "shape": "cylinder",
+            "size": [
+              0.31,
+              0.11,
+              0.31
+            ],
+            "color": "#f6f6f2",
+            "pos": [
+              1.3,
+              0.36,
+              -0.45
+            ],
+            "attach": "bench",
+            "at": "line:0:0.48",
+            "pop": 0.3,
+            "seg": 4,
+            "taper": 0.12,
+            "rot": [
+              0,
+              45,
+              0
+            ]
+          },
+          {
+            "id": "s1",
+            "shape": "box",
+            "size": [
+              0.22,
+              0.36,
+              0.22
+            ],
+            "color": "#f6f6f2",
+            "pos": [
+              1.6,
+              0,
+              -0.45
+            ],
+            "attach": "bench",
+            "at": "line:0:0.52",
+            "pop": 0.3
+          },
+          {
+            "id": "sb1",
+            "shape": "box",
+            "size": [
+              0.226,
+              0.12,
+              0.226
+            ],
+            "color": "#3f9fe0",
+            "pos": [
+              1.6,
+              0.09,
+              -0.45
+            ],
+            "attach": "bench",
+            "at": "line:0:0.52",
+            "pop": 0.3
+          },
+          {
+            "id": "su1",
+            "shape": "cylinder",
+            "size": [
+              0.31,
+              0.11,
+              0.31
+            ],
+            "color": "#f6f6f2",
+            "pos": [
+              1.6,
+              0.36,
+              -0.45
+            ],
+            "attach": "bench",
+            "at": "line:0:0.52",
+            "pop": 0.3,
+            "seg": 4,
+            "taper": 0.12,
+            "rot": [
+              0,
+              45,
+              0
+            ]
+          },
+          {
+            "id": "sap0",
+            "shape": "box",
+            "size": [
+              0.3,
+              0.02,
+              0.035
+            ],
+            "color": "#dfe4ea",
+            "pos": [
+              0.9199999999999999,
+              0.02,
+              -0.13
+            ],
+            "attach": "bench",
+            "at": "line:1:0.08",
+            "pop": 0.3
+          },
+          {
+            "id": "kasik0",
+            "shape": "cylinder",
+            "size": [
+              0.2,
+              0.035,
+              0.15
+            ],
+            "color": "#dfe4ea",
+            "pos": [
+              0.72,
+              0.005,
+              -0.13
+            ],
+            "attach": "bench",
+            "at": "line:1:0.08",
+            "pop": 0.3,
+            "taper": 1.25
+          },
+          {
+            "id": "balik0",
+            "shape": "sphere",
+            "size": [
+              0.17,
+              0.17,
+              0.17
+            ],
+            "color": "#f0a080",
+            "pos": [
+              0.72,
+              -0.03,
+              -0.13
+            ],
+            "attach": "bench",
+            "at": "line:1:0.38",
+            "pop": 0.25
+          },
+          {
+            "id": "sap1",
+            "shape": "box",
+            "size": [
+              0.3,
+              0.02,
+              0.035
+            ],
+            "color": "#dfe4ea",
+            "pos": [
+              1.44,
+              0.02,
+              -0.13
+            ],
+            "attach": "bench",
+            "at": "line:1:0.08",
+            "pop": 0.3
+          },
+          {
+            "id": "kasik1",
+            "shape": "cylinder",
+            "size": [
+              0.2,
+              0.035,
+              0.15
+            ],
+            "color": "#dfe4ea",
+            "pos": [
+              1.24,
+              0.005,
+              -0.13
+            ],
+            "attach": "bench",
+            "at": "line:1:0.08",
+            "pop": 0.3,
+            "taper": 1.25
+          },
+          {
+            "id": "balik1",
+            "shape": "sphere",
+            "size": [
+              0.17,
+              0.17,
+              0.17
+            ],
+            "color": "#f0a080",
+            "pos": [
+              1.24,
+              -0.03,
+              -0.13
+            ],
+            "attach": "bench",
+            "at": "line:1:0.58",
+            "pop": 0.25
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "PEKİ ŞİMDİ?",
+          "y": 1190,
+          "size": 120,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.72",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "2 GÜNDE 2 KAŞIK",
+          "y": 1190,
+          "size": 95,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.2"
+        },
+        {
+          "type": "swish",
+          "at": "line:0:0.48"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.1",
+          "gain": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sığınakta birkaç günlük balık ve süt var. Peki şimdi?",
+          "cap": "Sığınakta *birkaç günlük* balık ve süt var. *Peki şimdi?*"
+        },
+        {
+          "tts": "İki günde bir, iki kaşık balık yiyorsun.",
+          "cap": "*İki günde bir*, *iki kaşık* balık yiyorsun."
+        }
+      ]
+    },
+    {
+      "id": "iska",
+      "mood": "tension",
+      "backdrop": {
+        "preset": "plain_dark"
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffd8a8",
+          "fog": "#1e1812",
+          "exposure": 1.25
+        },
+        "camera": {
+          "pos": [
+            0,
+            1.7,
+            8.0
+          ],
+          "look": [
+            0,
+            0.88,
+            1.2
+          ],
+          "fov": 42,
+          "to": {
+            "pos": [
+              0,
+              1.6,
+              7.6
+            ],
+            "look": [
+              0,
+              0.88,
+              1.2
+            ],
+            "fov": 42,
+            "at": 0,
+            "until": "end:0"
+          }
+        },
+        "figures": [],
+        "props": [
+          {
+            "id": "kaya",
+            "shape": "box",
+            "size": [
+              1.95,
+              2.3,
+              0.5
+            ],
+            "color": "#7a6450",
+            "pos": [
+              0,
+              0.02,
+              1.2
+            ]
+          },
+          {
+            "id": "yer",
+            "shape": "box",
+            "size": [
+              2.05,
+              0.07,
+              0.6
+            ],
+            "color": "#c99a5e",
+            "pos": [
+              0,
+              2.32,
+              1.2
+            ]
+          },
+          {
+            "id": "kat1",
+            "shape": "box",
+            "size": [
+              1.96,
+              0.3,
+              0.51
+            ],
+            "color": "#8d7459",
+            "pos": [
+              0,
+              1.75,
+              1.2
+            ]
+          },
+          {
+            "id": "kat2",
+            "shape": "box",
+            "size": [
+              1.96,
+              0.22,
+              0.51
+            ],
+            "color": "#64503f",
+            "pos": [
+              0,
+              1.2,
+              1.2
+            ]
+          },
+          {
+            "id": "kat3",
+            "shape": "box",
+            "size": [
+              1.96,
+              0.16,
+              0.51
+            ],
+            "color": "#5a4738",
+            "pos": [
+              0,
+              0.12,
+              1.2
+            ]
+          },
+          {
+            "id": "oda",
+            "shape": "box",
+            "size": [
+              0.74,
+              0.4,
+              0.03
+            ],
+            "color": "#0c0a09",
+            "pos": [
+              0.0,
+              0.42,
+              1.45
+            ]
+          },
+          {
+            "id": "oda_z",
+            "shape": "box",
+            "size": [
+              0.8,
+              0.04,
+              0.14
+            ],
+            "color": "#b8966e",
+            "pos": [
+              0,
+              0.39,
+              1.5
+            ]
+          },
+          {
+            "id": "isik",
+            "shape": "sphere",
+            "size": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "color": "#ffd28a",
+            "pos": [
+              0,
+              0.72,
+              1.5
+            ],
+            "glow": true
+          },
+          {
+            "id": "g0",
+            "shape": "cylinder",
+            "size": [
+              0.1,
+              0.16,
+              0.1
+            ],
+            "color": "#f0812c",
+            "pos": [
+              -0.22,
+              0.43,
+              1.53
+            ],
+            "seg": 14,
+            "taper": 0.75
+          },
+          {
+            "id": "h0",
+            "shape": "sphere",
+            "size": [
+              0.095,
+              0.095,
+              0.095
+            ],
+            "color": "#f4f0e4",
+            "pos": [
+              -0.22,
+              0.575,
+              1.53
+            ]
+          },
+          {
+            "id": "g1",
+            "shape": "cylinder",
+            "size": [
+              0.1,
+              0.16,
+              0.1
+            ],
+            "color": "#f0812c",
+            "pos": [
+              0,
+              0.43,
+              1.53
+            ],
+            "seg": 14,
+            "taper": 0.75
+          },
+          {
+            "id": "h1",
+            "shape": "sphere",
+            "size": [
+              0.095,
+              0.095,
+              0.095
+            ],
+            "color": "#f4f0e4",
+            "pos": [
+              0,
+              0.575,
+              1.53
+            ]
+          },
+          {
+            "id": "g2",
+            "shape": "cylinder",
+            "size": [
+              0.1,
+              0.16,
+              0.1
+            ],
+            "color": "#f0812c",
+            "pos": [
+              0.22,
+              0.43,
+              1.53
+            ],
+            "seg": 14,
+            "taper": 0.75
+          },
+          {
+            "id": "h2",
+            "shape": "sphere",
+            "size": [
+              0.095,
+              0.095,
+              0.095
+            ],
+            "color": "#f4f0e4",
+            "pos": [
+              0.22,
+              0.575,
+              1.53
+            ]
+          },
+          {
+            "id": "kule",
+            "shape": "cone",
+            "size": [
+              0.34,
+              0.5,
+              0.2
+            ],
+            "color": "#c8402c",
+            "pos": [
+              -0.6,
+              2.39,
+              1.3
+            ],
+            "seg": 4
+          },
+          {
+            "id": "d0",
+            "shape": "cylinder",
+            "size": [
+              0.045,
+              1.75,
+              0.045
+            ],
+            "color": "#e8edf2",
+            "pos": [
+              -0.6,
+              2.4,
+              1.5
+            ],
+            "rot": [
+              180,
+              0,
+              0
+            ],
+            "at": "line:0:0.35",
+            "pop": 0.3,
+            "seg": 12
+          },
+          {
+            "id": "d1",
+            "shape": "cylinder",
+            "size": [
+              0.045,
+              1.95,
+              0.045
+            ],
+            "color": "#ffc63a",
+            "pos": [
+              0.62,
+              2.4,
+              1.5
+            ],
+            "rot": [
+              180,
+              0,
+              0
+            ],
+            "at": "line:0:0.65",
+            "pop": 0.3,
+            "seg": 12
+          },
+          {
+            "id": "d2",
+            "shape": "cylinder",
+            "size": [
+              0.045,
+              1.6,
+              0.045
+            ],
+            "color": "#e8edf2",
+            "pos": [
+              -0.86,
+              2.4,
+              1.5
+            ],
+            "rot": [
+              180,
+              0,
+              0
+            ],
+            "at": "line:1:0.10",
+            "pop": 0.3,
+            "seg": 12
+          },
+          {
+            "id": "d3",
+            "shape": "cylinder",
+            "size": [
+              0.045,
+              1.7,
+              0.045
+            ],
+            "color": "#ffc63a",
+            "pos": [
+              0.86,
+              2.4,
+              1.5
+            ],
+            "rot": [
+              180,
+              0,
+              0
+            ],
+            "at": "line:1:0.20",
+            "pop": 0.3,
+            "seg": 12
+          },
+          {
+            "id": "d4",
+            "shape": "cylinder",
+            "size": [
+              0.045,
+              2.0,
+              0.045
+            ],
+            "color": "#e8edf2",
+            "pos": [
+              -0.46,
+              2.4,
+              1.5
+            ],
+            "rot": [
+              180,
+              0,
+              0
+            ],
+            "at": "line:1:0.30",
+            "pop": 0.3,
+            "seg": 12
+          },
+          {
+            "id": "d5",
+            "shape": "cylinder",
+            "size": [
+              0.045,
+              1.45,
+              0.045
+            ],
+            "color": "#ffc63a",
+            "pos": [
+              0.47,
+              2.4,
+              1.5
+            ],
+            "rot": [
+              180,
+              0,
+              0
+            ],
+            "at": "line:1:0.40",
+            "pop": 0.3,
+            "seg": 12
+          },
+          {
+            "id": "d6",
+            "shape": "cylinder",
+            "size": [
+              0.045,
+              2.15,
+              0.045
+            ],
+            "color": "#e8edf2",
+            "pos": [
+              0.74,
+              2.4,
+              1.5
+            ],
+            "rot": [
+              180,
+              0,
+              0
+            ],
+            "at": "line:1:0.50",
+            "pop": 0.3,
+            "seg": 12
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "7 DENEME: ISKA",
+          "y": 1250,
+          "size": 105,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.6"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.35",
+          "dur": 0.5,
+          "amp": 8
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.35",
+          "gain": 0.9
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.35"
+        },
+        {
+          "type": "swish",
+          "at": "line:1:0.1"
+        },
+        {
+          "type": "swish",
+          "at": "line:1:0.35"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.75",
+          "gain": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Derken matkap sesleri geliyor.",
+          "cap": "Derken *matkap sesleri* geliyor."
+        },
+        {
+          "tts": "Ama yedi deneme de seni ıskalıyor.",
+          "cap": "Ama *yedi deneme* de seni *ıskalıyor.*"
+        }
+      ]
+    },
+    {
+      "id": "matkap",
+      "mood": "drive",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a0d"
+          ],
+          [
+            900,
+            "#2a221c"
+          ],
+          [
+            1210,
+            "#2a221c"
+          ],
+          [
+            1215,
+            "#0c0908"
+          ],
+          [
+            1920,
+            "#070505"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb060",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "fx": [
+        "dust"
+      ],
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffb870",
+          "fog": "#15120f",
+          "exposure": 1.15
+        },
+        "camera": {
+          "pos": [
+            0,
+            1.75,
+            5.2
+          ],
+          "look": [
+            0,
+            1.0,
+            0.5
+          ],
+          "fov": 42,
+          "to": {
+            "pos": [
+              0,
+              1.7,
+              4.9
+            ],
+            "look": [
+              0,
+              1.0,
+              0.5
+            ],
+            "fov": 42,
+            "at": 0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "sen",
+            "x": 0.5,
+            "z": 0.55,
+            "yaw": -35,
+            "outfit": "worker",
+            "do": [
+              {
+                "at": "line:0:0.8",
+                "anim": "grab",
+                "to": "hedef",
+                "dur": 0.5
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "boru",
+            "shape": "cylinder",
+            "size": [
+              0.13,
+              3.5,
+              0.13
+            ],
+            "color": "#a8adb3",
+            "pos": [
+              -0.32,
+              3.09,
+              0.85
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  -0.32,
+                  1.4600000000000002,
+                  0.85
+                ],
+                "dur": 0.35
+              }
+            ]
+          },
+          {
+            "id": "uc",
+            "shape": "cylinder",
+            "size": [
+              0.2,
+              0.24,
+              0.2
+            ],
+            "color": "#c99a3a",
+            "pos": [
+              -0.32,
+              2.87,
+              0.85
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  -0.32,
+                  1.2400000000000002,
+                  0.85
+                ],
+                "dur": 0.35
+              }
+            ],
+            "seg": 8
+          },
+          {
+            "id": "dis",
+            "shape": "cone",
+            "size": [
+              0.2,
+              0.12,
+              0.2
+            ],
+            "color": "#5a5f66",
+            "pos": [
+              -0.32,
+              2.87,
+              0.85
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  -0.32,
+                  1.2400000000000002,
+                  0.85
+                ],
+                "dur": 0.35
+              }
+            ],
+            "rot": [
+              180,
+              0,
+              0
+            ],
+            "seg": 8
+          },
+          {
+            "id": "bilezik",
+            "shape": "torus",
+            "size": [
+              0.15,
+              0.03,
+              0.15
+            ],
+            "color": "#5a5f66",
+            "pos": [
+              -0.32,
+              3.15,
+              0.85
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  -0.32,
+                  1.52,
+                  0.85
+                ],
+                "dur": 0.35
+              }
+            ]
+          },
+          {
+            "id": "duvar",
+            "shape": "box",
+            "size": [
+              5,
+              4,
+              0.3
+            ],
+            "color": "#5b4c40",
+            "pos": [
+              0,
+              0,
+              -0.35
+            ]
+          },
+          {
+            "id": "w0",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.8,
+              0.25
+            ],
+            "color": "#6a5848",
+            "pos": [
+              -0.95,
+              0.2,
+              -0.22
+            ],
+            "rot": [
+              4.0,
+              8,
+              8
+            ]
+          },
+          {
+            "id": "w1",
+            "shape": "box",
+            "size": [
+              0.8,
+              0.7,
+              0.25
+            ],
+            "color": "#54463a",
+            "pos": [
+              -0.2,
+              0.05,
+              -0.22
+            ],
+            "rot": [
+              -5.0,
+              -10,
+              -10
+            ]
+          },
+          {
+            "id": "w2",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.8,
+              0.25
+            ],
+            "color": "#76614e",
+            "pos": [
+              0.6,
+              0.3,
+              -0.22
+            ],
+            "rot": [
+              6.0,
+              12,
+              12
+            ]
+          },
+          {
+            "id": "w3",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.8,
+              0.25
+            ],
+            "color": "#6a5848",
+            "pos": [
+              -0.6,
+              1.0,
+              -0.22
+            ],
+            "rot": [
+              -7.0,
+              -14,
+              -14
+            ]
+          },
+          {
+            "id": "w4",
+            "shape": "box",
+            "size": [
+              0.85,
+              0.8,
+              0.25
+            ],
+            "color": "#54463a",
+            "pos": [
+              0.25,
+              1.15,
+              -0.22
+            ],
+            "rot": [
+              4.5,
+              9,
+              9
+            ]
+          },
+          {
+            "id": "w5",
+            "shape": "box",
+            "size": [
+              0.8,
+              0.9,
+              0.25
+            ],
+            "color": "#76614e",
+            "pos": [
+              1.1,
+              1.2,
+              -0.22
+            ],
+            "rot": [
+              -4.0,
+              -8,
+              -8
+            ]
+          },
+          {
+            "id": "w6",
+            "shape": "box",
+            "size": [
+              0.8,
+              0.7,
+              0.25
+            ],
+            "color": "#6a5848",
+            "pos": [
+              -1.0,
+              1.85,
+              -0.22
+            ],
+            "rot": [
+              6.0,
+              12,
+              12
+            ]
+          },
+          {
+            "id": "w7",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.6,
+              0.25
+            ],
+            "color": "#54463a",
+            "pos": [
+              -0.1,
+              1.95,
+              -0.22
+            ],
+            "rot": [
+              -3.5,
+              -7,
+              -7
+            ]
+          },
+          {
+            "id": "w8",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.7,
+              0.25
+            ],
+            "color": "#76614e",
+            "pos": [
+              0.8,
+              2.0,
+              -0.22
+            ],
+            "rot": [
+              5.0,
+              10,
+              10
+            ]
+          },
+          {
+            "id": "fener",
+            "kind": "lantern",
+            "size": 1.5,
+            "pos": [
+              -0.62,
+              0,
+              0.35
+            ]
+          },
+          {
+            "id": "lamba",
+            "shape": "sphere",
+            "size": [
+              0.07,
+              0.07,
+              0.07
+            ],
+            "color": "#ffe2a8",
+            "pos": [
+              -0.85,
+              1.95,
+              0.3
+            ],
+            "glow": true
+          },
+          {
+            "id": "tavan",
+            "shape": "box",
+            "size": [
+              4,
+              0.6,
+              2.2
+            ],
+            "color": "#4a3d33",
+            "pos": [
+              0,
+              2.45,
+              0.3
+            ]
+          },
+          {
+            "id": "t0",
+            "shape": "box",
+            "size": [
+              0.16,
+              0.128,
+              0.14400000000000002
+            ],
+            "color": "#5a524b",
+            "pos": [
+              -0.47,
+              2.42,
+              0.95
+            ],
+            "rot": [
+              0,
+              0,
+              0
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  -0.7250000000000001,
+                  0.02,
+                  1.165
+                ],
+                "rot": [
+                  0,
+                  90,
+                  0
+                ],
+                "dur": 0.55
+              }
+            ]
+          },
+          {
+            "id": "t1",
+            "shape": "box",
+            "size": [
+              0.13,
+              0.10400000000000001,
+              0.117
+            ],
+            "color": "#6b625a",
+            "pos": [
+              -0.18,
+              2.42,
+              0.9
+            ],
+            "rot": [
+              10,
+              30,
+              0
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  -0.04999999999999999,
+                  0.02,
+                  1.12
+                ],
+                "rot": [
+                  0,
+                  120,
+                  0
+                ],
+                "dur": 0.55
+              }
+            ]
+          },
+          {
+            "id": "t2",
+            "shape": "box",
+            "size": [
+              0.18,
+              0.144,
+              0.162
+            ],
+            "color": "#5a524b",
+            "pos": [
+              -0.32,
+              2.42,
+              1.03
+            ],
+            "rot": [
+              20,
+              60,
+              0
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  -0.275,
+                  0.02,
+                  1.345
+                ],
+                "rot": [
+                  0,
+                  150,
+                  0
+                ],
+                "dur": 0.55
+              }
+            ]
+          },
+          {
+            "id": "t3",
+            "shape": "box",
+            "size": [
+              0.12,
+              0.096,
+              0.108
+            ],
+            "color": "#6b625a",
+            "pos": [
+              -0.37,
+              2.42,
+              0.75
+            ],
+            "rot": [
+              30,
+              90,
+              0
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  -0.5900000000000001,
+                  0.02,
+                  0.76
+                ],
+                "rot": [
+                  0,
+                  180,
+                  0
+                ],
+                "dur": 0.55
+              }
+            ]
+          },
+          {
+            "id": "t4",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.08000000000000002,
+              0.09000000000000001
+            ],
+            "color": "#5a524b",
+            "pos": [
+              -0.12,
+              2.42,
+              1.05
+            ],
+            "rot": [
+              40,
+              120,
+              0
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  0.13,
+                  0.02,
+                  1.3900000000000001
+                ],
+                "rot": [
+                  0,
+                  210,
+                  0
+                ],
+                "dur": 0.55
+              }
+            ]
+          },
+          {
+            "id": "t5",
+            "shape": "box",
+            "size": [
+              0.1,
+              0.08000000000000002,
+              0.09000000000000001
+            ],
+            "color": "#6b625a",
+            "pos": [
+              -0.54,
+              2.42,
+              1.05
+            ],
+            "rot": [
+              50,
+              150,
+              0
+            ],
+            "track": [
+              {
+                "at": "line:0:0.55",
+                "pos": [
+                  -0.95,
+                  0.02,
+                  1.3
+                ],
+                "rot": [
+                  0,
+                  240,
+                  0
+                ],
+                "dur": 0.55
+              }
+            ]
+          },
+          {
+            "id": "hedef",
+            "kind": "bottle",
+            "size": 0.2,
+            "color": "#4a3020",
+            "pos": [
+              0.03999999999999998,
+              1.195,
+              0.87
+            ]
+          },
+          {
+            "id": "cekic",
+            "kind": "hammer",
+            "size": 1.7,
+            "pos": [
+              0.03999999999999998,
+              1.3,
+              0.87
+            ],
+            "rot": [
+              0,
+              0,
+              -40
+            ],
+            "at": "line:1:0.02",
+            "pop": 0.15,
+            "track": [
+              {
+                "at": "line:1:0.11",
+                "rot": [
+                  0,
+                  0,
+                  35
+                ],
+                "dur": 0.12
+              },
+              {
+                "at": "line:1:0.20",
+                "rot": [
+                  0,
+                  0,
+                  -40
+                ],
+                "dur": 0.2
+              },
+              {
+                "at": "line:1:0.31",
+                "rot": [
+                  0,
+                  0,
+                  35
+                ],
+                "dur": 0.12
+              },
+              {
+                "at": "line:1:0.40",
+                "rot": [
+                  0,
+                  0,
+                  -40
+                ],
+                "dur": 0.2
+              },
+              {
+                "at": "line:1:0.51",
+                "rot": [
+                  0,
+                  0,
+                  35
+                ],
+                "dur": 0.12
+              },
+              {
+                "at": "line:1:0.60",
+                "rot": [
+                  0,
+                  0,
+                  -40
+                ],
+                "dur": 0.2
+              },
+              {
+                "at": "line:1:0.71",
+                "rot": [
+                  0,
+                  0,
+                  35
+                ],
+                "dur": 0.12
+              },
+              {
+                "at": "line:1:0.80",
+                "rot": [
+                  0,
+                  0,
+                  -40
+                ],
+                "dur": 0.2
+              }
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "17. GÜN",
+          "y": 1110,
+          "size": 150,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.05",
+          "until": "line:0:0.55"
+        },
+        {
+          "type": "big",
+          "text": "BORUYA VUR!",
+          "y": 1110,
+          "size": 115,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.1"
+        }
+      ],
+      "shake": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.6,
+          "amp": 20
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:0:0.6",
+          "dur": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "type": "riser",
+          "at": "line:0:0.55",
+          "length": 1.3
+        },
+        {
+          "type": "impact",
+          "at": "line:0:0.6",
+          "gain": 1.6
+        },
+        {
+          "type": "crack",
+          "at": "line:0:0.6"
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.18",
+          "gain": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.38",
+          "gain": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.58",
+          "gain": 1.2
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.78",
+          "gain": 1.2
+        },
+        {
+          "type": "crack",
+          "at": "line:1:0.18"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "On yedinci gün bir matkap tavanı deliyor.",
+          "cap": "*On yedinci gün* bir matkap tavanı *deliyor.*"
+        },
+        {
+          "tts": "Duysunlar diye boruya vuruyorsun.",
+          "cap": "Duysunlar diye *boruya vuruyorsun.*"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a0d"
+          ],
+          [
+            900,
+            "#2a221c"
+          ],
+          [
+            1210,
+            "#2a221c"
+          ],
+          [
+            1215,
+            "#0c0908"
+          ],
+          [
+            1920,
+            "#070505"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb060",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.0
+        ]
+      },
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffb870",
+          "fog": "#15120f",
+          "exposure": 1.15
+        },
+        "camera": {
+          "pos": [
+            0,
+            1.7,
+            4.7
+          ],
+          "look": [
+            0,
+            1.0,
+            0.6
+          ],
+          "fov": 40,
+          "to": {
+            "pos": [
+              0,
+              1.65,
+              4.4
+            ],
+            "look": [
+              0,
+              1.0,
+              0.6
+            ],
+            "fov": 40,
+            "at": 0,
+            "until": "end:0"
+          }
+        },
+        "figures": [
+          {
+            "id": "sen",
+            "x": 0.5,
+            "z": 0.55,
+            "yaw": -35,
+            "outfit": "worker",
+            "do": [
+              {
+                "at": 0,
+                "anim": "grab",
+                "to": "hedef",
+                "dur": 0.5
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "boru",
+            "shape": "cylinder",
+            "size": [
+              0.13,
+              3.5,
+              0.13
+            ],
+            "color": "#a8adb3",
+            "pos": [
+              -0.32,
+              1.4600000000000002,
+              0.85
+            ],
+            "track": [
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.32,
+                  3.7399999999999998,
+                  0.85
+                ],
+                "dur": 1.1
+              }
+            ]
+          },
+          {
+            "id": "uc",
+            "shape": "cylinder",
+            "size": [
+              0.2,
+              0.24,
+              0.2
+            ],
+            "color": "#c99a3a",
+            "pos": [
+              -0.32,
+              1.2400000000000002,
+              0.85
+            ],
+            "track": [
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.32,
+                  3.52,
+                  0.85
+                ],
+                "dur": 1.1
+              }
+            ],
+            "seg": 8
+          },
+          {
+            "id": "dis",
+            "shape": "cone",
+            "size": [
+              0.2,
+              0.12,
+              0.2
+            ],
+            "color": "#5a5f66",
+            "pos": [
+              -0.32,
+              1.2400000000000002,
+              0.85
+            ],
+            "track": [
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.32,
+                  3.52,
+                  0.85
+                ],
+                "dur": 1.1
+              }
+            ],
+            "rot": [
+              180,
+              0,
+              0
+            ],
+            "seg": 8
+          },
+          {
+            "id": "bilezik",
+            "shape": "torus",
+            "size": [
+              0.15,
+              0.03,
+              0.15
+            ],
+            "color": "#5a5f66",
+            "pos": [
+              -0.32,
+              1.52,
+              0.85
+            ],
+            "track": [
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.32,
+                  3.8,
+                  0.85
+                ],
+                "dur": 1.1
+              }
+            ]
+          },
+          {
+            "id": "duvar",
+            "shape": "box",
+            "size": [
+              5,
+              4,
+              0.3
+            ],
+            "color": "#5b4c40",
+            "pos": [
+              0,
+              0,
+              -0.35
+            ]
+          },
+          {
+            "id": "w0",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.8,
+              0.25
+            ],
+            "color": "#6a5848",
+            "pos": [
+              -0.95,
+              0.2,
+              -0.22
+            ],
+            "rot": [
+              4.0,
+              8,
+              8
+            ]
+          },
+          {
+            "id": "w1",
+            "shape": "box",
+            "size": [
+              0.8,
+              0.7,
+              0.25
+            ],
+            "color": "#54463a",
+            "pos": [
+              -0.2,
+              0.05,
+              -0.22
+            ],
+            "rot": [
+              -5.0,
+              -10,
+              -10
+            ]
+          },
+          {
+            "id": "w2",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.8,
+              0.25
+            ],
+            "color": "#76614e",
+            "pos": [
+              0.6,
+              0.3,
+              -0.22
+            ],
+            "rot": [
+              6.0,
+              12,
+              12
+            ]
+          },
+          {
+            "id": "w3",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.8,
+              0.25
+            ],
+            "color": "#6a5848",
+            "pos": [
+              -0.6,
+              1.0,
+              -0.22
+            ],
+            "rot": [
+              -7.0,
+              -14,
+              -14
+            ]
+          },
+          {
+            "id": "w4",
+            "shape": "box",
+            "size": [
+              0.85,
+              0.8,
+              0.25
+            ],
+            "color": "#54463a",
+            "pos": [
+              0.25,
+              1.15,
+              -0.22
+            ],
+            "rot": [
+              4.5,
+              9,
+              9
+            ]
+          },
+          {
+            "id": "w5",
+            "shape": "box",
+            "size": [
+              0.8,
+              0.9,
+              0.25
+            ],
+            "color": "#76614e",
+            "pos": [
+              1.1,
+              1.2,
+              -0.22
+            ],
+            "rot": [
+              -4.0,
+              -8,
+              -8
+            ]
+          },
+          {
+            "id": "w6",
+            "shape": "box",
+            "size": [
+              0.8,
+              0.7,
+              0.25
+            ],
+            "color": "#6a5848",
+            "pos": [
+              -1.0,
+              1.85,
+              -0.22
+            ],
+            "rot": [
+              6.0,
+              12,
+              12
+            ]
+          },
+          {
+            "id": "w7",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.6,
+              0.25
+            ],
+            "color": "#54463a",
+            "pos": [
+              -0.1,
+              1.95,
+              -0.22
+            ],
+            "rot": [
+              -3.5,
+              -7,
+              -7
+            ]
+          },
+          {
+            "id": "w8",
+            "shape": "box",
+            "size": [
+              0.9,
+              0.7,
+              0.25
+            ],
+            "color": "#76614e",
+            "pos": [
+              0.8,
+              2.0,
+              -0.22
+            ],
+            "rot": [
+              5.0,
+              10,
+              10
+            ]
+          },
+          {
+            "id": "fener",
+            "kind": "lantern",
+            "size": 1.5,
+            "pos": [
+              -0.62,
+              0,
+              0.35
+            ]
+          },
+          {
+            "id": "lamba",
+            "shape": "sphere",
+            "size": [
+              0.07,
+              0.07,
+              0.07
+            ],
+            "color": "#ffe2a8",
+            "pos": [
+              -0.85,
+              1.95,
+              0.3
+            ],
+            "glow": true
+          },
+          {
+            "id": "tavan",
+            "shape": "box",
+            "size": [
+              4,
+              0.6,
+              2.2
+            ],
+            "color": "#4a3d33",
+            "pos": [
+              0,
+              2.45,
+              0.3
+            ]
+          },
+          {
+            "id": "kagit",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.2,
+              0.012
+            ],
+            "color": "#fbf6e6",
+            "pos": [
+              0.010000000000000009,
+              1.2,
+              1.0899999999999999
+            ],
+            "track": [
+              {
+                "at": "line:1:0.05",
+                "pos": [
+                  -0.32,
+                  1.25,
+                  0.975
+                ],
+                "dur": 0.5
+              },
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.32,
+                  3.53,
+                  0.975
+                ],
+                "dur": 1.1
+              }
+            ],
+            "at": "line:0:0.3",
+            "pop": 0.3
+          },
+          {
+            "id": "cz0",
+            "shape": "box",
+            "size": [
+              0.19,
+              0.018,
+              0.012
+            ],
+            "color": "#d3201c",
+            "pos": [
+              0.010000000000000009,
+              1.3399999999999999,
+              1.0959999999999999
+            ],
+            "track": [
+              {
+                "at": "line:1:0.05",
+                "pos": [
+                  -0.32,
+                  1.362,
+                  0.981
+                ],
+                "dur": 0.5
+              },
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.32,
+                  3.642,
+                  0.981
+                ],
+                "dur": 1.1
+              }
+            ],
+            "at": "line:0:0.50",
+            "pop": 0.3
+          },
+          {
+            "id": "cz1",
+            "shape": "box",
+            "size": [
+              0.17,
+              0.018,
+              0.012
+            ],
+            "color": "#d3201c",
+            "pos": [
+              8.673617379884035e-18,
+              1.292,
+              1.0959999999999999
+            ],
+            "track": [
+              {
+                "at": "line:1:0.05",
+                "pos": [
+                  -0.3262,
+                  1.3236,
+                  0.981
+                ],
+                "dur": 0.5
+              },
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.3262,
+                  3.6036,
+                  0.981
+                ],
+                "dur": 1.1
+              }
+            ],
+            "at": "line:0:0.62",
+            "pop": 0.3
+          },
+          {
+            "id": "cz2",
+            "shape": "box",
+            "size": [
+              0.12,
+              0.018,
+              0.012
+            ],
+            "color": "#d3201c",
+            "pos": [
+              -0.024999999999999994,
+              1.244,
+              1.0959999999999999
+            ],
+            "track": [
+              {
+                "at": "line:1:0.05",
+                "pos": [
+                  -0.3417,
+                  1.2852000000000001,
+                  0.981
+                ],
+                "dur": 0.5
+              },
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.3417,
+                  3.5652,
+                  0.981
+                ],
+                "dur": 1.1
+              }
+            ],
+            "at": "line:0:0.74",
+            "pop": 0.3
+          },
+          {
+            "id": "bant0",
+            "shape": "box",
+            "size": [
+              0.32,
+              0.03,
+              0.012
+            ],
+            "color": "#26262b",
+            "pos": [
+              -0.32,
+              1.262,
+              0.99
+            ],
+            "at": "line:1:0.38",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.32,
+                  3.542,
+                  0.99
+                ],
+                "dur": 1.1
+              }
+            ]
+          },
+          {
+            "id": "bant1",
+            "shape": "box",
+            "size": [
+              0.32,
+              0.03,
+              0.012
+            ],
+            "color": "#26262b",
+            "pos": [
+              -0.32,
+              1.405,
+              0.99
+            ],
+            "at": "line:1:0.48",
+            "pop": 0.2,
+            "track": [
+              {
+                "at": "line:1:0.72",
+                "pos": [
+                  -0.32,
+                  3.6849999999999996,
+                  0.99
+                ],
+                "dur": 1.1
+              }
+            ]
+          },
+          {
+            "id": "hedef",
+            "kind": "bottle",
+            "size": 0.2,
+            "color": "#4a3020",
+            "pos": [
+              0.12,
+              1.12,
+              1.05
+            ]
+          }
+        ]
+      },
+      "overlays": [
+        {
+          "type": "big",
+          "text": "KIRMIZI NOT",
+          "y": 1110,
+          "size": 115,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.4",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "UCA BAĞLA",
+          "y": 1110,
+          "size": 120,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "swish",
+          "at": "line:0:0.5"
+        },
+        {
+          "type": "swish",
+          "at": "line:1:0.1"
+        },
+        {
+          "type": "whoosh",
+          "at": "line:1:0.8"
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Sonra kırmızıyla bir not yazıyorsun.",
+          "cap": "Sonra *kırmızıyla* bir *not* yazıyorsun."
+        },
+        {
+          "tts": "Notu uca bağlıyorsun, matkap yukarı çıkıyor.",
+          "cap": "Notu *uca* bağlıyorsun, matkap *yukarı* çıkıyor."
+        }
+      ]
+    },
+    {
+      "id": "yuzey",
+      "mood": "warm",
+      "backdrop": {
+        "preset": "desert_sunset"
+      },
+      "camera": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "pany": [
+          -10,
+          10
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 420,
+          "y": 1235,
+          "h": 300,
+          "hat": "cap",
+          "color": "#1c2430",
+          "rim": "#ffe2ae"
+        },
+        {
+          "type": "rock",
+          "x": 600,
+          "y": 1235,
+          "h": 560,
+          "w": 26,
+          "color": "#8a8f96"
+        },
+        {
+          "type": "person",
+          "x": 760,
+          "y": 1235,
+          "h": 290,
+          "hat": "cap",
+          "color": "#1c2430",
+          "rim": "#ffe2ae"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "“İYİYİZ, 33'ÜMÜZ”",
+          "y": 1050,
+          "size": 90,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.5",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "DELİK: 15 CM",
+          "y": 1050,
+          "size": 120,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:1:0.2"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.5",
+          "gain": 0.8
+        },
+        {
+          "type": "impact",
+          "at": "line:1:0.2",
+          "gain": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Yukarıda okuyorlar: Sığınakta iyiyiz, otuz üçümüz.",
+          "cap": "Yukarıda okuyorlar: *“Sığınakta iyiyiz, 33'ümüz.”*"
+        },
+        {
+          "tts": "Ama delik on beş santim kadar, sen sığmazsın.",
+          "cap": "Ama delik *15 santim* kadar, sen *sığmazsın.*"
+        }
+      ],
+      "image": {
+        "prompt": "exactly two rescue workers in plain orange jackets and white hard hats, seen from behind, faces not visible, standing close together with heads bent over one small crumpled blank white paper held between them, directly behind them one long vertical muddy steel drill pipe hanging above a small dark round hole in dusty ground, bare brown Atacama desert hills, bright daylight, medium wide shot, the two workers in the center of the frame, plain dusty ground in the lower third"
+      }
+    },
+    {
+      "id": "kapsul",
+      "mood": "build",
+      "backdrop": {
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a0d"
+          ],
+          [
+            900,
+            "#2a221c"
+          ],
+          [
+            1210,
+            "#2a221c"
+          ],
+          [
+            1215,
+            "#0c0908"
+          ],
+          [
+            1920,
+            "#070505"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb060",
+          0.45,
+          1.0
+        ]
+      },
+      "camera": {
+        "zoom": [
+          1.12,
+          1.0
+        ],
+        "pany": [
+          12,
+          -12
+        ]
+      },
+      "fx": [
+        "motes"
+      ],
+      "actors": [
+        {
+          "type": "rock",
+          "x": 620,
+          "y": 1215,
+          "h": 480,
+          "w": 130,
+          "color": "#c8ccd2"
+        },
+        {
+          "type": "person",
+          "x": 340,
+          "y": 1215,
+          "h": 420,
+          "hat": "cap",
+          "rim": "#ffc46a"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "YENİ DELİK: 70 CM",
+          "y": 1050,
+          "size": 100,
+          "color": "white",
+          "stroke": 10,
+          "at": "line:0:0.1",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "TEK KİŞİLİK KAPSÜL",
+          "y": 1050,
+          "size": 90,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.1"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": "line:0:0.1"
+        },
+        {
+          "type": "riser",
+          "at": "end:-0.1",
+          "length": 1.4
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Yaklaşık yetmiş santimlik bir delik kazıyorlar.",
+          "cap": "Yaklaşık *70 santimlik* bir delik kazıyorlar."
+        },
+        {
+          "tts": "İçinden tek kişilik bir kapsül iniyor.",
+          "cap": "İçinden *tek kişilik* bir *kapsül* iniyor."
+        }
+      ],
+      "image": {
+        "prompt": "a single tall very narrow cylindrical steel rescue capsule, only as wide as one person's shoulders, painted plain white, with an open wire mesh door, hanging on one thick steel cable from a round hole in the rock ceiling of a mine tunnel, {subject}, standing beside it, {setting}, wide shot, the capsule in the center of the frame, plain dark rock floor in the lower third"
+      }
+    },
+    {
+      "id": "son",
+      "mood": "resolve",
+      "backdrop": {
+        "preset": "night_city",
+        "far": {
+          "type": "ridge",
+          "color": "#1a1c28"
+        },
+        "mid": {
+          "type": "none"
+        }
+      },
+      "camera": {
+        "zoom": [
+          1.1,
+          1.0
+        ]
+      },
+      "actors": [
+        {
+          "type": "person",
+          "x": 540,
+          "y": 1235,
+          "h": 320,
+          "arm": "wave",
+          "hat": "cap",
+          "rim": "#ffe2ae"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "big",
+          "text": "33 / 33",
+          "y": 1050,
+          "size": 170,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:0:0.55",
+          "until": "line:1"
+        },
+        {
+          "type": "big",
+          "text": "ŞİLİ, 2010",
+          "y": 930,
+          "size": 110,
+          "color": "gold",
+          "stroke": 10,
+          "at": "line:1:0.1",
+          "sub": "69 gün · 33 madenci"
+        },
+        {
+          "type": "outro",
+          "at": "line:2:0.1",
+          "y": 1110,
+          "footer": "Bir Dakika! · Gerçek hikâye · Görseller yapay zekâ ile üretildi, temsilidir",
+          "cta": "Yarın bir hikâye daha"
+        }
+      ],
+      "sfx": [
+        {
+          "type": "impact",
+          "at": "line:0:0.55",
+          "gain": 1.3
+        }
+      ],
+      "flash": [
+        {
+          "at": "line:0:0.55",
+          "dur": 0.12
+        }
+      ],
+      "punch": [
+        {
+          "at": "line:0:0.55",
+          "amount": 0.07
+        }
+      ],
+      "lines": [
+        {
+          "tts": "Altmış dokuz gün sonra otuz üç kişi de dışarıda.",
+          "cap": "*69 gün* sonra *33 kişi de* dışarıda."
+        },
+        {
+          "tts": "Sesini bir matkap ucu duyurdu.",
+          "cap": "Sesini bir *matkap ucu* duyurdu."
+        },
+        {
+          "tts": "Yarın bir hikâye daha.",
+          "cap": "*Yarın* bir hikâye daha."
+        }
+      ],
+      "image": {
+        "prompt": "{subject}, standing at night on dusty desert ground with both arms raised high in joy, beside a tall narrow white steel rescue capsule under a steel winch frame, bright warm floodlights, a few blurred distant rescue workers in white hard hats clapping far behind, dark starry sky, full body wide shot, the miner in the center of the frame, plain dusty ground in the lower third"
+      }
+    }
+  ]
+}

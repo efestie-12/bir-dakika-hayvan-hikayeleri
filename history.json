@@ -5029,6 +5029,70 @@
     "images": 7
    },
    "status": "hazırlandı"
+  },
+  {
+   "slug": "sili-33-madenci",
+   "date": "2026-12-29",
+   "slot": "manual",
+   "title": "Yerin altında mahsursun… sesini yukarı nasıl duyurursun? ⛏️",
+   "category": "hayatta-kalma",
+   "hook": "imkansiz-olcu",
+   "subject": "33 madencinin kurtuluşu, San José madeni, Şili, 2010",
+   "hook_text": "\"Yerin yedi yüz metre altında mahsursun.\" / \"Yaşadığını yukarıya nasıl duyurursun?\"",
+   "topic": "5 Ağustos 2010'da Şili'de San José madeni çökünce yaklaşık 700 metre derinde mahsur kalan 33 madencinin birkaç günlük yiyeceği paylaştırması, yedi sondajın ıskalaması, 17. günde sekizinci sondajın ulaşması, boruya vurup uca kırmızı yazılı not bağlamaları ve 69. günde tek kişilik kapsülle hepsinin çıkması. Boruyu boyama, kapsül çapı, çekiliş süresi, anahtarla vurma, şirket ve kişi adları kullanılmadı.",
+   "structure": "imkansiz-olcu açılış (sen madencisin, sesini nasıl duyurursun?) → çöküş ve yarım merdiven → 3D yiyecek → 3D yedi ıska → 3D matkap ve boruya vurma → 3D kırmızı not → 15 cm delik → kapsül → kancaya cevap; 4 3D + 5 görselli sahne, müzik yok",
+   "sources": [
+    "https://theweek.com/articles/490078/chilean-miners-what-happened-first-17-days",
+    "https://www.smithsonianmag.com/innovation/the-capsule-that-saved-the-chilean-miners-5620851/",
+    "https://www.pbs.org/wgbh/nova/tech/hall-chile-au.html",
+    "https://www.npr.org/2010/10/13/130525146/rescuers-pull-last-trapped-chilean-miner-to-surface",
+    "https://www.irishtimes.com/news/how-did-the-chilean-miners-survive-1.865638",
+    "https://www.csmonitor.com/From-the-news-wires/2010/0823/Chile-miners-alive-but-rescue-may-be-months-away",
+    "https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident"
+   ],
+   "style": {
+    "backdrops": [
+     "plain_warm",
+     "plain_dark",
+     "desert_sunset",
+     "night_city"
+    ],
+    "actors": [
+     "person",
+     "rock"
+    ],
+    "overlays": [
+     "big",
+     "chip",
+     "outro"
+    ],
+    "fx": [
+     "dust",
+     "motes"
+    ],
+    "moods": [
+     "tension",
+     "tension",
+     "build",
+     "tension",
+     "drive",
+     "build",
+     "warm",
+     "build",
+     "resolve"
+    ],
+    "key": "Am",
+    "voice": "ahmet",
+    "scenes": 9,
+    "opening_backdrop": "plain_warm",
+    "hook_overlay": [
+     "700 METRE DERİN",
+     "SESİNİ DUYUR!"
+    ],
+    "visual": "image",
+    "images": 5
+   },
+   "status": "hazırlandı"
   }
  ]
 }
