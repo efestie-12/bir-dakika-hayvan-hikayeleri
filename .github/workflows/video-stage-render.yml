@@ -21,7 +21,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90   # 3D (manken) sahneli hikâyeler uzun sürer
     env:
       TR_VOICE_DIR: /home/runner/tts
       BD_EDGE_RATE: "+10%"   # daha akıcı anlatım (kullanıcı isteği, 2026-12-27)
@@ -60,6 +60,13 @@ jobs:
       - name: Python paketlerini kur
         run: pip install -r requirements.txt
 
+      - name: 3D için tarayıcı (yalnız "scene3d" sahneli hikâyelerde)
+        run: |
+          if grep -q '"scene3d"' "$STORY"; then
+            pip install -r requirements-3d.txt
+            command -v google-chrome >/dev/null 2>&1 || python -m playwright install --with-deps chromium
+          fi
+
       - name: Ses modeli önbelleği
         uses: actions/cache@v4
         with:
@@ -79,13 +86,18 @@ jobs:
           BD_IMAGES: '1'
           BD_IMAGE_CACHE_ONLY: '1'   # eksik görsel üretilmez (anahtar da verilmiyor)
           BD_CLIPS: 'cache'          # eksik klip üretilmez, yalnız uyarılır
+          BD_3D_BUDGET_S: '3300'
         run: |
           set -o pipefail
           START=$(date +%s)
           python -m engine.build "$STORY" --out "out/$SLUG.mp4" --workers 3 | tee "$RUNNER_TEMP/build.log"
           echo "---- özet ----"
-          grep -E '^ses:|^ *images:|^ *clips|kare kontrolü|^rendering|done ' "$RUNNER_TEMP/build.log" || true
+          grep -E '^ses:|^3d:|^ *images:|^ *clips|kare kontrolü|^rendering|done ' "$RUNNER_TEMP/build.log" || true
           echo "build toplam: $(( $(date +%s) - START )) sn"
+          WANT=$(python -c "import json,sys; print(sum('scene3d' in s for s in json.load(open(sys.argv[1]))['scenes']))" "$STORY")
+          GOT=$(grep -cE '^3d: sahne\[[0-9]+\] .*: [0-9]+ kare' "$RUNNER_TEMP/build.log" || true)
+          echo "3D sahne: $GOT/$WANT"
+          if [ "$GOT" -lt "$WANT" ]; then echo "3D sahnelerin bir kısmı çizilemedi; video gönderilmiyor." >&2; exit 1; fi
           ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate:format=duration -of compact "out/$SLUG.mp4"
 
       - name: Kontrol kolajı (saniyede 1 kare)
