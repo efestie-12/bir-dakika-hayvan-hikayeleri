@@ -248,7 +248,7 @@
           "type": "big",
           "text": "MERDİVENLER EKSİK",
           "y": 1050,
-          "size": 95,
+          "size": 84,
           "color": "gold",
           "stroke": 10,
           "at": "line:1:0.55"
@@ -2959,51 +2959,49 @@
       "id": "yuzey",
       "mood": "warm",
       "backdrop": {
-        "preset": "desert_sunset"
+        "preset": "plain_warm",
+        "sky": [
+          [
+            -200,
+            "#0a0a0d"
+          ],
+          [
+            900,
+            "#2a221c"
+          ],
+          [
+            1210,
+            "#2a221c"
+          ],
+          [
+            1215,
+            "#0c0908"
+          ],
+          [
+            1920,
+            "#070505"
+          ]
+        ],
+        "glow": [
+          540,
+          760,
+          520,
+          "#ffb060",
+          0.45,
+          1.0
+        ]
       },
       "camera": {
         "zoom": [
           1.0,
-          1.1
-        ],
-        "pany": [
-          -10,
-          10
+          1.0
         ]
       },
-      "actors": [
-        {
-          "type": "person",
-          "x": 420,
-          "y": 1235,
-          "h": 300,
-          "hat": "cap",
-          "color": "#1c2430",
-          "rim": "#ffe2ae"
-        },
-        {
-          "type": "rock",
-          "x": 600,
-          "y": 1235,
-          "h": 560,
-          "w": 26,
-          "color": "#8a8f96"
-        },
-        {
-          "type": "person",
-          "x": 760,
-          "y": 1235,
-          "h": 290,
-          "hat": "cap",
-          "color": "#1c2430",
-          "rim": "#ffe2ae"
-        }
-      ],
       "overlays": [
         {
           "type": "big",
           "text": "“İYİYİZ, 33'ÜMÜZ”",
-          "y": 1050,
+          "y": 1190,
           "size": 90,
           "color": "gold",
           "stroke": 10,
@@ -3013,7 +3011,7 @@
         {
           "type": "big",
           "text": "DELİK: 15 CM",
-          "y": 1050,
+          "y": 1190,
           "size": 120,
           "color": "white",
           "stroke": 10,
@@ -3042,8 +3040,204 @@
           "cap": "Ama delik *15 santim* kadar, sen *sığmazsın.*"
         }
       ],
-      "image": {
-        "prompt": "exactly one rescue worker in a plain orange jacket and white hard hat, seen from behind over his shoulder, face not visible, holding up one small crumpled dirty blank white paper in his thick work gloves and reading it, in front of him one thin muddy vertical steel drill pipe running from the sky straight down into flat stony ground, bare brown desert hills behind, bright daylight, close shot, the paper in the center of the frame, plain dusty ground in the lower third"
+      "fx": [
+        "motes"
+      ],
+      "scene3d": {
+        "stage": {
+          "preset": "workshop",
+          "light": "#ffb870",
+          "fog": "#2a211b",
+          "exposure": 0.8
+        },
+        "camera": {
+          "pos": [
+            0.95,
+            2.0,
+            3.1
+          ],
+          "look": [
+            0.95,
+            1.02,
+            -0.6
+          ],
+          "fov": 46,
+          "drift": 0.01
+        },
+        "figures": [
+          {
+            "id": "kurtarici",
+            "x": 0.95,
+            "z": -1.4,
+            "yaw": 0,
+            "outfit": "none",
+            "do": [
+              {
+                "at": 0.3,
+                "anim": "wave",
+                "dur": 1.2
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "id": "kagit",
+            "shape": "box",
+            "size": [
+              0.5,
+              0.34,
+              0.012
+            ],
+            "color": "#efe6d0",
+            "pos": [
+              0.5,
+              0.0,
+              -0.3
+            ],
+            "attach": "bench",
+            "rot": [
+              -8,
+              0,
+              0
+            ],
+            "at": "line:0:0.05",
+            "pop": 0.4
+          },
+          {
+            "id": "y1",
+            "shape": "box",
+            "size": [
+              0.38,
+              0.03,
+              0.012
+            ],
+            "color": "#b3201c",
+            "pos": [
+              0.5,
+              0.25,
+              -0.3
+            ],
+            "attach": "bench",
+            "rot": [
+              -8,
+              0,
+              0
+            ],
+            "at": "line:0:0.3",
+            "pop": 0.3
+          },
+          {
+            "id": "y2",
+            "shape": "box",
+            "size": [
+              0.38,
+              0.03,
+              0.012
+            ],
+            "color": "#b3201c",
+            "pos": [
+              0.5,
+              0.17,
+              -0.29
+            ],
+            "attach": "bench",
+            "rot": [
+              -8,
+              0,
+              0
+            ],
+            "at": "line:0:0.4",
+            "pop": 0.3
+          },
+          {
+            "id": "y3",
+            "shape": "box",
+            "size": [
+              0.26,
+              0.03,
+              0.012
+            ],
+            "color": "#b3201c",
+            "pos": [
+              0.45,
+              0.09,
+              -0.28
+            ],
+            "attach": "bench",
+            "rot": [
+              -8,
+              0,
+              0
+            ],
+            "at": "line:0:0.5",
+            "pop": 0.3
+          },
+          {
+            "id": "kaya",
+            "shape": "box",
+            "size": [
+              0.56,
+              0.5,
+              0.14
+            ],
+            "color": "#8d8378",
+            "pos": [
+              1.45,
+              0.0,
+              -0.36
+            ],
+            "attach": "bench",
+            "at": "line:1:0.02",
+            "pop": 0.4
+          },
+          {
+            "id": "delik",
+            "shape": "cylinder",
+            "size": [
+              0.15,
+              0.02,
+              0.15
+            ],
+            "color": "#050505",
+            "pos": [
+              1.45,
+              0.26,
+              -0.285
+            ],
+            "attach": "bench",
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "at": "line:1:0.15",
+            "pop": 0.3
+          },
+          {
+            "id": "halka",
+            "shape": "torus",
+            "size": [
+              0.18,
+              0.025,
+              0.18
+            ],
+            "color": "#f2b632",
+            "pos": [
+              1.45,
+              0.26,
+              -0.28
+            ],
+            "attach": "bench",
+            "at": "line:1:0.15",
+            "pop": 0.3,
+            "rot": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
       }
     },
     {
